@@ -1,0 +1,5593 @@
+{
+  "default": "en",
+  "langs": {
+    "pt": {
+      "name": "Guarda-roupa de correr",
+      "description": "Um vão com cabideiro e maleiro, outro com prateleiras, portas de correr.",
+      "client": "",
+      "lang": "pt",
+      "langs": [
+        "pt",
+        "en"
+      ],
+      "edgeThickness": 1,
+      "loads": {
+        "shelf": 50
+      },
+      "prices": null,
+      "room": null,
+      "assumptions": [
+        "Carga de 50 kg/m² nas prateleiras (roupa dobrada).",
+        "Fita de borda ABS de 1 mm: as medidas de corte já descontam."
+      ],
+      "items": [
+        {
+          "index": 0,
+          "name": "Guarda-roupa",
+          "description": "",
+          "placement": {
+            "x": 0,
+            "z": 0,
+            "rotation": 0
+          },
+          "transform": {
+            "x": 0,
+            "z": 0,
+            "rot": 0
+          },
+          "bounds": {
+            "min": [
+              0,
+              0,
+              0
+            ],
+            "max": [
+              1600,
+              2200,
+              642
+            ],
+            "dims": [
+              1600,
+              2200,
+              642
+            ]
+          },
+          "notes": [
+            "Fixe o topo na parede com 2 cantoneiras."
+          ],
+          "parts": [
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – lateral esq.",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                0,
+                0,
+                3
+              ],
+              "dims": [
+                18,
+                2200,
+                597
+              ],
+              "thicknessAxis": "x",
+              "thickness": 18,
+              "length": 2200,
+              "width": 597,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-0",
+              "item": 0,
+              "step": 0,
+              "letter": "B"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – lateral dir.",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                1582,
+                0,
+                3
+              ],
+              "dims": [
+                18,
+                2200,
+                597
+              ],
+              "thicknessAxis": "x",
+              "thickness": 18,
+              "length": 2200,
+              "width": 597,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-1",
+              "item": 0,
+              "step": 0,
+              "letter": "B"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – base",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                18,
+                80,
+                3
+              ],
+              "dims": [
+                1564,
+                18,
+                597
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 1564,
+              "width": 597,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": true,
+              "id": "0-2",
+              "item": 0,
+              "step": 0,
+              "letter": "D"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – tampo",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                18,
+                2182,
+                3
+              ],
+              "dims": [
+                1564,
+                18,
+                597
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 1564,
+              "width": 597,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": true,
+              "id": "0-3",
+              "item": 0,
+              "step": 0,
+              "letter": "D"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – rodapé",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                18,
+                0,
+                562
+              ],
+              "dims": [
+                1564,
+                80,
+                18
+              ],
+              "thicknessAxis": "z",
+              "thickness": 18,
+              "length": 1564,
+              "width": 80,
+              "edge": {
+                "l": 0,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-4",
+              "item": 0,
+              "step": 0,
+              "letter": "E"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – divisória",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                791,
+                98,
+                3
+              ],
+              "dims": [
+                18,
+                2084,
+                597
+              ],
+              "thicknessAxis": "x",
+              "thickness": 18,
+              "length": 2084,
+              "width": 597,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-5",
+              "item": 0,
+              "step": 1,
+              "letter": "C"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – fundo",
+              "material": "HDF 3 white",
+              "materialLabel": "HDF 3 branco",
+              "color": "#ecebe6",
+              "grain": false,
+              "pos": [
+                0,
+                80,
+                0
+              ],
+              "dims": [
+                1600,
+                2120,
+                3
+              ],
+              "thicknessAxis": "z",
+              "thickness": 3,
+              "length": 2120,
+              "width": 1600,
+              "edge": {
+                "l": 0,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-6",
+              "item": 0,
+              "step": 2,
+              "letter": "A"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – prateleira",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                19,
+                1862,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-7",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – prateleira",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                810,
+                436.3,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-8",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – prateleira",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                810,
+                783.7,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-9",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – prateleira",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                810,
+                1131,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-10",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – prateleira",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                810,
+                1478.3,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-11",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – prateleira",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 branco",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                810,
+                1825.7,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-12",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – porta de correr",
+              "material": "MDF 18 wood",
+              "materialLabel": "MDF 18 amadeirado",
+              "color": "#b58a5c",
+              "grain": true,
+              "pos": [
+                0,
+                95,
+                624
+              ],
+              "dims": [
+                815,
+                2090,
+                18
+              ],
+              "thicknessAxis": "z",
+              "thickness": 18,
+              "length": 2090,
+              "width": 815,
+              "edge": {
+                "l": 2,
+                "w": 2
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-13",
+              "item": 0,
+              "step": 5,
+              "letter": "G"
+            },
+            {
+              "type": "sheet",
+              "name": "Guarda-roupa – porta de correr",
+              "material": "MDF 18 wood",
+              "materialLabel": "MDF 18 amadeirado",
+              "color": "#b58a5c",
+              "grain": true,
+              "pos": [
+                785,
+                95,
+                606
+              ],
+              "dims": [
+                815,
+                2090,
+                18
+              ],
+              "thicknessAxis": "z",
+              "thickness": 18,
+              "length": 2090,
+              "width": 815,
+              "edge": {
+                "l": 2,
+                "w": 2
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-14",
+              "item": 0,
+              "step": 5,
+              "letter": "G"
+            }
+          ],
+          "steps": [
+            {
+              "index": 0,
+              "title": "Guarda-roupa: montar a caixa",
+              "text": "Montagem com minifix (desmontável). A base e o tampo ficam ENTRE as laterais — medem 1.564 mm. Em cada junta: 2 minifix e 1 cavilha no meio. Na lateral, furo de 5 mm × 11 mm para o pino; no topo da base/tampo, furo de 8 mm × 34 mm; na face, o furo do tambor de 15 mm × 12,5 mm a 34 mm da borda (veja o DXF). Rosqueie os pinos, encaixe, e gire o tambor no sentido horário até travar. O rodapé vai parafusado.",
+              "hardware": [
+                {
+                  "item": "Minifix 15 mm (tambor + pino)",
+                  "qty": 8,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                },
+                {
+                  "item": "Cavilha 8×30 mm (com cola)",
+                  "qty": 4,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                },
+                {
+                  "item": "Parafuso chipboard 4,0×50 mm",
+                  "qty": 4,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                }
+              ],
+              "tools": [
+                "Furadeira (de bancada, de preferência)",
+                "Broca Forstner 15 mm",
+                "Brocas 8 mm e 5 mm",
+                "Chave Phillips"
+              ],
+              "tip": "Furação de minifix precisa de precisão: se não tiver furadeira de bancada, peça para a loja furar junto com o corte (mande o DXF).",
+              "detail": {
+                "at": [
+                  18,
+                  89,
+                  550
+                ],
+                "r": 200
+              },
+              "parts": [
+                "0-0",
+                "0-1",
+                "0-2",
+                "0-3",
+                "0-4"
+              ],
+              "number": 1
+            },
+            {
+              "index": 1,
+              "title": "Guarda-roupa: divisórias",
+              "text": "A divisória (2.084 × 597 mm) ficam entre a base e o tampo e dividem o interior em vãos de 773 mm. Marque a posição na base e no tampo com esquadro, encaixe e parafuse por fora: 3 parafusos pelo tampo e 3 pela base em cada divisória.",
+              "hardware": [
+                {
+                  "item": "Parafuso chipboard 4,0×50 mm",
+                  "qty": 6,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                }
+              ],
+              "tools": [
+                "Furadeira/parafusadeira",
+                "Broca 3 mm",
+                "Escareador",
+                "Esquadro",
+                "Grampos/sargentos"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  791,
+                  2182,
+                  550
+                ],
+                "r": 200
+              },
+              "parts": [
+                "0-5"
+              ],
+              "number": 2
+            },
+            {
+              "index": 2,
+              "title": "Guarda-roupa: conferir o esquadro e fixar o fundo",
+              "text": "Meça as duas diagonais da caixa: precisam dar o mesmo valor (tolerância de 1–2 mm). Ajuste empurrando o canto da diagonal maior. Com a caixa no esquadro, pregue/parafuse o fundo de HDF 3 branco (1.600 × 2.120 mm) a cada ~150 mm. O fundo é o que trava o esquadro.",
+              "hardware": [
+                {
+                  "item": "Prego 15×15 ou parafuso 3,5×14 mm",
+                  "qty": 50,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                }
+              ],
+              "tools": [
+                "Trena",
+                "Martelo ou parafusadeira"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  0,
+                  80,
+                  0
+                ],
+                "r": 260
+              },
+              "parts": [
+                "0-6"
+              ],
+              "number": 3
+            },
+            {
+              "index": 3,
+              "title": "Guarda-roupa: prateleiras",
+              "text": "As prateleiras medem 771 × 577 mm (1 mm de folga de cada lado para entrar e sair, e 20 mm mais rasas para a porta fechar). Faça furos de 5 mm nas laterais para os suportes, a cada ~0 mm, a 40 mm da frente e do fundo. Um gabarito de furação (sarrafo furado) garante que os 4 furos fiquem na mesma altura.",
+              "hardware": [
+                {
+                  "item": "Suporte de prateleira pino 5 mm",
+                  "qty": 24,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                }
+              ],
+              "tools": [
+                "Furadeira",
+                "Broca 5 mm com limitador de profundidade (10 mm)"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  18,
+                  1862,
+                  43
+                ],
+                "r": 160
+              },
+              "parts": [
+                "0-7",
+                "0-8",
+                "0-9",
+                "0-10",
+                "0-11",
+                "0-12"
+              ],
+              "number": 4
+            },
+            {
+              "index": 4,
+              "title": "Guarda-roupa: cabideiro",
+              "text": "O tubo do cabideiro (773 mm de vão) fica a 1802 mm do chão, no meio da profundidade — cabide precisa de ~530 mm livres, então a profundidade interna de 597 mm atende. Parafuse os dois suportes nas laterais (ou divisórias) na mesma altura, corte o tubo 4 mm menor que o vão e encaixe.",
+              "hardware": [
+                {
+                  "item": "Tubo de cabideiro oblongo 769 mm + 2 suportes",
+                  "qty": 1,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                },
+                {
+                  "item": "Parafuso chipboard 3,5×16 mm",
+                  "qty": 6,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                }
+              ],
+              "tools": [
+                "Parafusadeira",
+                "Nível",
+                "Serra para metal"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  18,
+                  1802,
+                  301.5
+                ],
+                "r": 200
+              },
+              "parts": [],
+              "number": 5
+            },
+            {
+              "index": 5,
+              "title": "Guarda-roupa: portas de correr",
+              "text": "2 portas de correr (815 × 2.090 mm) em dois trilhos, sobrepondo 30 mm uma na outra. Parafuse o trilho de cima sob o tampo e o de baixo sobre a base, alinhados e no nível. Instale as roldanas nas portas conforme o kit, encaixe primeiro em cima e depois embaixo, e regule a altura até as portas ficarem paralelas às laterais.",
+              "hardware": [
+                {
+                  "item": "Kit de porta de correr para 2 portas, trilho de 1.6 m",
+                  "qty": 1,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                },
+                {
+                  "item": "Puxador concha embutido 35 mm",
+                  "qty": 2,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                },
+                {
+                  "item": "Parafuso chipboard 3,5×16 mm",
+                  "qty": 16,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                }
+              ],
+              "tools": [
+                "Parafusadeira",
+                "Nível",
+                "Serra para alumínio",
+                "Broca Forstner 35 mm"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  800,
+                  2185,
+                  624
+                ],
+                "r": 220
+              },
+              "parts": [
+                "0-13",
+                "0-14"
+              ],
+              "number": 6
+            }
+          ],
+          "features": [
+            {
+              "id": "0-f0",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                89,
+                53
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f1",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                18,
+                89,
+                53
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f2",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "cam",
+              "part": "0-2",
+              "pos": [
+                52,
+                98,
+                53
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f3",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                89,
+                550
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f4",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                18,
+                89,
+                550
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f5",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "cam",
+              "part": "0-2",
+              "pos": [
+                52,
+                98,
+                550
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f6",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 12
+            },
+            {
+              "id": "0-f7",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                18,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 25
+            },
+            {
+              "id": "0-f8",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "dowel",
+              "part": "0-2",
+              "pos": [
+                6,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 37
+            },
+            {
+              "id": "0-f9",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                89,
+                53
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f10",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                1582,
+                89,
+                53
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f11",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "cam",
+              "part": "0-2",
+              "pos": [
+                1548,
+                98,
+                53
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f12",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                89,
+                550
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f13",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                1582,
+                89,
+                550
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f14",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "cam",
+              "part": "0-2",
+              "pos": [
+                1548,
+                98,
+                550
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f15",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 12
+            },
+            {
+              "id": "0-f16",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                1582,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 25
+            },
+            {
+              "id": "0-f17",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "dowel",
+              "part": "0-2",
+              "pos": [
+                1594,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 37
+            },
+            {
+              "id": "0-f18",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                2191,
+                53
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f19",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                18,
+                2191,
+                53
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f20",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "cam",
+              "part": "0-3",
+              "pos": [
+                52,
+                2182,
+                53
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f21",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                2191,
+                550
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f22",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                18,
+                2191,
+                550
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f23",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "cam",
+              "part": "0-3",
+              "pos": [
+                52,
+                2182,
+                550
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f24",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 12
+            },
+            {
+              "id": "0-f25",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                18,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 25
+            },
+            {
+              "id": "0-f26",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "dowel",
+              "part": "0-3",
+              "pos": [
+                6,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 37
+            },
+            {
+              "id": "0-f27",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                2191,
+                53
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f28",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                1582,
+                2191,
+                53
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f29",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "cam",
+              "part": "0-3",
+              "pos": [
+                1548,
+                2182,
+                53
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f30",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                2191,
+                550
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f31",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                1582,
+                2191,
+                550
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f32",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "cam",
+              "part": "0-3",
+              "pos": [
+                1548,
+                2182,
+                550
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f33",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 12
+            },
+            {
+              "id": "0-f34",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                1582,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 25
+            },
+            {
+              "id": "0-f35",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "dowel",
+              "part": "0-3",
+              "pos": [
+                1594,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 37
+            },
+            {
+              "id": "0-f36",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-0",
+              "pos": [
+                0,
+                24,
+                571
+              ],
+              "axis": "x",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f37",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "screw",
+              "part": "0-1",
+              "pos": [
+                1600,
+                24,
+                571
+              ],
+              "axis": "x",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f38",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-0",
+              "pos": [
+                0,
+                56,
+                571
+              ],
+              "axis": "x",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f39",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "screw",
+              "part": "0-1",
+              "pos": [
+                1600,
+                56,
+                571
+              ],
+              "axis": "x",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f40",
+              "item": 0,
+              "step": 1,
+              "dir": -1,
+              "kind": "screw",
+              "part": "0-3",
+              "pos": [
+                800,
+                2200,
+                53
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f41",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-2",
+              "pos": [
+                800,
+                80,
+                53
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f42",
+              "item": 0,
+              "step": 1,
+              "dir": -1,
+              "kind": "screw",
+              "part": "0-3",
+              "pos": [
+                800,
+                2200,
+                301.5
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f43",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-2",
+              "pos": [
+                800,
+                80,
+                301.5
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f44",
+              "item": 0,
+              "step": 1,
+              "dir": -1,
+              "kind": "screw",
+              "part": "0-3",
+              "pos": [
+                800,
+                2200,
+                550
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f45",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-2",
+              "pos": [
+                800,
+                80,
+                550
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f46",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-0",
+              "pos": [
+                18,
+                1859,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f47",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                791,
+                1859,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f48",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-0",
+              "pos": [
+                18,
+                1859,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f49",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                791,
+                1859,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f50",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                433.3333333333333,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f51",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                433.3333333333333,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f52",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                433.3333333333333,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f53",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                433.3333333333333,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f54",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                780.6666666666666,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f55",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                780.6666666666666,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f56",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                780.6666666666666,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f57",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                780.6666666666666,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f58",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1128,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f59",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1128,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f60",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1128,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f61",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1128,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f62",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1475.3333333333333,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f63",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1475.3333333333333,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f64",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1475.3333333333333,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f65",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1475.3333333333333,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f66",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1822.6666666666665,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f67",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1822.6666666666665,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f68",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1822.6666666666665,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f69",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1822.6666666666665,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f70",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "post",
+              "part": "0-0",
+              "pos": [
+                18,
+                1802,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 25,
+              "len": 773
+            },
+            {
+              "id": "0-f71",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "bracket",
+              "part": "0-0",
+              "pos": [
+                18,
+                1782,
+                281.5
+              ],
+              "size": [
+                6,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f72",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "bracket",
+              "part": "0-5",
+              "pos": [
+                785,
+                1782,
+                281.5
+              ],
+              "size": [
+                6,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f73",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "slide",
+              "part": "0-3",
+              "pos": [
+                0,
+                2185,
+                600
+              ],
+              "size": [
+                1600,
+                15,
+                48
+              ]
+            },
+            {
+              "id": "0-f74",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "slide",
+              "part": "0-2",
+              "pos": [
+                0,
+                80,
+                600
+              ],
+              "size": [
+                1600,
+                15,
+                48
+              ]
+            },
+            {
+              "id": "0-f75",
+              "item": 0,
+              "step": 5,
+              "dir": -1,
+              "kind": "cup",
+              "part": "0-13",
+              "pos": [
+                60,
+                1100,
+                642
+              ],
+              "axis": "z",
+              "dia": 35,
+              "len": 10
+            },
+            {
+              "id": "0-f76",
+              "item": 0,
+              "step": 5,
+              "dir": -1,
+              "kind": "cup",
+              "part": "0-14",
+              "pos": [
+                1540,
+                1100,
+                624
+              ],
+              "axis": "z",
+              "dia": 35,
+              "len": 10
+            }
+          ]
+        }
+      ],
+      "cut": {
+        "groups": [
+          {
+            "letter": "A",
+            "type": "sheet",
+            "name": "Guarda-roupa – fundo",
+            "qty": 1,
+            "material": "HDF 3 white",
+            "materialLabel": "HDF 3 branco",
+            "color": "#ecebe6",
+            "length": 2120,
+            "width": 1600,
+            "thickness": 3,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 0,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Guarda-roupa"
+            ],
+            "ids": [
+              "0-6"
+            ],
+            "cutLength": 2120,
+            "cutWidth": 1600
+          },
+          {
+            "letter": "B",
+            "type": "sheet",
+            "name": "Guarda-roupa – lateral esq. / dir.",
+            "qty": 2,
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 branco",
+            "color": "#f4f2ec",
+            "length": 2200,
+            "width": 597,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 1,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Guarda-roupa"
+            ],
+            "ids": [
+              "0-0",
+              "0-1"
+            ],
+            "cutLength": 2200,
+            "cutWidth": 596
+          },
+          {
+            "letter": "C",
+            "type": "sheet",
+            "name": "Guarda-roupa – divisória",
+            "qty": 1,
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 branco",
+            "color": "#f4f2ec",
+            "length": 2084,
+            "width": 597,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 1,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Guarda-roupa"
+            ],
+            "ids": [
+              "0-5"
+            ],
+            "cutLength": 2084,
+            "cutWidth": 596
+          },
+          {
+            "letter": "D",
+            "type": "sheet",
+            "name": "Guarda-roupa – base / tampo",
+            "qty": 2,
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 branco",
+            "color": "#f4f2ec",
+            "length": 1564,
+            "width": 597,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 1,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Guarda-roupa"
+            ],
+            "ids": [
+              "0-2",
+              "0-3"
+            ],
+            "cutLength": 1564,
+            "cutWidth": 596
+          },
+          {
+            "letter": "E",
+            "type": "sheet",
+            "name": "Guarda-roupa – rodapé",
+            "qty": 1,
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 branco",
+            "color": "#f4f2ec",
+            "length": 1564,
+            "width": 80,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 0,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Guarda-roupa"
+            ],
+            "ids": [
+              "0-4"
+            ],
+            "cutLength": 1564,
+            "cutWidth": 80
+          },
+          {
+            "letter": "F",
+            "type": "sheet",
+            "name": "Guarda-roupa – prateleira",
+            "qty": 6,
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 branco",
+            "color": "#f4f2ec",
+            "length": 771,
+            "width": 577,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 1,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Guarda-roupa"
+            ],
+            "ids": [
+              "0-7",
+              "0-8",
+              "0-9",
+              "0-10",
+              "0-11",
+              "0-12"
+            ],
+            "cutLength": 771,
+            "cutWidth": 576
+          },
+          {
+            "letter": "G",
+            "type": "sheet",
+            "name": "Guarda-roupa – porta de correr",
+            "qty": 2,
+            "material": "MDF 18 wood",
+            "materialLabel": "MDF 18 amadeirado",
+            "color": "#b58a5c",
+            "length": 2090,
+            "width": 815,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 2,
+              "w": 2
+            },
+            "grain": true,
+            "note": "",
+            "items": [
+              "Guarda-roupa"
+            ],
+            "ids": [
+              "0-13",
+              "0-14"
+            ],
+            "cutLength": 2088,
+            "cutWidth": 813
+          }
+        ],
+        "sheets": [
+          {
+            "material": "HDF 3 white",
+            "materialLabel": "HDF 3 branco",
+            "length": 2750,
+            "width": 1840,
+            "color": "#ecebe6",
+            "parts": [
+              {
+                "letter": "A",
+                "x": 10,
+                "y": 10,
+                "w": 2120,
+                "h": 1600,
+                "rot": false
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 2134,
+                "y": 10,
+                "w": 606,
+                "h": 1820
+              },
+              {
+                "x": 10,
+                "y": 1614,
+                "w": 2120,
+                "h": 216
+              }
+            ],
+            "usage": 67
+          },
+          {
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 branco",
+            "length": 2750,
+            "width": 1840,
+            "color": "#f4f2ec",
+            "parts": [
+              {
+                "letter": "D",
+                "x": 10,
+                "y": 10,
+                "w": 596,
+                "h": 1564,
+                "rot": true
+              },
+              {
+                "letter": "D",
+                "x": 610,
+                "y": 10,
+                "w": 596,
+                "h": 1564,
+                "rot": true
+              },
+              {
+                "letter": "F",
+                "x": 1210,
+                "y": 10,
+                "w": 771,
+                "h": 576,
+                "rot": false
+              },
+              {
+                "letter": "F",
+                "x": 1210,
+                "y": 590,
+                "w": 771,
+                "h": 576,
+                "rot": false
+              },
+              {
+                "letter": "F",
+                "x": 1210,
+                "y": 1170,
+                "w": 771,
+                "h": 576,
+                "rot": false
+              },
+              {
+                "letter": "F",
+                "x": 1985,
+                "y": 10,
+                "w": 576,
+                "h": 771,
+                "rot": true
+              },
+              {
+                "letter": "F",
+                "x": 1985,
+                "y": 785,
+                "w": 576,
+                "h": 771,
+                "rot": true
+              },
+              {
+                "letter": "E",
+                "x": 2565,
+                "y": 10,
+                "w": 80,
+                "h": 1564,
+                "rot": true
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 1985,
+                "y": 1560,
+                "w": 576,
+                "h": 270
+              },
+              {
+                "x": 10,
+                "y": 1578,
+                "w": 596,
+                "h": 252
+              },
+              {
+                "x": 610,
+                "y": 1578,
+                "w": 596,
+                "h": 252
+              }
+            ],
+            "usage": 83
+          },
+          {
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 branco",
+            "length": 2750,
+            "width": 1840,
+            "color": "#f4f2ec",
+            "parts": [
+              {
+                "letter": "B",
+                "x": 10,
+                "y": 10,
+                "w": 2200,
+                "h": 596,
+                "rot": false
+              },
+              {
+                "letter": "B",
+                "x": 10,
+                "y": 610,
+                "w": 2200,
+                "h": 596,
+                "rot": false
+              },
+              {
+                "letter": "C",
+                "x": 10,
+                "y": 1210,
+                "w": 2084,
+                "h": 596,
+                "rot": false
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 2214,
+                "y": 10,
+                "w": 526,
+                "h": 1820
+              },
+              {
+                "x": 2098,
+                "y": 1210,
+                "w": 112,
+                "h": 620
+              }
+            ],
+            "usage": 76
+          },
+          {
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 branco",
+            "length": 2750,
+            "width": 1840,
+            "color": "#f4f2ec",
+            "parts": [
+              {
+                "letter": "F",
+                "x": 10,
+                "y": 10,
+                "w": 576,
+                "h": 771,
+                "rot": true
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 590,
+                "y": 10,
+                "w": 2150,
+                "h": 1820
+              },
+              {
+                "x": 10,
+                "y": 785,
+                "w": 576,
+                "h": 1045
+              }
+            ],
+            "usage": 9
+          },
+          {
+            "material": "MDF 18 wood",
+            "materialLabel": "MDF 18 amadeirado",
+            "length": 2750,
+            "width": 1840,
+            "color": "#b58a5c",
+            "parts": [
+              {
+                "letter": "G",
+                "x": 10,
+                "y": 10,
+                "w": 2088,
+                "h": 813,
+                "rot": false
+              },
+              {
+                "letter": "G",
+                "x": 10,
+                "y": 827,
+                "w": 2088,
+                "h": 813,
+                "rot": false
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 2102,
+                "y": 10,
+                "w": 638,
+                "h": 1820
+              },
+              {
+                "x": 10,
+                "y": 1644,
+                "w": 2088,
+                "h": 186
+              }
+            ],
+            "usage": 67
+          }
+        ],
+        "bars": [],
+        "edges": [
+          {
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 branco",
+            "width": 22,
+            "meters": 14.2,
+            "buy": 16
+          },
+          {
+            "material": "MDF 18 wood",
+            "materialLabel": "MDF 18 amadeirado",
+            "width": 22,
+            "meters": 11.6,
+            "buy": 13
+          }
+        ],
+        "hardware": [
+          {
+            "item": "Minifix 15 mm (tambor + pino)",
+            "qty": 8,
+            "unit": "pc"
+          },
+          {
+            "item": "Cavilha 8×30 mm (com cola)",
+            "qty": 4,
+            "unit": "pc"
+          },
+          {
+            "item": "Parafuso chipboard 4,0×50 mm",
+            "qty": 10,
+            "unit": "pc"
+          },
+          {
+            "item": "Prego 15×15 ou parafuso 3,5×14 mm",
+            "qty": 50,
+            "unit": "pc"
+          },
+          {
+            "item": "Suporte de prateleira pino 5 mm",
+            "qty": 24,
+            "unit": "pc"
+          },
+          {
+            "item": "Tubo de cabideiro oblongo 769 mm + 2 suportes",
+            "qty": 1,
+            "unit": "pc"
+          },
+          {
+            "item": "Parafuso chipboard 3,5×16 mm",
+            "qty": 22,
+            "unit": "pc"
+          },
+          {
+            "item": "Kit de porta de correr para 2 portas, trilho de 1.6 m",
+            "qty": 1,
+            "unit": "pc"
+          },
+          {
+            "item": "Puxador concha embutido 35 mm",
+            "qty": 2,
+            "unit": "pc"
+          }
+        ],
+        "shopping": [
+          {
+            "kind": "sheet",
+            "key": "HDF 3 white",
+            "group": "Chapas",
+            "item": "HDF 3 branco (2750×1840 mm)",
+            "tip": "",
+            "qty": 1,
+            "unit": "chapa"
+          },
+          {
+            "kind": "sheet",
+            "key": "MDF 18 white",
+            "group": "Chapas",
+            "item": "MDF 18 branco (2750×1840 mm)",
+            "tip": "a última chapa sai com só 9% de uso: pergunte por meia chapa ou retalho",
+            "qty": 3,
+            "unit": "chapas"
+          },
+          {
+            "kind": "sheet",
+            "key": "MDF 18 wood",
+            "group": "Chapas",
+            "item": "MDF 18 amadeirado (2750×1840 mm)",
+            "tip": "",
+            "qty": 1,
+            "unit": "chapa"
+          },
+          {
+            "kind": "edge",
+            "key": "MDF 18 white",
+            "group": "Fita de borda",
+            "item": "Fita 22 mm para MDF 18 branco (14,2 m + 10%)",
+            "qty": 16,
+            "unit": "m"
+          },
+          {
+            "kind": "edge",
+            "key": "MDF 18 wood",
+            "group": "Fita de borda",
+            "item": "Fita 22 mm para MDF 18 amadeirado (11,6 m + 10%)",
+            "qty": 13,
+            "unit": "m"
+          },
+          {
+            "kind": "hardware",
+            "key": "Minifix 15 mm (tambor + pino)",
+            "group": "Ferragens e insumos",
+            "item": "Minifix 15 mm (tambor + pino)",
+            "qty": 8,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Cavilha 8×30 mm (com cola)",
+            "group": "Ferragens e insumos",
+            "item": "Cavilha 8×30 mm (com cola)",
+            "qty": 4,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Parafuso chipboard 4,0×50 mm",
+            "group": "Ferragens e insumos",
+            "item": "Parafuso chipboard 4,0×50 mm",
+            "qty": 10,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Prego 15×15 ou parafuso 3,5×14 mm",
+            "group": "Ferragens e insumos",
+            "item": "Prego 15×15 ou parafuso 3,5×14 mm",
+            "qty": 50,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Suporte de prateleira pino 5 mm",
+            "group": "Ferragens e insumos",
+            "item": "Suporte de prateleira pino 5 mm",
+            "qty": 24,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Tubo de cabideiro oblongo 769 mm + 2 suportes",
+            "group": "Ferragens e insumos",
+            "item": "Tubo de cabideiro oblongo 769 mm + 2 suportes",
+            "qty": 1,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Parafuso chipboard 3,5×16 mm",
+            "group": "Ferragens e insumos",
+            "item": "Parafuso chipboard 3,5×16 mm",
+            "qty": 22,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Kit de porta de correr para 2 portas, trilho de 1.6 m",
+            "group": "Ferragens e insumos",
+            "item": "Kit de porta de correr para 2 portas, trilho de 1.6 m",
+            "qty": 1,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Puxador concha embutido 35 mm",
+            "group": "Ferragens e insumos",
+            "item": "Puxador concha embutido 35 mm",
+            "qty": 2,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "glue",
+            "group": "Ferragens e insumos",
+            "item": "Cola branca PVA (para as juntas de chapa)",
+            "qty": 1,
+            "unit": "frasco"
+          }
+        ],
+        "errors": []
+      },
+      "audit": {
+        "errors": [],
+        "warnings": [
+          "Guarda-roupa: \"Guarda-roupa – prateleira\" (MDF 18 branco, vão de 772 mm) deve envergar ~5,1 mm com 50 kg/m² ao longo do tempo — o limite visível é ~3,9 mm. Use apoio central, chapa mais grossa ou um sarrafo de reforço embaixo da frente.",
+          "Guarda-roupa: com 2200 mm de altura, fixe na parede com cantoneira e bucha — recomendado para qualquer móvel alto, principalmente com crianças."
+        ],
+        "ok": [
+          "Guarda-roupa: nenhuma peça atravessa outra."
+        ],
+        "calcs": [
+          {
+            "item": "Guarda-roupa",
+            "part": "Guarda-roupa – prateleira",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Guarda-roupa",
+            "part": "Guarda-roupa – prateleira",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Guarda-roupa",
+            "part": "Guarda-roupa – prateleira",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Guarda-roupa",
+            "part": "Guarda-roupa – prateleira",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Guarda-roupa",
+            "part": "Guarda-roupa – prateleira",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Guarda-roupa",
+            "part": "Guarda-roupa – prateleira",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Guarda-roupa",
+            "part": "",
+            "kind": "tip",
+            "factor": 23.12,
+            "load": 22.7,
+            "drawers": true,
+            "mass": 170.3
+          }
+        ],
+        "masses": [
+          {
+            "item": "Guarda-roupa",
+            "mass": 170.3
+          }
+        ]
+      },
+      "generated": "2026-12-14T02:20:42.459Z",
+      "quote": {
+        "currency": "BRL",
+        "prices": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "extras": [],
+        "hours": 3.5,
+        "hoursEstimated": true,
+        "rate": null,
+        "margin": 0
+      }
+    },
+    "en": {
+      "name": "Sliding-door wardrobe",
+      "description": "One bay with a hanging rail and hat shelf, one with shelves, sliding doors.",
+      "client": "",
+      "lang": "en",
+      "langs": [
+        "pt",
+        "en"
+      ],
+      "edgeThickness": 1,
+      "loads": {
+        "shelf": 50
+      },
+      "prices": null,
+      "room": null,
+      "assumptions": [
+        "Shelf load 50 kg/m² (folded clothes).",
+        "1 mm ABS edge banding: cut sizes already discount it."
+      ],
+      "items": [
+        {
+          "index": 0,
+          "name": "Wardrobe",
+          "description": "",
+          "placement": {
+            "x": 0,
+            "z": 0,
+            "rotation": 0
+          },
+          "transform": {
+            "x": 0,
+            "z": 0,
+            "rot": 0
+          },
+          "bounds": {
+            "min": [
+              0,
+              0,
+              0
+            ],
+            "max": [
+              1600,
+              2200,
+              642
+            ],
+            "dims": [
+              1600,
+              2200,
+              642
+            ]
+          },
+          "notes": [
+            "Anchor the top to the wall with 2 brackets."
+          ],
+          "parts": [
+            {
+              "type": "sheet",
+              "name": "Wardrobe – left side",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                0,
+                0,
+                3
+              ],
+              "dims": [
+                18,
+                2200,
+                597
+              ],
+              "thicknessAxis": "x",
+              "thickness": 18,
+              "length": 2200,
+              "width": 597,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-0",
+              "item": 0,
+              "step": 0,
+              "letter": "B"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – right side",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                1582,
+                0,
+                3
+              ],
+              "dims": [
+                18,
+                2200,
+                597
+              ],
+              "thicknessAxis": "x",
+              "thickness": 18,
+              "length": 2200,
+              "width": 597,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-1",
+              "item": 0,
+              "step": 0,
+              "letter": "B"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – bottom",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                18,
+                80,
+                3
+              ],
+              "dims": [
+                1564,
+                18,
+                597
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 1564,
+              "width": 597,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": true,
+              "id": "0-2",
+              "item": 0,
+              "step": 0,
+              "letter": "D"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – top",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                18,
+                2182,
+                3
+              ],
+              "dims": [
+                1564,
+                18,
+                597
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 1564,
+              "width": 597,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": true,
+              "id": "0-3",
+              "item": 0,
+              "step": 0,
+              "letter": "D"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – kick plate",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                18,
+                0,
+                562
+              ],
+              "dims": [
+                1564,
+                80,
+                18
+              ],
+              "thicknessAxis": "z",
+              "thickness": 18,
+              "length": 1564,
+              "width": 80,
+              "edge": {
+                "l": 0,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-4",
+              "item": 0,
+              "step": 0,
+              "letter": "E"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – divider",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                791,
+                98,
+                3
+              ],
+              "dims": [
+                18,
+                2084,
+                597
+              ],
+              "thicknessAxis": "x",
+              "thickness": 18,
+              "length": 2084,
+              "width": 597,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-5",
+              "item": 0,
+              "step": 1,
+              "letter": "C"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – back panel",
+              "material": "HDF 3 white",
+              "materialLabel": "HDF 3 white",
+              "color": "#ecebe6",
+              "grain": false,
+              "pos": [
+                0,
+                80,
+                0
+              ],
+              "dims": [
+                1600,
+                2120,
+                3
+              ],
+              "thicknessAxis": "z",
+              "thickness": 3,
+              "length": 2120,
+              "width": 1600,
+              "edge": {
+                "l": 0,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-6",
+              "item": 0,
+              "step": 2,
+              "letter": "A"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – shelf",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                19,
+                1862,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-7",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – shelf",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                810,
+                436.3,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-8",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – shelf",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                810,
+                783.7,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-9",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – shelf",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                810,
+                1131,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-10",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – shelf",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                810,
+                1478.3,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-11",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – shelf",
+              "material": "MDF 18 white",
+              "materialLabel": "MDF 18 white",
+              "color": "#f4f2ec",
+              "grain": false,
+              "pos": [
+                810,
+                1825.7,
+                3
+              ],
+              "dims": [
+                771,
+                18,
+                577
+              ],
+              "thicknessAxis": "y",
+              "thickness": 18,
+              "length": 771,
+              "width": 577,
+              "edge": {
+                "l": 1,
+                "w": 0
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-12",
+              "item": 0,
+              "step": 3,
+              "letter": "F"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – sliding door",
+              "material": "MDF 18 wood",
+              "materialLabel": "MDF 18 woodgrain",
+              "color": "#b58a5c",
+              "grain": true,
+              "pos": [
+                0,
+                95,
+                624
+              ],
+              "dims": [
+                815,
+                2090,
+                18
+              ],
+              "thicknessAxis": "z",
+              "thickness": 18,
+              "length": 2090,
+              "width": 815,
+              "edge": {
+                "l": 2,
+                "w": 2
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-13",
+              "item": 0,
+              "step": 5,
+              "letter": "G"
+            },
+            {
+              "type": "sheet",
+              "name": "Wardrobe – sliding door",
+              "material": "MDF 18 wood",
+              "materialLabel": "MDF 18 woodgrain",
+              "color": "#b58a5c",
+              "grain": true,
+              "pos": [
+                785,
+                95,
+                606
+              ],
+              "dims": [
+                815,
+                2090,
+                18
+              ],
+              "thicknessAxis": "z",
+              "thickness": 18,
+              "length": 2090,
+              "width": 815,
+              "edge": {
+                "l": 2,
+                "w": 2
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-14",
+              "item": 0,
+              "step": 5,
+              "letter": "G"
+            }
+          ],
+          "steps": [
+            {
+              "index": 0,
+              "title": "Wardrobe: assemble the carcass",
+              "text": "Cam-lock assembly (knock-down). The bottom and top sit BETWEEN the sides — they measure 1,564 mm. Each joint: 2 cam locks and 1 dowel in the middle. Side: 5 mm × 11 mm hole for the bolt; end of the bottom/top: 8 mm × 34 mm; face: 15 mm × 12.5 mm cam hole 34 mm from the edge (see the DXF). Screw in the bolts, fit the parts and turn the cams clockwise until they lock. The kick plate is screwed.",
+              "hardware": [
+                {
+                  "item": "Cam lock 15 mm (cam + bolt)",
+                  "qty": 8,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                },
+                {
+                  "item": "Wood dowel 8×30 mm (glued)",
+                  "qty": 4,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                },
+                {
+                  "item": "Chipboard screw 4.0×50 mm",
+                  "qty": 4,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                }
+              ],
+              "tools": [
+                "Drill (drill press if possible)",
+                "15 mm Forstner bit",
+                "8 mm and 5 mm bits",
+                "Phillips screwdriver"
+              ],
+              "tip": "Cam-lock drilling needs precision: without a drill press, ask the panel shop to drill it with the cutting (send the DXF).",
+              "detail": {
+                "at": [
+                  18,
+                  89,
+                  550
+                ],
+                "r": 200
+              },
+              "parts": [
+                "0-0",
+                "0-1",
+                "0-2",
+                "0-3",
+                "0-4"
+              ],
+              "number": 1
+            },
+            {
+              "index": 1,
+              "title": "Wardrobe: dividers",
+              "text": "The divider (2,084 × 597 mm) sit between the bottom and the top and split the inside into 773 mm bays. Mark the position on the bottom and top with a square, fit and screw from outside: 3 screws through the top and 3 through the bottom per divider.",
+              "hardware": [
+                {
+                  "item": "Chipboard screw 4.0×50 mm",
+                  "qty": 6,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                }
+              ],
+              "tools": [
+                "Drill/driver",
+                "3 mm drill bit",
+                "Countersink",
+                "Square",
+                "Clamps"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  791,
+                  2182,
+                  550
+                ],
+                "r": 200
+              },
+              "parts": [
+                "0-5"
+              ],
+              "number": 2
+            },
+            {
+              "index": 2,
+              "title": "Wardrobe: check square and fix the back",
+              "text": "Measure both diagonals of the carcass: they must match (1–2 mm tolerance). Adjust by pushing the corner of the longer diagonal. With the carcass square, nail/screw the HDF 3 white back (1,600 × 2,120 mm) every ~150 mm. The back is what locks it square.",
+              "hardware": [
+                {
+                  "item": "Panel pin 15 mm or screw 3.5×14 mm",
+                  "qty": 50,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                }
+              ],
+              "tools": [
+                "Tape measure",
+                "Hammer or driver"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  0,
+                  80,
+                  0
+                ],
+                "r": 260
+              },
+              "parts": [
+                "0-6"
+              ],
+              "number": 3
+            },
+            {
+              "index": 3,
+              "title": "Wardrobe: shelves",
+              "text": "Shelves are 771 × 577 mm (1 mm clearance each side to lift in and out, and 20 mm shallower so the door closes). Drill 5 mm holes in the sides for shelf pins, every ~0 mm, 40 mm from front and back. A drilling jig (a strip of wood with holes) keeps all 4 holes level.",
+              "hardware": [
+                {
+                  "item": "Shelf pin 5 mm",
+                  "qty": 24,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                }
+              ],
+              "tools": [
+                "Drill",
+                "5 mm bit with depth stop (10 mm)"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  18,
+                  1862,
+                  43
+                ],
+                "r": 160
+              },
+              "parts": [
+                "0-7",
+                "0-8",
+                "0-9",
+                "0-10",
+                "0-11",
+                "0-12"
+              ],
+              "number": 4
+            },
+            {
+              "index": 4,
+              "title": "Wardrobe: hanging rail",
+              "text": "The hanging rail (773 mm bay) goes 1802 mm above the floor, in the middle of the depth — hangers need ~530 mm, so the 597 mm inside depth works. Screw both brackets to the sides (or dividers) at the same height, cut the tube 4 mm shorter than the bay and drop it in.",
+              "hardware": [
+                {
+                  "item": "Oval wardrobe rail 769 mm + 2 brackets",
+                  "qty": 1,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                },
+                {
+                  "item": "Chipboard screw 3.5×16 mm",
+                  "qty": 6,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                }
+              ],
+              "tools": [
+                "Driver",
+                "Level",
+                "Hacksaw"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  18,
+                  1802,
+                  301.5
+                ],
+                "r": 200
+              },
+              "parts": [],
+              "number": 5
+            },
+            {
+              "index": 5,
+              "title": "Wardrobe: sliding doors",
+              "text": "2 sliding doors (815 × 2,090 mm) on two tracks, overlapping 30 mm. Screw the top track under the top and the bottom track on the bottom, aligned and level. Fit the rollers to the doors as per the kit, hang them top first then bottom, and adjust the height until the doors are parallel to the sides.",
+              "hardware": [
+                {
+                  "item": "Sliding door kit for 2 doors, 1.6 m track",
+                  "qty": 1,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                },
+                {
+                  "item": "Round flush pull 35 mm",
+                  "qty": 2,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                },
+                {
+                  "item": "Chipboard screw 3.5×16 mm",
+                  "qty": 16,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                }
+              ],
+              "tools": [
+                "Driver",
+                "Level",
+                "Aluminium saw",
+                "35 mm Forstner bit"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  800,
+                  2185,
+                  624
+                ],
+                "r": 220
+              },
+              "parts": [
+                "0-13",
+                "0-14"
+              ],
+              "number": 6
+            }
+          ],
+          "features": [
+            {
+              "id": "0-f0",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                89,
+                53
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f1",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                18,
+                89,
+                53
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f2",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "cam",
+              "part": "0-2",
+              "pos": [
+                52,
+                98,
+                53
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f3",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                89,
+                550
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f4",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                18,
+                89,
+                550
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f5",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "cam",
+              "part": "0-2",
+              "pos": [
+                52,
+                98,
+                550
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f6",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 12
+            },
+            {
+              "id": "0-f7",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                18,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 25
+            },
+            {
+              "id": "0-f8",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "dowel",
+              "part": "0-2",
+              "pos": [
+                6,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 37
+            },
+            {
+              "id": "0-f9",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                89,
+                53
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f10",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                1582,
+                89,
+                53
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f11",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "cam",
+              "part": "0-2",
+              "pos": [
+                1548,
+                98,
+                53
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f12",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                89,
+                550
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f13",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                1582,
+                89,
+                550
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f14",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "cam",
+              "part": "0-2",
+              "pos": [
+                1548,
+                98,
+                550
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f15",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 12
+            },
+            {
+              "id": "0-f16",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-2",
+              "pos": [
+                1582,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 25
+            },
+            {
+              "id": "0-f17",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "dowel",
+              "part": "0-2",
+              "pos": [
+                1594,
+                89,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 37
+            },
+            {
+              "id": "0-f18",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                2191,
+                53
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f19",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                18,
+                2191,
+                53
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f20",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "cam",
+              "part": "0-3",
+              "pos": [
+                52,
+                2182,
+                53
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f21",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                2191,
+                550
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f22",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                18,
+                2191,
+                550
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f23",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "cam",
+              "part": "0-3",
+              "pos": [
+                52,
+                2182,
+                550
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f24",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-0",
+              "pos": [
+                18,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 12
+            },
+            {
+              "id": "0-f25",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                18,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 25
+            },
+            {
+              "id": "0-f26",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "dowel",
+              "part": "0-3",
+              "pos": [
+                6,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 37
+            },
+            {
+              "id": "0-f27",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                2191,
+                53
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f28",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                1582,
+                2191,
+                53
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f29",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "cam",
+              "part": "0-3",
+              "pos": [
+                1548,
+                2182,
+                53
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f30",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                2191,
+                550
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 11
+            },
+            {
+              "id": "0-f31",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                1582,
+                2191,
+                550
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 34
+            },
+            {
+              "id": "0-f32",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "cam",
+              "part": "0-3",
+              "pos": [
+                1548,
+                2182,
+                550
+              ],
+              "axis": "y",
+              "dia": 15,
+              "len": 12.5
+            },
+            {
+              "id": "0-f33",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "hole",
+              "part": "0-1",
+              "pos": [
+                1582,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 12
+            },
+            {
+              "id": "0-f34",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "hole",
+              "part": "0-3",
+              "pos": [
+                1582,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 25
+            },
+            {
+              "id": "0-f35",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "dowel",
+              "part": "0-3",
+              "pos": [
+                1594,
+                2191,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 8,
+              "len": 37
+            },
+            {
+              "id": "0-f36",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-0",
+              "pos": [
+                0,
+                24,
+                571
+              ],
+              "axis": "x",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f37",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "screw",
+              "part": "0-1",
+              "pos": [
+                1600,
+                24,
+                571
+              ],
+              "axis": "x",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f38",
+              "item": 0,
+              "step": 0,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-0",
+              "pos": [
+                0,
+                56,
+                571
+              ],
+              "axis": "x",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f39",
+              "item": 0,
+              "step": 0,
+              "dir": -1,
+              "kind": "screw",
+              "part": "0-1",
+              "pos": [
+                1600,
+                56,
+                571
+              ],
+              "axis": "x",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f40",
+              "item": 0,
+              "step": 1,
+              "dir": -1,
+              "kind": "screw",
+              "part": "0-3",
+              "pos": [
+                800,
+                2200,
+                53
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f41",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-2",
+              "pos": [
+                800,
+                80,
+                53
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f42",
+              "item": 0,
+              "step": 1,
+              "dir": -1,
+              "kind": "screw",
+              "part": "0-3",
+              "pos": [
+                800,
+                2200,
+                301.5
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f43",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-2",
+              "pos": [
+                800,
+                80,
+                301.5
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f44",
+              "item": 0,
+              "step": 1,
+              "dir": -1,
+              "kind": "screw",
+              "part": "0-3",
+              "pos": [
+                800,
+                2200,
+                550
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f45",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-2",
+              "pos": [
+                800,
+                80,
+                550
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 50,
+              "hole": 3
+            },
+            {
+              "id": "0-f46",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-0",
+              "pos": [
+                18,
+                1859,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f47",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                791,
+                1859,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f48",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-0",
+              "pos": [
+                18,
+                1859,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f49",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                791,
+                1859,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f50",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                433.3333333333333,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f51",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                433.3333333333333,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f52",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                433.3333333333333,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f53",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                433.3333333333333,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f54",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                780.6666666666666,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f55",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                780.6666666666666,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f56",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                780.6666666666666,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f57",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                780.6666666666666,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f58",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1128,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f59",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1128,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f60",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1128,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f61",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1128,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f62",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1475.3333333333333,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f63",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1475.3333333333333,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f64",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1475.3333333333333,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f65",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1475.3333333333333,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f66",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1822.6666666666665,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f67",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1822.6666666666665,
+                43
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f68",
+              "item": 0,
+              "step": 3,
+              "dir": -1,
+              "kind": "pin",
+              "part": "0-5",
+              "pos": [
+                809,
+                1822.6666666666665,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f69",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "pin",
+              "part": "0-1",
+              "pos": [
+                1582,
+                1822.6666666666665,
+                540
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "0-f70",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "post",
+              "part": "0-0",
+              "pos": [
+                18,
+                1802,
+                301.5
+              ],
+              "axis": "x",
+              "dia": 25,
+              "len": 773
+            },
+            {
+              "id": "0-f71",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "bracket",
+              "part": "0-0",
+              "pos": [
+                18,
+                1782,
+                281.5
+              ],
+              "size": [
+                6,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f72",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "bracket",
+              "part": "0-5",
+              "pos": [
+                785,
+                1782,
+                281.5
+              ],
+              "size": [
+                6,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f73",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "slide",
+              "part": "0-3",
+              "pos": [
+                0,
+                2185,
+                600
+              ],
+              "size": [
+                1600,
+                15,
+                48
+              ]
+            },
+            {
+              "id": "0-f74",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "slide",
+              "part": "0-2",
+              "pos": [
+                0,
+                80,
+                600
+              ],
+              "size": [
+                1600,
+                15,
+                48
+              ]
+            },
+            {
+              "id": "0-f75",
+              "item": 0,
+              "step": 5,
+              "dir": -1,
+              "kind": "cup",
+              "part": "0-13",
+              "pos": [
+                60,
+                1100,
+                642
+              ],
+              "axis": "z",
+              "dia": 35,
+              "len": 10
+            },
+            {
+              "id": "0-f76",
+              "item": 0,
+              "step": 5,
+              "dir": -1,
+              "kind": "cup",
+              "part": "0-14",
+              "pos": [
+                1540,
+                1100,
+                624
+              ],
+              "axis": "z",
+              "dia": 35,
+              "len": 10
+            }
+          ]
+        }
+      ],
+      "cut": {
+        "groups": [
+          {
+            "letter": "A",
+            "type": "sheet",
+            "name": "Wardrobe – back panel",
+            "qty": 1,
+            "material": "HDF 3 white",
+            "materialLabel": "HDF 3 white",
+            "color": "#ecebe6",
+            "length": 2120,
+            "width": 1600,
+            "thickness": 3,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 0,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Wardrobe"
+            ],
+            "ids": [
+              "0-6"
+            ],
+            "cutLength": 2120,
+            "cutWidth": 1600
+          },
+          {
+            "letter": "B",
+            "type": "sheet",
+            "name": "Wardrobe – left side / right side",
+            "qty": 2,
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 white",
+            "color": "#f4f2ec",
+            "length": 2200,
+            "width": 597,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 1,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Wardrobe"
+            ],
+            "ids": [
+              "0-0",
+              "0-1"
+            ],
+            "cutLength": 2200,
+            "cutWidth": 596
+          },
+          {
+            "letter": "C",
+            "type": "sheet",
+            "name": "Wardrobe – divider",
+            "qty": 1,
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 white",
+            "color": "#f4f2ec",
+            "length": 2084,
+            "width": 597,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 1,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Wardrobe"
+            ],
+            "ids": [
+              "0-5"
+            ],
+            "cutLength": 2084,
+            "cutWidth": 596
+          },
+          {
+            "letter": "D",
+            "type": "sheet",
+            "name": "Wardrobe – bottom / top",
+            "qty": 2,
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 white",
+            "color": "#f4f2ec",
+            "length": 1564,
+            "width": 597,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 1,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Wardrobe"
+            ],
+            "ids": [
+              "0-2",
+              "0-3"
+            ],
+            "cutLength": 1564,
+            "cutWidth": 596
+          },
+          {
+            "letter": "E",
+            "type": "sheet",
+            "name": "Wardrobe – kick plate",
+            "qty": 1,
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 white",
+            "color": "#f4f2ec",
+            "length": 1564,
+            "width": 80,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 0,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Wardrobe"
+            ],
+            "ids": [
+              "0-4"
+            ],
+            "cutLength": 1564,
+            "cutWidth": 80
+          },
+          {
+            "letter": "F",
+            "type": "sheet",
+            "name": "Wardrobe – shelf",
+            "qty": 6,
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 white",
+            "color": "#f4f2ec",
+            "length": 771,
+            "width": 577,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 1,
+              "w": 0
+            },
+            "grain": false,
+            "note": "",
+            "items": [
+              "Wardrobe"
+            ],
+            "ids": [
+              "0-7",
+              "0-8",
+              "0-9",
+              "0-10",
+              "0-11",
+              "0-12"
+            ],
+            "cutLength": 771,
+            "cutWidth": 576
+          },
+          {
+            "letter": "G",
+            "type": "sheet",
+            "name": "Wardrobe – sliding door",
+            "qty": 2,
+            "material": "MDF 18 wood",
+            "materialLabel": "MDF 18 woodgrain",
+            "color": "#b58a5c",
+            "length": 2090,
+            "width": 815,
+            "thickness": 18,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 2,
+              "w": 2
+            },
+            "grain": true,
+            "note": "",
+            "items": [
+              "Wardrobe"
+            ],
+            "ids": [
+              "0-13",
+              "0-14"
+            ],
+            "cutLength": 2088,
+            "cutWidth": 813
+          }
+        ],
+        "sheets": [
+          {
+            "material": "HDF 3 white",
+            "materialLabel": "HDF 3 white",
+            "length": 2750,
+            "width": 1840,
+            "color": "#ecebe6",
+            "parts": [
+              {
+                "letter": "A",
+                "x": 10,
+                "y": 10,
+                "w": 2120,
+                "h": 1600,
+                "rot": false
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 2134,
+                "y": 10,
+                "w": 606,
+                "h": 1820
+              },
+              {
+                "x": 10,
+                "y": 1614,
+                "w": 2120,
+                "h": 216
+              }
+            ],
+            "usage": 67
+          },
+          {
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 white",
+            "length": 2750,
+            "width": 1840,
+            "color": "#f4f2ec",
+            "parts": [
+              {
+                "letter": "D",
+                "x": 10,
+                "y": 10,
+                "w": 596,
+                "h": 1564,
+                "rot": true
+              },
+              {
+                "letter": "D",
+                "x": 610,
+                "y": 10,
+                "w": 596,
+                "h": 1564,
+                "rot": true
+              },
+              {
+                "letter": "F",
+                "x": 1210,
+                "y": 10,
+                "w": 771,
+                "h": 576,
+                "rot": false
+              },
+              {
+                "letter": "F",
+                "x": 1210,
+                "y": 590,
+                "w": 771,
+                "h": 576,
+                "rot": false
+              },
+              {
+                "letter": "F",
+                "x": 1210,
+                "y": 1170,
+                "w": 771,
+                "h": 576,
+                "rot": false
+              },
+              {
+                "letter": "F",
+                "x": 1985,
+                "y": 10,
+                "w": 576,
+                "h": 771,
+                "rot": true
+              },
+              {
+                "letter": "F",
+                "x": 1985,
+                "y": 785,
+                "w": 576,
+                "h": 771,
+                "rot": true
+              },
+              {
+                "letter": "E",
+                "x": 2565,
+                "y": 10,
+                "w": 80,
+                "h": 1564,
+                "rot": true
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 1985,
+                "y": 1560,
+                "w": 576,
+                "h": 270
+              },
+              {
+                "x": 10,
+                "y": 1578,
+                "w": 596,
+                "h": 252
+              },
+              {
+                "x": 610,
+                "y": 1578,
+                "w": 596,
+                "h": 252
+              }
+            ],
+            "usage": 83
+          },
+          {
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 white",
+            "length": 2750,
+            "width": 1840,
+            "color": "#f4f2ec",
+            "parts": [
+              {
+                "letter": "B",
+                "x": 10,
+                "y": 10,
+                "w": 2200,
+                "h": 596,
+                "rot": false
+              },
+              {
+                "letter": "B",
+                "x": 10,
+                "y": 610,
+                "w": 2200,
+                "h": 596,
+                "rot": false
+              },
+              {
+                "letter": "C",
+                "x": 10,
+                "y": 1210,
+                "w": 2084,
+                "h": 596,
+                "rot": false
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 2214,
+                "y": 10,
+                "w": 526,
+                "h": 1820
+              },
+              {
+                "x": 2098,
+                "y": 1210,
+                "w": 112,
+                "h": 620
+              }
+            ],
+            "usage": 76
+          },
+          {
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 white",
+            "length": 2750,
+            "width": 1840,
+            "color": "#f4f2ec",
+            "parts": [
+              {
+                "letter": "F",
+                "x": 10,
+                "y": 10,
+                "w": 576,
+                "h": 771,
+                "rot": true
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 590,
+                "y": 10,
+                "w": 2150,
+                "h": 1820
+              },
+              {
+                "x": 10,
+                "y": 785,
+                "w": 576,
+                "h": 1045
+              }
+            ],
+            "usage": 9
+          },
+          {
+            "material": "MDF 18 wood",
+            "materialLabel": "MDF 18 woodgrain",
+            "length": 2750,
+            "width": 1840,
+            "color": "#b58a5c",
+            "parts": [
+              {
+                "letter": "G",
+                "x": 10,
+                "y": 10,
+                "w": 2088,
+                "h": 813,
+                "rot": false
+              },
+              {
+                "letter": "G",
+                "x": 10,
+                "y": 827,
+                "w": 2088,
+                "h": 813,
+                "rot": false
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 2102,
+                "y": 10,
+                "w": 638,
+                "h": 1820
+              },
+              {
+                "x": 10,
+                "y": 1644,
+                "w": 2088,
+                "h": 186
+              }
+            ],
+            "usage": 67
+          }
+        ],
+        "bars": [],
+        "edges": [
+          {
+            "material": "MDF 18 white",
+            "materialLabel": "MDF 18 white",
+            "width": 22,
+            "meters": 14.2,
+            "buy": 16
+          },
+          {
+            "material": "MDF 18 wood",
+            "materialLabel": "MDF 18 woodgrain",
+            "width": 22,
+            "meters": 11.6,
+            "buy": 13
+          }
+        ],
+        "hardware": [
+          {
+            "item": "Cam lock 15 mm (cam + bolt)",
+            "qty": 8,
+            "unit": "pc"
+          },
+          {
+            "item": "Wood dowel 8×30 mm (glued)",
+            "qty": 4,
+            "unit": "pc"
+          },
+          {
+            "item": "Chipboard screw 4.0×50 mm",
+            "qty": 10,
+            "unit": "pc"
+          },
+          {
+            "item": "Panel pin 15 mm or screw 3.5×14 mm",
+            "qty": 50,
+            "unit": "pc"
+          },
+          {
+            "item": "Shelf pin 5 mm",
+            "qty": 24,
+            "unit": "pc"
+          },
+          {
+            "item": "Oval wardrobe rail 769 mm + 2 brackets",
+            "qty": 1,
+            "unit": "pc"
+          },
+          {
+            "item": "Chipboard screw 3.5×16 mm",
+            "qty": 22,
+            "unit": "pc"
+          },
+          {
+            "item": "Sliding door kit for 2 doors, 1.6 m track",
+            "qty": 1,
+            "unit": "pc"
+          },
+          {
+            "item": "Round flush pull 35 mm",
+            "qty": 2,
+            "unit": "pc"
+          }
+        ],
+        "shopping": [
+          {
+            "kind": "sheet",
+            "key": "HDF 3 white",
+            "group": "Sheets",
+            "item": "HDF 3 white (2750×1840 mm)",
+            "tip": "",
+            "qty": 1,
+            "unit": "sheet"
+          },
+          {
+            "kind": "sheet",
+            "key": "MDF 18 white",
+            "group": "Sheets",
+            "item": "MDF 18 white (2750×1840 mm)",
+            "tip": "the last sheet is only 9% used: ask for a half sheet or offcut",
+            "qty": 3,
+            "unit": "sheets"
+          },
+          {
+            "kind": "sheet",
+            "key": "MDF 18 wood",
+            "group": "Sheets",
+            "item": "MDF 18 woodgrain (2750×1840 mm)",
+            "tip": "",
+            "qty": 1,
+            "unit": "sheet"
+          },
+          {
+            "kind": "edge",
+            "key": "MDF 18 white",
+            "group": "Edge banding",
+            "item": "22 mm edge banding for MDF 18 white (14.2 m + 10%)",
+            "qty": 16,
+            "unit": "m"
+          },
+          {
+            "kind": "edge",
+            "key": "MDF 18 wood",
+            "group": "Edge banding",
+            "item": "22 mm edge banding for MDF 18 woodgrain (11.6 m + 10%)",
+            "qty": 13,
+            "unit": "m"
+          },
+          {
+            "kind": "hardware",
+            "key": "Cam lock 15 mm (cam + bolt)",
+            "group": "Hardware & supplies",
+            "item": "Cam lock 15 mm (cam + bolt)",
+            "qty": 8,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Wood dowel 8×30 mm (glued)",
+            "group": "Hardware & supplies",
+            "item": "Wood dowel 8×30 mm (glued)",
+            "qty": 4,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Chipboard screw 4.0×50 mm",
+            "group": "Hardware & supplies",
+            "item": "Chipboard screw 4.0×50 mm",
+            "qty": 10,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Panel pin 15 mm or screw 3.5×14 mm",
+            "group": "Hardware & supplies",
+            "item": "Panel pin 15 mm or screw 3.5×14 mm",
+            "qty": 50,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Shelf pin 5 mm",
+            "group": "Hardware & supplies",
+            "item": "Shelf pin 5 mm",
+            "qty": 24,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Oval wardrobe rail 769 mm + 2 brackets",
+            "group": "Hardware & supplies",
+            "item": "Oval wardrobe rail 769 mm + 2 brackets",
+            "qty": 1,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Chipboard screw 3.5×16 mm",
+            "group": "Hardware & supplies",
+            "item": "Chipboard screw 3.5×16 mm",
+            "qty": 22,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Sliding door kit for 2 doors, 1.6 m track",
+            "group": "Hardware & supplies",
+            "item": "Sliding door kit for 2 doors, 1.6 m track",
+            "qty": 1,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Round flush pull 35 mm",
+            "group": "Hardware & supplies",
+            "item": "Round flush pull 35 mm",
+            "qty": 2,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "glue",
+            "group": "Hardware & supplies",
+            "item": "PVA wood glue (for panel joints)",
+            "qty": 1,
+            "unit": "bottle"
+          }
+        ],
+        "errors": []
+      },
+      "audit": {
+        "errors": [],
+        "warnings": [
+          "Wardrobe: \"Wardrobe – shelf\" (MDF 18 white, 772 mm span) should sag ~5.1 mm over time under 50 kg/m² — the visible limit is ~3.9 mm. Add a centre support, a thicker board or a batten under the front edge.",
+          "Wardrobe: at 2200 mm tall, anchor it to the wall with brackets and plugs — recommended for any tall piece, especially with children around."
+        ],
+        "ok": [
+          "Wardrobe: no parts intersect."
+        ],
+        "calcs": [
+          {
+            "item": "Wardrobe",
+            "part": "Wardrobe – shelf",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Wardrobe",
+            "part": "Wardrobe – shelf",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Wardrobe",
+            "part": "Wardrobe – shelf",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Wardrobe",
+            "part": "Wardrobe – shelf",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Wardrobe",
+            "part": "Wardrobe – shelf",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Wardrobe",
+            "part": "Wardrobe – shelf",
+            "kind": "panel",
+            "span": 772,
+            "load": 50,
+            "defl": 5.1,
+            "limit": 3.9
+          },
+          {
+            "item": "Wardrobe",
+            "part": "",
+            "kind": "tip",
+            "factor": 23.12,
+            "load": 22.7,
+            "drawers": true,
+            "mass": 170.3
+          }
+        ],
+        "masses": [
+          {
+            "item": "Wardrobe",
+            "mass": 170.3
+          }
+        ]
+      },
+      "generated": "2026-12-14T02:20:42.465Z",
+      "quote": {
+        "currency": "USD",
+        "prices": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "extras": [],
+        "hours": 3.5,
+        "hoursEstimated": true,
+        "rate": null,
+        "margin": 0
+      }
+    }
+  }
+}

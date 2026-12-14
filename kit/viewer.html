@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="__LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root{
+  --paper:#f5f1ea; --paper2:#ece6db; --ink:#1f1d1a; --ink2:#5b554c; --line:#d6cdbd;
+  --pencil:#e2591b; --pencil-light:#fbe3d6; --ok:#2f7d4f; --warn:#b7791f; --err:#b42318;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);font:14px/1.45 var(--sans)}
+button{font:inherit;color:inherit;cursor:pointer}
+header{display:flex;align-items:center;gap:16px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--paper);flex-wrap:wrap}
+header h1{font-size:17px;margin:0;font-weight:700;letter-spacing:-.01em}
+header .sub{color:var(--ink2);font-size:12.5px}
+header .langs{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden;background:#fff}
+header .langs button{border:0;background:none;padding:6px 10px;font-size:12.5px;font-weight:700;color:var(--ink2)}
+header .langs button.on{background:var(--ink);color:#fff}
+header .langs:empty{display:none}
+header .variants{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+header .variants:empty{display:none}
+header .variants button{border:1px solid var(--line);background:#fff;border-radius:16px;padding:4px 12px;font-size:12.5px}
+header .variants button.on{background:var(--pencil);border-color:var(--pencil);color:#fff}
+.ctrl .tool,.ctrl .units button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 7px;font-size:12px}
+.ctrl .tool.on,.ctrl .units button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ctrl .units{display:inline-flex;gap:0}
+.ctrl .units button:first-child{border-radius:6px 0 0 6px}.ctrl .units button:last-child{border-radius:0 6px 6px 0;border-left:0}
+.prm{display:grid;grid-template-columns:1fr 130px;gap:8px 10px;align-items:center;font-size:13px}
+.prm input,.prm select{font:inherit;font-family:var(--mono);padding:5px 7px;border:1px solid var(--line);border-radius:6px;width:100%;text-align:right}
+.prm small{color:var(--ink2);display:block;font-size:11px}
+header .actions{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:#fff;border-radius:7px;padding:6px 11px;font-size:13px}
+.btn:hover{border-color:var(--ink2)}
+.btn.prim{background:var(--ink);color:#fff;border-color:var(--ink)}
+.menu{position:relative}
+.menu .items{display:none;position:absolute;right:0;top:110%;background:#fff;border:1px solid var(--line);border-radius:9px;box-shadow:0 8px 24px #0002;min-width:230px;z-index:20;padding:4px}
+.menu.open .items{display:block}
+.menu .items button{display:block;width:100%;text-align:left;border:0;background:none;padding:8px 10px;border-radius:6px;font-size:13px}
+.menu .items button:hover{background:var(--paper)}
+.menu .items small{color:var(--ink2);display:block;font-size:11.5px}
+main{display:grid;grid-template-columns:1fr 460px;height:calc(100% - 55px)}
+#view{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#fbf9f5,#e9e3d8)}
+#view canvas{display:block}
+#panel{border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0;background:#fbf9f5}
+.tabs{display:flex;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{flex:1;border:0;background:none;padding:11px 7px;font-size:12.5px;font-weight:600;color:var(--ink2);border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button.active{color:var(--ink);border-bottom-color:var(--pencil)}
+.tabs .badge{display:inline-block;min-width:17px;padding:0 5px;border-radius:9px;font-size:11px;background:var(--warn);color:#fff;margin-left:4px}
+.content{flex:1;overflow:auto;padding:14px 16px 40px}
+.ctrl{position:absolute;left:12px;bottom:12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#fffd;backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:12.5px;max-width:calc(100% - 24px)}
+.ctrl label{display:flex;align-items:center;gap:5px;white-space:nowrap}
+.ctrl input[type=range]{width:110px;accent-color:var(--pencil)}
+.ctrl .sep{width:1px;height:18px;background:var(--line)}
+.ctrl .cam button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 7px;font-size:12px}
+#info{position:absolute;right:12px;top:12px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:220px;max-width:300px;box-shadow:0 6px 18px #0001;display:none;font-size:13px}
+#info .t{font-weight:700;margin-bottom:4px;display:flex;gap:8px;align-items:center}
+#info .m{font-family:var(--mono);font-size:12.5px}
+#info .x{position:absolute;right:8px;top:6px;border:0;background:none;font-size:16px;color:var(--ink2)}
+#stepBar{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:10px;padding:7px 8px 7px 14px;display:none;align-items:center;gap:10px;font-size:13px;max-width:calc(100% - 24px);box-shadow:0 6px 18px #0003}
+#stepBar b{color:#ffb38a}
+#stepBar button{border:0;background:#ffffff1f;color:#fff;border-radius:6px;padding:4px 9px}
+.tag{font:700 11px/1 var(--mono);background:var(--ink);color:#fff;padding:3px 5px;border-radius:4px;pointer-events:none;white-space:nowrap}
+.tag.sel{background:var(--pencil)}
+.dim{font:600 11.5px/1 var(--mono);color:var(--pencil);background:#fffe;padding:2px 4px;border-radius:3px;pointer-events:none;white-space:nowrap}
+.dim.room{color:var(--ink2)}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);margin:18px 0 8px;font-weight:700}
+h2:first-child{margin-top:2px}
+.step{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;background:#fff;cursor:pointer}
+.step.current{border-color:var(--pencil);box-shadow:0 0 0 3px var(--pencil-light)}
+.step .n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:11.5px;font-weight:700;margin-right:6px}
+.step.current .n{background:var(--pencil)}
+.step .tt{font-weight:650}
+.step .body{display:none;margin-top:8px;color:#333}
+.step.current .body{display:block}
+.step .list{margin:8px 0 0;padding:0;list-style:none;font-size:12.5px}
+.step .list li{padding:2px 0}
+.step .tip{margin-top:8px;background:var(--paper);border-left:3px solid var(--pencil);padding:6px 9px;font-size:12.5px;border-radius:0 6px 6px 0}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.chip{font:700 11px/1 var(--mono);padding:4px 6px;border-radius:5px;background:var(--paper2);border:1px solid var(--line)}
+.itemTitle{font-size:12px;font-weight:700;color:var(--pencil);margin:14px 0 6px;text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{text-align:left;font-weight:600;color:var(--ink2);font-size:11.5px;border-bottom:1px solid var(--line);padding:5px 4px}
+td{border-bottom:1px solid #e9e2d6;padding:6px 4px;vertical-align:top}
+td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+td.mono{white-space:nowrap}
+tr.part{cursor:pointer}
+tr.part:hover,tr.part.sel{background:var(--pencil-light)}
+.letter{display:inline-grid;place-items:center;min-width:24px;height:22px;border-radius:5px;font:700 12px var(--mono);color:#fff;background:var(--ink);padding:0 4px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;border:1px solid #0003;vertical-align:-1px;margin-right:4px}
+.muted{color:var(--ink2)}
+.mono{font-family:var(--mono)}
+.svgbox{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px;margin-bottom:10px}
+.svgbox .hd{display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:6px}
+.buy{display:flex;gap:9px;align-items:flex-start;padding:7px 0;border-bottom:1px solid #e9e2d6}
+.buy input{margin-top:3px;accent-color:var(--ok)}
+.buy .q{margin-left:auto;font-family:var(--mono);white-space:nowrap;font-weight:600}
+.buy.done span{text-decoration:line-through;color:var(--ink2)}
+.alert{padding:8px 10px;border-radius:8px;margin-bottom:6px;font-size:13px}
+.alert.err{background:#fde8e6;border:1px solid #f4b8b1}
+.alert.warn{background:#fdf3dc;border:1px solid #efd59a}
+.alert.ok{background:#e6f3ea;border:1px solid #b6dcc3}
+ul.assume{padding-left:18px;margin:6px 0} ul.assume li{margin:3px 0}
+.sizes{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:13px}
+.sizes .mono{text-align:right}
+#print{display:none}
+@media (max-width:900px){
+  main{grid-template-columns:1fr;grid-template-rows:55vh auto;height:auto}
+  #panel{border-left:0;border-top:1px solid var(--line)}
+  .ctrl input[type=range]{width:80px}
+}
+#print .labels{display:grid;grid-template-columns:repeat(3,70mm);grid-auto-rows:37mm}
+#print .label{box-sizing:border-box;padding:2.2mm 3mm;border:0.2mm dashed #bbb;overflow:hidden;font:9pt/1.15 var(--sans);color:#000;display:flex;flex-direction:column;justify-content:space-between}
+#print .label .lt{display:flex;gap:2.5mm;align-items:center}
+#print .label .lL{font:800 20pt/1 var(--mono);border:0.5mm solid #000;border-radius:1.5mm;padding:0.6mm 1.6mm;min-width:9mm;text-align:center}
+#print .label .lN{font-weight:700;font-size:8.6pt;line-height:1.15}
+#print .label small{font-weight:400;font-size:6.8pt;color:#333}
+#print .label .lM{font:700 9.5pt/1.1 var(--mono)}
+#print .label .lb{display:flex;justify-content:space-between;align-items:flex-end;font-size:7.5pt;line-height:1.1}
+#print .label .le{display:flex;flex-direction:column;align-items:center}
+@media print{
+  body.printing-labels header, body.printing-labels main{display:none!important}
+  body.printing-labels #print{display:block;padding:0}
+  body.printing-labels #print .label{break-inside:avoid}
+  body.printing-labels{background:#fff}
+
+  header .actions,#view,#panel{display:none!important}
+  main{display:block;height:auto}
+  #print{display:block;padding:0 4mm}
+  #print img{width:100%;border:1px solid #ccc;margin:6px 0 10px}
+  #print .pb{page-break-before:always}
+  #print table{font-size:11px}
+}
+</style>
+<script>/*__THREE__*/</script>
+<script>/*__CAD__*/</script>
+<script>/*__KIT__*/</script>
+</head>
+<body>
+<header>
+  <div>
+    <h1 id="title"></h1>
+    <div class="sub" id="subtitle"></div>
+    <div class="variants" id="variants"></div>
+  </div>
+  <div class="actions">
+    <div class="langs" id="langs"></div>
+    <div class="menu" id="dlMenu">
+      <button class="btn" id="btnDl" data-i="download"></button>
+      <div class="items">
+        <button data-dl="csv"><span data-i="dlCsv"></span><small data-i="dlCsvSub"></small></button>
+        <button data-dl="stl"><span data-i="dlStl"></span><small data-i="dlStlSub"></small></button>
+        <button data-dl="obj"><span data-i="dlObj"></span><small data-i="dlObjSub"></small></button>
+        <button data-dl="step"><span data-i="dlStep"></span><small data-i="dlStepSub"></small></button>
+        <button data-dl="dxf"><span data-i="dlDxf"></span><small data-i="dlDxfSub"></small></button>
+        <button data-dl="dxfcut"><span data-i="dlDxfCut"></span><small data-i="dlDxfCutSub"></small></button>
+        <button data-dl="json"><span data-i="dlJson"></span><small data-i="dlJsonSub"></small></button>
+      </div>
+    </div>
+    <button class="btn prim" id="btnPrint" data-i="print"></button>
+  </div>
+</header>
+<main>
+  <section id="view">
+    <div id="stepBar"></div>
+    <div id="info"><button class="x" id="infoX">×</button><div id="infoC"></div></div>
+    <div class="ctrl">
+      <label><span data-i="explode"></span><input type="range" id="explode" min="0" max="1" step="0.01" value="0"></label>
+      <span class="sep"></span>
+      <label><input type="checkbox" id="chkHw" checked><span data-i="hw"></span></label>
+      <label><input type="checkbox" id="chkXray"><span data-i="xray"></span></label>
+      <label><input type="checkbox" id="chkRoom" checked><span data-i="room"></span></label>
+      <label><input type="checkbox" id="chkDims" checked><span data-i="dims"></span></label>
+      <label><input type="checkbox" id="chkTags"><span data-i="letters"></span></label>
+      <span class="sep"></span>
+      <button class="tool" id="btnMeasure" data-i="measure"></button>
+      <span class="units"><button data-u="mm">mm</button><button data-u="in">in</button></span>
+      <span class="sep"></span>
+      <span class="cam"><button data-cam="iso">3D</button> <button data-cam="front" data-i="front"></button> <button data-cam="side" data-i="side"></button> <button data-cam="top" data-i="plan"></button></span>
+    </div>
+  </section>
+  <aside id="panel">
+    <nav class="tabs" id="tabs">
+      <button data-tab="adjust" data-i="tAdjust" style="display:none"></button>
+      <button data-tab="assembly" class="active" data-i="tAssembly"></button>
+      <button data-tab="parts" data-i="tParts"></button>
+      <button data-tab="cutting" data-i="tCutting"></button>
+      <button data-tab="shopping" data-i="tShopping"></button>
+      <button data-tab="quote" data-i="tQuote"></button>
+      <button data-tab="project" data-i="tProject"></button>
+    </nav>
+    <div class="content" id="content"></div>
+  </aside>
+</main>
+<div id="print"></div>
+
+<script>
+(() => {
+const EMBED = /*__DATA__*/null;
+// view state lives in the URL hash: lang, u (mm|in), v (concept), p (edited dimensions)
+const H = new URLSearchParams(location.hash.slice(1));
+const go = (changes) => { for (const [k, v] of Object.entries(changes)) v == null ? H.delete(k) : H.set(k, v); location.hash = H.toString(); location.reload(); };
+const VARIANT = EMBED.variants ? Math.min(+H.get('v') || 0, EMBED.variants.length - 1) : null;
+let BUNDLE = EMBED.variants ? EMBED.variants[VARIANT].bundle : EMBED;
+let PARAMS = EMBED.params ? { ...EMBED.values } : null, REBUILD_ERR = null;
+if (EMBED.params && H.get('p') && window.__KIT) {
+  try { Object.assign(PARAMS, JSON.parse(H.get('p'))); BUNDLE = window.__KIT.rebuild(PARAMS); }
+  catch (e) { REBUILD_ERR = e.message; PARAMS = { ...EMBED.values }; BUNDLE = EMBED; }
+}
+const want = H.get('lang');
+const LANG = BUNDLE.langs[want] ? want : BUNDLE.default;
+const D = BUNDLE.langs[LANG];
+const UNITS = H.get('u') === 'in' ? 'in' : 'mm';
+window.__D = D;
+document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : LANG;
+const { THREE, OrbitControls, CSS2DRenderer, CSS2DObject, STLExporter, OBJExporter } = window.__TK; // Three.js r170 embedded: works offline
+
+const UI = {
+  pt: {
+    download: 'Baixar ▾', print: 'Imprimir / PDF',
+    dlCsv: 'Lista de corte (.csv)', dlCsvSub: 'Abre no Excel / envia para a marcenaria',
+    dlStl: 'Modelo 3D (.stl)', dlStlSub: 'SketchUp, Fusion, Blender, impressão 3D',
+    dlObj: 'Modelo 3D (.obj)', dlObjSub: 'SketchUp, Blender, 3ds Max',
+    dlStep: 'CAD 3D (.step)', dlStepSub: 'Fusion, SolidWorks, FreeCAD, Inventor — uma peça por sólido',
+    dlDxf: 'Peças com furação (.dxf)', dlDxfSub: 'AutoCAD, CNC — contornos e furos por camada',
+    dlDxfCut: 'Plano de corte (.dxf)', dlDxfCutSub: 'Chapas com as peças posicionadas',
+    dlJson: 'Projeto (.json)', dlJsonSub: 'Para reabrir e editar com a skill',
+    explode: 'Explodir', hw: 'Ferragens', xray: 'Raio-X', detail: '🔍 Ver o encaixe de perto', room: 'Cômodo', dims: 'Cotas', letters: 'Letras', front: 'Frente', side: 'Lado', plan: 'Planta',
+    tAssembly: 'Montagem', tParts: 'Peças', tCutting: 'Plano de corte', tShopping: 'Compras', tProject: 'Projeto',
+    assemblyHelp: 'Clique em um passo para ver as peças entrando no lugar. Use ◀ ▶ no topo da vista.',
+    hardware: 'Ferragens e insumos', tools: 'Ferramentas',
+    sheets: 'Chapas', tubes: 'Metalon', part: 'Peça', qty: 'Qtd', lwt: 'C × L × E', edge: 'Fita', length: 'Comprimento', profile: 'Perfil',
+    edgeHelp: 'C = comprimento, L = largura, E = espessura. Fita "1C" = fita em 1 borda do comprimento; "2L" = nas 2 bordas da largura.',
+    grainHelp: ' Em chapas com veio, o veio corre no comprimento.',
+    cuts: 'cortes', wall: 'parede', units: 'un.', edgeBand: 'Fita de borda', grainLen: 'veio no comprimento',
+    sheetHelp: 'Plano sugerido para a seccionadora (disco 4 mm, refile 10 mm). Leve a lista de corte (.csv) para a loja — ela costuma refazer o plano no software dela.',
+    sheet: 'chapa', used: 'usado', barsTitle: 'Barras de tubo (6 m)', barHelp: 'Corte as peças maiores primeiro. Desconto de 3 mm por corte (disco).', bar: 'barra', offcut: 'sobra',
+    noParts: 'Nenhuma peça.', shopHelp: 'Quantidades de parafusos já incluem a montagem completa; compre ~10% a mais. Medidas de chapa e preços variam por fornecedor.',
+    calcsTitle: 'Peso e cálculos', weight: 'Peso', tipF: 'Tombamento', tipHelp: (kg, dr) => `fator com ${kg} kg ${dr ? 'numa gaveta aberta' : 'na borda da frente'} (≥ 1,5 ok)`, sag: 'Flecha', sagHelp: 'Maiores flechas a longo prazo (limite = vão/200 para chapas, vão/250 para tubos).', spanL: 'vão', loadL: 'carga',
+    overall: 'Medidas gerais', whd: 'Largura × altura × profundidade.', ceiling: 'pé-direito', assumptions: 'Medidas e decisões assumidas', notes: 'Notas', checks: 'Verificações',
+    step: 'Passo', all: 'Ver tudo', partsList: 'Lista de peças', cuttingPlan: 'Plano de corte', assembly: 'Montagem', shopping: 'Compras',
+    tubesInfo: (s, w) => `${s[0]}×${s[1]} parede ${w}`,
+    cutSize: 'Corte (mm)', cutHelp: (t) => ` Medida de corte = medida final − ${t} mm de fita em cada borda com fita.`,
+    offcuts: 'Sobras aproveitáveis', labelsBtn: '🏷️ Imprimir etiquetas das peças', labelsHelp: 'Folha A4 com 24 etiquetas (3 × 8, 70 × 37 mm). Cole cada etiqueta na peça logo depois do corte.',
+    lblFinal: 'final', lblCut: 'corte', lblEdge: 'fita',
+    measure: '📏 Medir', tAdjust: 'Medidas', adjHelp: 'Mude as medidas e clique em Aplicar: peças, plano de corte, passo a passo, orçamento e arquivos CAD são recalculados aqui mesmo.', adjApply: 'Aplicar', adjReset: 'Voltar ao original', adjErr: 'Não deu para montar com essas medidas:', adjMm: 'mm', record: '🎬 Gravar vídeo da montagem', recording: 'Gravando… não mude de aba', measureHint: 'Clique em dois pontos do móvel para medir.', concepts: 'Opções',
+    tQuote: 'Orçamento', qItem: 'Item', qQty: 'Qtd', qUnit: 'Preço unit.', qSub: 'Subtotal',
+    qMaterials: 'Materiais', qLabor: 'Mão de obra', qHours: 'horas', qRate: 'por hora', qEstimated: 'estimativa — ajuste',
+    qMargin: 'Margem / lucro', qTotal: 'Total', qMissing: (n) => `${n} ${n === 1 ? 'item sem preço' : 'itens sem preço'} — preencha os campos em amarelo.`,
+    qExtras: 'Outros', qHelp: 'Digite os preços unitários. Eles ficam salvos neste navegador e já aparecem preenchidos nos próximos projetos.',
+    qPrint: '🖨️ Imprimir orçamento', qTitle: 'Orçamento', qDate: 'Data', qClient: 'Cliente', qNote: 'Valores estimados com base na lista de materiais. Sujeito a confirmação de preços com fornecedores.',
+    qReset: 'Limpar preços salvos',
+  },
+  en: {
+    download: 'Download ▾', print: 'Print / PDF',
+    dlCsv: 'Cut list (.csv)', dlCsvSub: 'Open in Excel / send to the panel shop',
+    dlStl: '3D model (.stl)', dlStlSub: 'SketchUp, Fusion, Blender, 3D printing',
+    dlObj: '3D model (.obj)', dlObjSub: 'SketchUp, Blender, 3ds Max',
+    dlStep: 'CAD 3D (.step)', dlStepSub: 'Fusion, SolidWorks, FreeCAD, Inventor — one solid per part',
+    dlDxf: 'Parts with drilling (.dxf)', dlDxfSub: 'AutoCAD, CNC — outlines and holes by layer',
+    dlDxfCut: 'Cutting plan (.dxf)', dlDxfCutSub: 'Sheets with the parts laid out',
+    dlJson: 'Project (.json)', dlJsonSub: 'To reopen and edit with the skill',
+    explode: 'Explode', hw: 'Hardware', xray: 'X-ray', detail: '🔍 Zoom into the joint', room: 'Room', dims: 'Dimensions', letters: 'Letters', front: 'Front', side: 'Side', plan: 'Plan',
+    tAssembly: 'Assembly', tParts: 'Parts', tCutting: 'Cutting plan', tShopping: 'Shopping', tProject: 'Project',
+    assemblyHelp: 'Click a step to watch its parts move into place. Use ◀ ▶ at the top of the view.',
+    hardware: 'Hardware & supplies', tools: 'Tools',
+    sheets: 'Sheets', tubes: 'Steel tube', part: 'Part', qty: 'Qty', lwt: 'L × W × T', edge: 'Edge', length: 'Length', profile: 'Profile',
+    edgeHelp: 'L = length, W = width, T = thickness. Edge "1L" = banding on 1 long edge; "2W" = on both short edges.',
+    grainHelp: ' On grained boards the grain runs along the length.',
+    cuts: 'cuts', wall: 'wall', units: 'pcs', edgeBand: 'Edge banding', grainLen: 'grain along length',
+    sheetHelp: 'Suggested plan for a panel saw (4 mm kerf, 10 mm trim). Send the cut list (.csv) to the shop — they usually re-optimise it in their own software.',
+    sheet: 'sheet', used: 'used', barsTitle: 'Tube bars (6 m)', barHelp: 'Cut the longest pieces first. 3 mm kerf per cut (disc).', bar: 'bar', offcut: 'offcut',
+    noParts: 'No parts.', shopHelp: 'Screw counts cover the whole assembly; buy ~10% extra. Sheet sizes and prices vary by supplier.',
+    calcsTitle: 'Weight and checks', weight: 'Weight', tipF: 'Tipping', tipHelp: (kg, dr) => `factor with ${kg} kg ${dr ? 'on an open drawer' : 'on the front edge'} (≥ 1.5 ok)`, sag: 'Sag', sagHelp: 'Largest long-term deflections (limit = span/200 for panels, span/250 for tubes).', spanL: 'span', loadL: 'load',
+    overall: 'Overall dimensions', whd: 'Width × height × depth.', ceiling: 'ceiling', assumptions: 'Assumed sizes and decisions', notes: 'Notes', checks: 'Checks',
+    step: 'Step', all: 'Show all', partsList: 'Parts list', cuttingPlan: 'Cutting plan', assembly: 'Assembly', shopping: 'Shopping',
+    tubesInfo: (s, w) => `${s[0]}×${s[1]} wall ${w}`,
+    cutSize: 'Cut (mm)', cutHelp: (t) => ` Cut size = finished size − ${t} mm of edge banding on each banded edge.`,
+    offcuts: 'Reusable offcuts', labelsBtn: '🏷️ Print part labels', labelsHelp: 'A4 sheet with 24 labels (3 × 8, 70 × 37 mm). Stick each label on its part right after cutting.',
+    lblFinal: 'finished', lblCut: 'cut', lblEdge: 'edge',
+    measure: '📏 Measure', tAdjust: 'Dimensions', adjHelp: 'Change the dimensions and click Apply: parts, cutting plan, assembly steps, quote and CAD files are recalculated right here.', adjApply: 'Apply', adjReset: 'Back to original', adjErr: 'Could not build with these values:', adjMm: 'mm', record: '🎬 Record assembly video', recording: 'Recording… keep this tab open', measureHint: 'Click two points on the furniture to measure.', concepts: 'Options',
+    tQuote: 'Quote', qItem: 'Item', qQty: 'Qty', qUnit: 'Unit price', qSub: 'Subtotal',
+    qMaterials: 'Materials', qLabor: 'Labour', qHours: 'hours', qRate: 'per hour', qEstimated: 'estimate — adjust',
+    qMargin: 'Margin / profit', qTotal: 'Total', qMissing: (n) => `${n} item${n === 1 ? '' : 's'} without a price — fill in the yellow fields.`,
+    qExtras: 'Other', qHelp: 'Type the unit prices. They are saved in this browser and pre-filled in your next projects.',
+    qPrint: '🖨️ Print quote', qTitle: 'Quote', qDate: 'Date', qClient: 'Client', qNote: 'Estimated from the bill of materials. Prices subject to supplier confirmation.',
+    qReset: 'Clear saved prices',
+  },
+};
+const L = UI[D.lang] || UI.en;
+if (new URLSearchParams(location.hash.slice(1)).get('u') === 'in') L.cutSize = L.cutSize.replace('mm', 'in');
+const LOC = D.lang === 'pt' ? 'pt-BR' : 'en-US';
+document.querySelectorAll('[data-i]').forEach((el) => (el.textContent = L[el.dataset.i]));
+document.title = D.name;
+// language switch: swaps every text (UI, steps, parts, warnings) — geometry is the same
+const langNames = { pt: 'PT', en: 'EN' };
+const codes = Object.keys(BUNDLE.langs);
+if (codes.length > 1) {
+  document.getElementById('langs').innerHTML = codes.map((c) => `<button data-lang="${c}" class="${c === LANG ? 'on' : ''}" title="${c === 'pt' ? 'Português' : 'English'}">${langNames[c] || c.toUpperCase()}</button>`).join('');
+  document.querySelectorAll('[data-lang]').forEach((b) => (b.onclick = () => {
+    if (b.dataset.lang === LANG) return;
+    go({ lang: b.dataset.lang });
+  }));
+}
+
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const nf = (v, d = 0) => Number(v).toLocaleString(LOC, { maximumFractionDigits: d });
+// lengths in the chosen unit: mm, or inches to the nearest 1/16"
+function inch(v) {
+  const t = v / 25.4; let w = Math.floor(t), f = Math.round((t - w) * 16);
+  if (f === 16) { w++; f = 0; }
+  let n = f, d = 16; while (n && n % 2 === 0) { n /= 2; d /= 2; }
+  return `${w}${f ? ` ${n}/${d}` : ''}"`;
+}
+const mm = (v) => (UNITS === 'in' ? inch(v) : nf(v, 1));
+const U = UNITS === 'in' ? '' : ' mm';                      // suffix after mm() values
+const lens = (arr, d = 0) => (UNITS === 'in' ? arr.map(inch).join(' × ') : arr.map((v) => nf(v, d)).join(' × ') + ' mm');
+
+// ---------- header ----------
+$('#title').textContent = D.name;
+const sizeLine = D.items.map((f) => `${f.name}: ${lens(f.bounds.dims)}`);
+$('#subtitle').textContent = (D.room ? `${D.room.name} ${nf(D.room.width / 1000, 2)} × ${nf(D.room.depth / 1000, 2)} m · ` : '') + sizeLine.join(' · ');
+
+// ---------- scene ----------
+const view = $('#view');
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+view.prepend(renderer.domElement);
+const labelR = new CSS2DRenderer();
+labelR.domElement.style.cssText = 'position:absolute;inset:0;pointer-events:none';
+view.append(labelR.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xf1ece3);
+const camera = new THREE.PerspectiveCamera(38, 1, 10, 80000);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.maxPolarAngle = Math.PI * 0.495;
+scene.add(new THREE.HemisphereLight(0xffffff, 0xd8cfc0, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 1.6);
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0004;
+scene.add(sun, sun.target);
+
+const room = D.room;
+const root = new THREE.Group(); scene.add(root);
+const roomGroup = new THREE.Group(); root.add(roomGroup);
+const roomDims = new THREE.Group(); root.add(roomDims);
+const walls = [];
+
+const matCache = new Map();
+function material(color, type) {
+  const k = color + type;
+  if (!matCache.has(k)) matCache.set(k, new THREE.MeshStandardMaterial({ color, roughness: type === 'tube' ? 0.45 : 0.78, metalness: type === 'tube' ? 0.35 : 0 }));
+  return matCache.get(k);
+}
+const matSel = new THREE.MeshStandardMaterial({ color: 0xe2591b, roughness: 0.6, emissive: 0x6b1e00, emissiveIntensity: 0.35 });
+const matCur = new THREE.MeshStandardMaterial({ color: 0xf08a4b, roughness: 0.6, emissive: 0x8a3000, emissiveIntensity: 0.25 });
+
+function toMinCorner(g) { g.computeBoundingBox(); const b = g.boundingBox; g.translate(-b.min.x, -b.min.y, -b.min.z); return g; }
+function partGeometry(p) {
+  if (p.type === 'tube') {
+    const [a, b] = p.section, t = p.wall;
+    const s = new THREE.Shape();
+    s.moveTo(-a / 2, -b / 2); s.lineTo(a / 2, -b / 2); s.lineTo(a / 2, b / 2); s.lineTo(-a / 2, b / 2); s.closePath();
+    const h = new THREE.Path();
+    h.moveTo(-a / 2 + t, -b / 2 + t); h.lineTo(-a / 2 + t, b / 2 - t); h.lineTo(a / 2 - t, b / 2 - t); h.lineTo(a / 2 - t, -b / 2 + t); h.closePath();
+    s.holes.push(h);
+    const g = new THREE.ExtrudeGeometry(s, { depth: p.length, bevelEnabled: false });
+    if (p.axis === 'x') g.rotateY(Math.PI / 2);
+    if (p.axis === 'y') g.rotateX(-Math.PI / 2);
+    return toMinCorner(g);
+  }
+  if (p.notch && p.thicknessAxis === 'y') {
+    const [w, , d] = p.dims, [ra, rb] = p.notch;
+    const s = new THREE.Shape();
+    s.moveTo(ra, 0); s.lineTo(w - ra, 0); s.lineTo(w - ra, rb); s.lineTo(w, rb); s.lineTo(w, d - rb); s.lineTo(w - ra, d - rb);
+    s.lineTo(w - ra, d); s.lineTo(ra, d); s.lineTo(ra, d - rb); s.lineTo(0, d - rb); s.lineTo(0, rb); s.lineTo(ra, rb); s.closePath();
+    const g = new THREE.ExtrudeGeometry(s, { depth: p.dims[1], bevelEnabled: false });
+    g.rotateX(Math.PI / 2);
+    return toMinCorner(g);
+  }
+  return toMinCorner(new THREE.BoxGeometry(...p.dims));
+}
+
+// ---------- furniture ----------
+const meshes = new Map(); // id -> { mesh, part, base, explode, label, mat, item }
+const furn = [];
+D.items.forEach((f) => {
+  const grp = new THREE.Group();
+  grp.position.set(f.transform.x, 0, f.transform.z);
+  grp.rotation.y = (f.transform.rot * Math.PI) / 180;
+  root.add(grp);
+  const c = new THREE.Vector3(...f.bounds.min.map((v, i) => (v + f.bounds.max[i]) / 2));
+  const span = Math.max(...f.bounds.dims);
+  furn.push({ grp, f });
+  for (const p of f.parts) {
+    const geo = partGeometry(p);
+    const mat = material(p.color, p.type);
+    const mesh = new THREE.Mesh(geo, mat);
+    mesh.castShadow = true; mesh.receiveShadow = true;
+    mesh.userData.id = p.id;
+    mesh.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo, 25), new THREE.LineBasicMaterial({ color: p.type === 'tube' ? 0x000000 : 0x6d6559, transparent: true, opacity: p.type === 'tube' ? 0.35 : 0.55 })));
+    const base = new THREE.Vector3(...p.pos);
+    mesh.position.copy(base);
+    const pc = new THREE.Vector3(...p.pos.map((v, i) => v + p.dims[i] / 2));
+    const explode = pc.clone().sub(c).multiplyScalar(0.9);
+    if (explode.length() < span * 0.08) explode.add(new THREE.Vector3(0, 0, span * 0.25));
+    const el = document.createElement('div'); el.className = 'tag'; el.textContent = p.letter;
+    const label = new CSS2DObject(el);
+    label.position.set(p.dims[0] / 2, p.dims[1] / 2, p.dims[2] / 2);
+    label.visible = false;
+    mesh.add(label);
+    grp.add(mesh);
+    meshes.set(p.id, { mesh, part: p, base, explode, label, mat, item: f.index });
+  }
+});
+
+// ---------- hardware / joints ----------
+const FEAT_MAT = {
+  screw: new THREE.MeshStandardMaterial({ color: 0xc9a227, metalness: 0.7, roughness: 0.35 }),
+  hole: new THREE.MeshStandardMaterial({ color: 0x2a2622, roughness: 1 }),
+  cup: new THREE.MeshStandardMaterial({ color: 0x3a342d, roughness: 1 }),
+  pin: new THREE.MeshStandardMaterial({ color: 0xb9bcc0, metalness: 0.8, roughness: 0.3 }),
+  hinge: new THREE.MeshStandardMaterial({ color: 0xa9adb3, metalness: 0.8, roughness: 0.35 }),
+  slide: new THREE.MeshStandardMaterial({ color: 0x9da2a8, metalness: 0.8, roughness: 0.4 }),
+  handle: new THREE.MeshStandardMaterial({ color: 0x8a8d91, metalness: 0.85, roughness: 0.3 }),
+  bracket: new THREE.MeshStandardMaterial({ color: 0x7b8087, metalness: 0.7, roughness: 0.45 }),
+  cap: new THREE.MeshStandardMaterial({ color: 0x111111, roughness: 0.9 }),
+  weld: new THREE.MeshStandardMaterial({ color: 0x8b8f96, metalness: 0.5, roughness: 0.8 }),
+  post: new THREE.MeshStandardMaterial({ color: 0x3b3e43, metalness: 0.6, roughness: 0.35 }),
+  dowel: new THREE.MeshStandardMaterial({ color: 0xd9b77a, roughness: 0.8 }),
+  cam: new THREE.MeshStandardMaterial({ color: 0xb9bcc0, metalness: 0.8, roughness: 0.3 }),
+};
+const AXV = { x: new THREE.Vector3(1, 0, 0), y: new THREE.Vector3(0, 1, 0), z: new THREE.Vector3(0, 0, 1) };
+function cylinder(dia, len, axis, dir, pos) {
+  const g = new THREE.CylinderGeometry(dia / 2, dia / 2, len, 20);
+  if (axis === 'x') g.rotateZ(Math.PI / 2);
+  if (axis === 'z') g.rotateX(Math.PI / 2);
+  const m = new THREE.Mesh(g);
+  m.position.copy(new THREE.Vector3(...pos).addScaledVector(AXV[axis], (dir * len) / 2));
+  return m;
+}
+const feats = []; // { obj, f, owner }
+D.items.forEach((f, i) => {
+  for (const ft of f.features || []) {
+    let obj;
+    const mat = FEAT_MAT[ft.kind] || FEAT_MAT.bracket;
+    if (['screw', 'hole', 'cup', 'pin', 'post', 'dowel', 'cam'].includes(ft.kind)) {
+      obj = new THREE.Group();
+      const body = cylinder(ft.kind === 'screw' ? ft.dia * 0.8 : ft.dia, ft.len, ft.axis, ft.dir, ft.pos);
+      body.material = ft.kind === 'pin' ? FEAT_MAT.hole : mat;
+      obj.add(body);
+      if (ft.kind === 'screw') { const head = cylinder(8, 1.5, ft.axis, -ft.dir, ft.pos); head.material = mat; obj.add(head); }
+      if (ft.kind === 'pin') { const pin = cylinder(5, 8, ft.axis, -ft.dir, ft.pos); pin.material = FEAT_MAT.pin; obj.add(pin); }
+      if (ft.kind === 'cup') obj.add(Object.assign(cylinder(ft.dia + 0.5, 0.6, ft.axis, -ft.dir, ft.pos), { material: FEAT_MAT.hinge }));
+    } else {
+      obj = new THREE.Mesh(new THREE.BoxGeometry(...ft.size), mat);
+      obj.position.set(ft.pos[0] + ft.size[0] / 2, ft.pos[1] + ft.size[1] / 2, ft.pos[2] + ft.size[2] / 2);
+    }
+    obj.traverse((o) => { if (o.isMesh) { o.castShadow = ft.kind !== 'hole' && ft.kind !== 'cup'; o.renderOrder = 2; } });
+    const base = obj.position.clone();
+    furn[i].grp.add(obj);
+    feats.push({ obj, f: ft, base, owner: ft.part ? meshes.get(ft.part) : null });
+  }
+});
+
+function dimLine(parent, a, b, text, isRoom = false) {
+  const g = new THREE.Group();
+  const dir = b.clone().sub(a).normalize();
+  const perp = Math.abs(dir.y) > 0.9 ? new THREE.Vector3(1, 0, 0) : new THREE.Vector3(0, 1, 0);
+  const tick = 40;
+  const pts = [a, b, a.clone().addScaledVector(perp, -tick), a.clone().addScaledVector(perp, tick), b.clone().addScaledVector(perp, -tick), b.clone().addScaledVector(perp, tick)];
+  g.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: isRoom ? 0x8c8274 : 0xe2591b, depthTest: false, transparent: true })));
+  const el = document.createElement('div'); el.className = 'dim' + (isRoom ? ' room' : ''); el.textContent = text;
+  const lab = new CSS2DObject(el); lab.position.copy(a.clone().add(b).multiplyScalar(0.5));
+  g.add(lab);
+  parent.add(g);
+  return g;
+}
+
+// ---------- room ----------
+function buildRoom() {
+  if (!room) {
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(40000, 40000), new THREE.ShadowMaterial({ opacity: 0.18 }));
+    floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true;
+    roomGroup.add(floor);
+    return;
+  }
+  const W = room.width, Dp = room.depth, H = room.height, T = 100;
+  const floor = new THREE.Mesh(new THREE.BoxGeometry(W + 2 * T, 20, Dp + 2 * T), new THREE.MeshStandardMaterial({ color: 0xe4dccd, roughness: 0.95 }));
+  floor.position.set(W / 2, -10, Dp / 2); floor.receiveShadow = true;
+  roomGroup.add(floor);
+  const grid = new THREE.GridHelper(Math.max(W, Dp) * 2, Math.round(Math.max(W, Dp) * 2 / 500), 0xcfc5b3, 0xd9d0c0);
+  grid.position.set(W / 2, 0.5, Dp / 2);
+  grid.material.transparent = true; grid.material.opacity = 0.55;
+  grid.material.clippingPlanes = [new THREE.Plane(new THREE.Vector3(1, 0, 0), 0), new THREE.Plane(new THREE.Vector3(-1, 0, 0), W), new THREE.Plane(new THREE.Vector3(0, 0, 1), 0), new THREE.Plane(new THREE.Vector3(0, 0, -1), Dp)];
+  renderer.localClippingEnabled = true;
+  roomGroup.add(grid);
+
+  // Each wall is drawn in a local frame where x = "to the right" for someone inside facing the wall
+  // (same convention as wallTransform in furniture.mjs) and -z points out of the room.
+  const defs = {
+    back:  { len: W,  o: [0, 0, 0],  rot: 0,             n: [0, 0, 1] },
+    right: { len: Dp, o: [W, 0, 0],  rot: -Math.PI / 2,  n: [-1, 0, 0] },
+    front: { len: W,  o: [W, 0, Dp], rot: Math.PI,       n: [0, 0, -1] },
+    left:  { len: Dp, o: [0, 0, Dp], rot: Math.PI / 2,   n: [1, 0, 0] },
+  };
+  for (const [name, d] of Object.entries(defs)) {
+    const s = new THREE.Shape();
+    s.moveTo(-T, 0); s.lineTo(d.len + T, 0); s.lineTo(d.len + T, H); s.lineTo(-T, H); s.closePath();
+    const openings = [], extras = [];
+    for (const o of room.doors.filter((o) => o.wall === name)) openings.push({ u: o.offset, w: o.width, v: 0, h: o.height, kind: 'door', ref: o });
+    for (const o of room.windows.filter((o) => o.wall === name)) openings.push({ u: o.offset, w: o.width, v: o.sill, h: o.height, kind: 'window', ref: o });
+    for (const a of openings) {
+      const h = new THREE.Path();
+      h.moveTo(a.u, a.v + 0.01); h.lineTo(a.u, a.v + a.h); h.lineTo(a.u + a.w, a.v + a.h); h.lineTo(a.u + a.w, a.v + 0.01); h.closePath();
+      s.holes.push(h);
+    }
+    const g = new THREE.ExtrudeGeometry(s, { depth: T, bevelEnabled: false });
+    const mesh = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: 0xf7f4ef, roughness: 0.95, side: THREE.DoubleSide }));
+    mesh.receiveShadow = true;
+    mesh.scale.set(1, 1, -1);
+    const wrap = new THREE.Group();
+    wrap.position.set(...d.o); wrap.rotation.y = d.rot;
+    wrap.add(mesh);
+    const ed = new THREE.LineSegments(new THREE.EdgesGeometry(g, 30), new THREE.LineBasicMaterial({ color: 0xbfb4a2, transparent: true, opacity: 1 }));
+    ed.scale.set(1, 1, -1);
+    wrap.add(ed);
+    for (const a of openings) {
+      if (a.kind === 'window') {
+        const glass = new THREE.Mesh(new THREE.PlaneGeometry(a.w, a.h), new THREE.MeshStandardMaterial({ color: 0xbfe0f2, transparent: true, opacity: 0.35, roughness: 0.1, side: THREE.DoubleSide }));
+        glass.position.set(a.u + a.w / 2, a.v + a.h / 2, -T / 2);
+        wrap.add(glass); extras.push(glass);
+      } else {
+        const right = a.ref.hinge === 'right';
+        const sgn = a.ref.swing === 'in' ? 1 : -1;
+        const cx = right ? a.u + a.w : a.u;
+        const pts = [];
+        for (let i = 0; i <= 24; i++) {
+          const th = (i / 24) * Math.PI / 2;
+          pts.push(new THREE.Vector3(right ? cx - Math.cos(th) * a.w : cx + Math.cos(th) * a.w, 2, sgn * Math.sin(th) * a.w));
+        }
+        pts.push(new THREE.Vector3(cx, 2, 0));
+        const arc = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({ color: 0x8c8274, dashSize: 40, gapSize: 30 }));
+        arc.computeLineDistances();
+        wrap.add(arc);
+        const leaf = new THREE.Mesh(new THREE.BoxGeometry(35, a.h, a.w), new THREE.MeshStandardMaterial({ color: 0xd9cbb4, roughness: 0.8, transparent: true, opacity: 0.6 }));
+        leaf.position.set(cx + (right ? -17 : 17), a.h / 2, sgn * a.w / 2);
+        wrap.add(leaf); extras.push(leaf);
+      }
+    }
+    roomGroup.add(wrap);
+    walls.push({ name, mesh, ed, extras, n: new THREE.Vector3(...d.n), o: new THREE.Vector3(...d.o) });
+  }
+  dimLine(roomDims, new THREE.Vector3(0, 2, Dp + 250), new THREE.Vector3(W, 2, Dp + 250), `${nf(W / 1000, 2)} m`, true);
+  dimLine(roomDims, new THREE.Vector3(W + 250, 2, 0), new THREE.Vector3(W + 250, 2, Dp), `${nf(Dp / 1000, 2)} m`, true);
+}
+
+const itemDims = [], vertDims = [];
+for (const F of furn) {
+  const { min, max, dims } = F.f.bounds;
+  const g = new THREE.Group(), off = 120;
+  dimLine(g, new THREE.Vector3(min[0], 0, max[2] + off), new THREE.Vector3(max[0], 0, max[2] + off), lens([dims[0]]));
+  vertDims.push(dimLine(g, new THREE.Vector3(max[0] + off, min[1], max[2]), new THREE.Vector3(max[0] + off, max[1], max[2]), lens([dims[1]])));
+  dimLine(g, new THREE.Vector3(max[0] + off, 0, min[2]), new THREE.Vector3(max[0] + off, 0, max[2]), lens([dims[2]]));
+  F.grp.add(g);
+  itemDims.push(g);
+}
+buildRoom();
+
+// ---------- camera ----------
+const box = new THREE.Box3();
+function frame(mode = 'iso', target = null) {
+  box.makeEmpty();
+  if (target) box.expandByObject(target);
+  else if (room) box.set(new THREE.Vector3(0, 0, 0), new THREE.Vector3(room.width, Math.min(room.height, 2400), room.depth));
+  else furn.forEach((F) => box.expandByObject(F.grp));
+  const c = box.getCenter(new THREE.Vector3());
+  const r = box.getSize(new THREE.Vector3()).length() / 2;
+  const dist = r / Math.sin((camera.fov * Math.PI) / 360) * 1.02;
+  const dirs = { iso: [0.85, 0.75, 1.15], front: [0, 0.18, 1], side: [1, 0.18, 0.02], top: [0.001, 1, 0.02] };
+  camera.position.copy(c).addScaledVector(new THREE.Vector3(...dirs[mode]).normalize(), dist);
+  controls.target.copy(c);
+  controls.update();
+  sun.position.copy(c).add(new THREE.Vector3(r * 0.8, r * 2.2, r * 1.4));
+  sun.target.position.copy(c);
+  const sc = sun.shadow.camera, R = r * 1.3;
+  sc.left = -R; sc.right = R; sc.top = R; sc.bottom = -R; sc.near = 10; sc.far = r * 6; sc.updateProjectionMatrix();
+}
+$$('[data-cam]').forEach((b) => (b.onclick = () => frame(b.dataset.cam)));
+function resize() {
+  const w = view.clientWidth, h = view.clientHeight;
+  renderer.setSize(w, h); labelR.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(view);
+resize();
+frame('iso');
+
+// ---------- view state ----------
+const allSteps = [];
+D.items.forEach((f) => f.steps.forEach((s) => allSteps.push({ ...s, item: f.index, itemName: f.name })));
+const state = { explode: 0, step: null, sel: null, tags: false, anim: null };
+const stepNo = (p) => (p.step == null ? -1 : D.items[p.item].steps[p.step].number);
+
+function apply(t = 1) {
+  const np = state.step;
+  const cur = np ? allSteps.find((s) => s.number === np) : null;
+  for (const o of meshes.values()) {
+    const p = o.part;
+    let visible = true, hot = false, k = state.explode;
+    if (cur) {
+      if (o.item > cur.item) visible = false;
+      else if (o.item === cur.item) {
+        const mine = stepNo(p);
+        if (mine > np) visible = false;
+        else if (mine === np) { hot = true; k = Math.max(state.explode, (1 - t) * 0.9); }
+      }
+    }
+    o.mesh.visible = visible;
+    o.k = k;
+    o.mesh.position.copy(o.base).addScaledVector(o.explode, k);
+    const sel = state.sel && p.letter === state.sel;
+    o.mesh.material = sel ? matSel : hot ? matCur : o.mat;
+    o.label.visible = visible && (state.tags || hot || sel || state.explode > 0.25);
+    o.label.element.classList.toggle('sel', !!(sel || hot));
+  }
+  const showHw = $('#chkHw').checked;
+  for (const F of feats) {
+    let vis = showHw;
+    if (cur && vis) {
+      if (F.f.item > cur.item) vis = false;
+      else if (F.f.item === cur.item && F.f.step != null && D.items[F.f.item].steps[F.f.step].number > np) vis = false;
+    }
+    if (F.owner && !F.owner.mesh.visible) vis = false;
+    F.obj.visible = vis;
+    F.obj.position.copy(F.base);
+    if (F.owner) F.obj.position.addScaledVector(F.owner.explode, F.owner.k || 0);
+  }
+  itemDims.forEach((g) => (g.visible = $('#chkDims').checked && state.explode < 0.05 && !np));
+  roomDims.visible = $('#chkDims').checked && !!room;
+}
+$('#explode').oninput = (e) => { state.explode = +e.target.value; apply(); };
+$('#chkRoom').onchange = (e) => { roomGroup.visible = e.target.checked; };
+$('#chkHw').onchange = () => apply();
+function setXray(on) {
+  $('#chkXray').checked = on;
+  for (const m of [...matCache.values(), matSel, matCur]) { m.transparent = on; m.opacity = on ? 0.28 : 1; m.depthWrite = !on; m.needsUpdate = true; }
+}
+$('#chkXray').onchange = (e) => setXray(e.target.checked);
+$('#chkDims').onchange = () => apply();
+$('#chkTags').onchange = (e) => { state.tags = e.target.checked; apply(); };
+
+// ---------- loop ----------
+const tmp = new THREE.Vector3();
+function draw(now) {
+  if (state.anim) {
+    const t = Math.min(1, (now - state.anim.t0) / 700);
+    apply(1 - Math.pow(1 - t, 3));
+    if (t >= 1) state.anim = null;
+  }
+  controls.update();
+  for (const w of walls) {
+    const outside = tmp.copy(camera.position).sub(w.o).dot(w.n) < 0;
+    w.mesh.visible = !outside;
+    w.extras.forEach((x) => (x.visible = !outside));
+    w.ed.material.opacity = outside ? 0.18 : 1;
+  }
+  const fromTop = camera.getWorldDirection(tmp).y < -0.93;
+  vertDims.forEach((g) => (g.visible = !fromTop));
+  renderer.render(scene, camera);
+  labelR.render(scene, camera);
+  if (REC) composeFrame();
+}
+let running = true;
+(function loop(now) { if (running) { draw(now); requestAnimationFrame(loop); } })(performance.now());
+// hooks for automated screenshots (scripts/screenshot.mjs)
+window.__stop = () => { running = false; };
+window.__draw = () => draw(performance.now() + 1e6);
+
+// ---------- measuring tape ----------
+const measure = { on: false, pts: [], group: new THREE.Group() };
+scene.add(measure.group);
+function clearMeasure() { measure.pts = []; while (measure.group.children.length) { const c = measure.group.children.pop(); c.traverse((o) => { if (o.element) o.element.remove(); }); } }
+function addMeasurePoint(p) {
+  if (measure.pts.length === 2) clearMeasure();
+  measure.pts.push(p.clone());
+  const dot = new THREE.Mesh(new THREE.SphereGeometry(6, 16, 12), new THREE.MeshBasicMaterial({ color: 0xe2591b, depthTest: false }));
+  dot.position.copy(p); dot.renderOrder = 20; measure.group.add(dot);
+  if (measure.pts.length === 2) {
+    const [a, b] = measure.pts, d = a.distanceTo(b);
+    const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints([a, b]), new THREE.LineBasicMaterial({ color: 0xe2591b, depthTest: false }));
+    line.renderOrder = 20; measure.group.add(line);
+    const el = document.createElement('div'); el.className = 'dim';
+    const dd = [Math.abs(b.x - a.x), Math.abs(b.y - a.y), Math.abs(b.z - a.z)];
+    el.innerHTML = `<b>${mm(d)}${U}</b><br><small>${dd.map((v) => mm(v)).join(' · ')}</small>`;
+    el.style.textAlign = 'center';
+    const lab = new CSS2DObject(el); lab.position.copy(a.clone().add(b).multiplyScalar(0.5)); measure.group.add(lab);
+  }
+}
+$('#btnMeasure').onclick = () => {
+  measure.on = !measure.on; clearMeasure();
+  $('#btnMeasure').classList.toggle('on', measure.on);
+  renderer.domElement.style.cursor = measure.on ? 'crosshair' : '';
+  if (measure.on) { const info = $('#info'); $('#infoC').textContent = L.measureHint; info.style.display = 'block'; } else $('#info').style.display = 'none';
+};
+
+// ---------- units, concepts ----------
+$$('[data-u]').forEach((b) => { b.classList.toggle('on', b.dataset.u === UNITS); b.onclick = () => b.dataset.u !== UNITS && go({ u: b.dataset.u === 'in' ? 'in' : null }); });
+if (EMBED.variants) {
+  const pick = (v) => (v && typeof v === 'object' ? v[LANG] ?? Object.values(v)[0] : v);
+  $('#variants').innerHTML = `<span class="muted" style="font-size:12px;align-self:center">${L.concepts}:</span>` + EMBED.variants.map((v, i) => `<button data-v="${i}" class="${i === VARIANT ? 'on' : ''}">${String.fromCharCode(65 + i)} · ${esc(pick(v.title))}</button>`).join('');
+  $$('[data-v]').forEach((b) => (b.onclick = () => +b.dataset.v !== VARIANT && go({ v: b.dataset.v })));
+  const desc = pick(EMBED.variants[VARIANT].description);
+  if (desc) $('#subtitle').textContent = desc + ' — ' + $('#subtitle').textContent;
+}
+
+// ---------- assembly video (canvas + step title, recorded with MediaRecorder) ----------
+var REC = null; // var: the draw loop may run before this line
+function composeFrame() {
+  const { ctx, cv } = REC, src = renderer.domElement;
+  ctx.drawImage(src, 0, 0, cv.width, cv.height);
+  const s = Math.max(1, cv.width / 1100);
+  ctx.font = `600 ${Math.round(20 * s)}px system-ui, sans-serif`;
+  const w = ctx.measureText(REC.title).width + 28 * s;
+  ctx.fillStyle = 'rgba(31,29,26,.88)'; ctx.beginPath(); ctx.roundRect(16 * s, 16 * s, w, 44 * s, 10 * s); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.fillText(REC.title, 30 * s, 45 * s);
+}
+async function recordAssembly() {
+  if (!window.MediaRecorder || REC) return;
+  const src = renderer.domElement, cv = document.createElement('canvas');
+  cv.width = src.width - (src.width % 2); cv.height = src.height - (src.height % 2);
+  const mime = ['video/mp4;codecs=avc1', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm'].find((m) => MediaRecorder.isTypeSupported(m));
+  const rec = new MediaRecorder(cv.captureStream(30), { mimeType: mime, videoBitsPerSecond: 6e6 });
+  const chunks = []; rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+  const done = new Promise((r) => (rec.onstop = r));
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  REC = { ctx: cv.getContext('2d'), cv, title: D.name };
+  const btn = $('#btnRecord'); if (btn) { btn.disabled = true; btn.textContent = L.recording; }
+  goStep(null); frame('iso'); rec.start(); await wait(1200);
+  for (const st of allSteps) { goStep(st.number); REC.title = `${L.step} ${st.number}/${allSteps.length} · ${st.title}`; await wait(1700); }
+  goStep(null); frame('iso'); REC.title = D.name; await wait(1500);
+  rec.stop(); await done; REC = null;
+  download(`${slug}-${LANG === 'pt' ? 'montagem' : 'assembly'}.${mime.includes('mp4') ? 'mp4' : 'webm'}`, new Blob(chunks, { type: mime }), mime);
+  render();
+}
+
+// ---------- editable dimensions ----------
+function tabAdjust() {
+  const pick = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v[LANG] ?? Object.values(v)[0] : v);
+  let html = `<p class="muted" style="margin-top:0;font-size:12.5px">${L.adjHelp}</p>`;
+  if (REBUILD_ERR) html += `<div class="alert err">${L.adjErr} ${esc(REBUILD_ERR)}</div>`;
+  html += `<div class="prm">`;
+  for (const [k, spec] of Object.entries(EMBED.params)) {
+    const sp = spec && typeof spec === 'object' ? spec : { value: spec };
+    const v = PARAMS[k];
+    const label = esc(pick(sp.label) || k);
+    const hint = sp.min != null ? `<small>${nf(sp.min)}–${nf(sp.max)} ${esc(pick(sp.unit) ?? L.adjMm)}</small>` : '';
+    let input;
+    if (sp.options) input = `<select data-prm="${k}">${sp.options.map((o) => { const ov = o && typeof o === 'object' && 'value' in o ? o.value : o; return `<option value="${esc(JSON.stringify(ov))}" ${JSON.stringify(ov) === JSON.stringify(v) ? 'selected' : ''}>${esc(pick(o && typeof o === 'object' && 'label' in o ? o.label : o))}</option>`; }).join('')}</select>`;
+    else if (typeof v === 'boolean') input = `<input type="checkbox" data-prm="${k}" ${v ? 'checked' : ''} style="width:auto;justify-self:end">`;
+    else input = `<input type="number" data-prm="${k}" value="${v}" ${sp.min != null ? `min="${sp.min}"` : ''} ${sp.max != null ? `max="${sp.max}"` : ''} step="${sp.step ?? 1}">`;
+    html += `<label for="">${label}${hint}</label>${input}`;
+  }
+  html += `</div><p style="display:flex;gap:8px;margin-top:16px"><button class="btn prim" id="adjApply">${L.adjApply}</button><button class="btn" id="adjReset">${L.adjReset}</button></p>`;
+  return html;
+}
+function bindAdjust() {
+  $('#adjApply').onclick = () => {
+    const P = { ...PARAMS };
+    $$('[data-prm]').forEach((el) => {
+      const k = el.dataset.prm;
+      if (el.tagName === 'SELECT') P[k] = JSON.parse(el.value);
+      else if (el.type === 'checkbox') P[k] = el.checked;
+      else P[k] = el.value === '' ? EMBED.values[k] : +el.value;
+    });
+    go({ p: JSON.stringify(P) });
+  };
+  $('#adjReset').onclick = () => go({ p: null });
+}
+
+// ---------- click to select ----------
+const ray = new THREE.Raycaster();
+let down = null;
+renderer.domElement.addEventListener('pointerdown', (e) => { down = [e.clientX, e.clientY]; });
+renderer.domElement.addEventListener('pointerup', (e) => {
+  if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 4) return;
+  const r = renderer.domElement.getBoundingClientRect();
+  ray.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), camera);
+  if (measure.on) {
+    const targets = [...[...meshes.values()].filter((o) => o.mesh.visible).map((o) => o.mesh), ...feats.filter((F) => F.obj.visible).map((F) => F.obj)];
+    const hit = ray.intersectObjects(targets, true).find((h) => h.object.isMesh);
+    if (hit) addMeasurePoint(hit.point);
+    return;
+  }
+  const hits = ray.intersectObjects([...meshes.values()].filter((o) => o.mesh.visible).map((o) => o.mesh), false);
+  select(hits.length ? meshes.get(hits[0].object.userData.id).part.letter : null, true);
+});
+
+const groupBy = Object.fromEntries(D.cut.groups.map((g) => [g.letter, g]));
+const edgeTxt = (g) => {
+  if (!g.edge || (!g.edge.l && !g.edge.w)) return '—';
+  const [a, b] = D.lang === 'pt' ? ['C', 'L'] : ['L', 'W'];
+  return [g.edge.l ? `${g.edge.l}${a}` : '', g.edge.w ? `${g.edge.w}${b}` : ''].filter(Boolean).join(' ');
+};
+const cutsTxt = (g) => g.cuts.map((c) => c + '°').join(' / ');
+const sizeTxt = (g) => g.type === 'sheet'
+  ? `${mm(g.length)} × ${mm(g.width)} × ${mm(g.thickness)}${U}`
+  : `${mm(g.length)}${U} · ${L.tubesInfo(g.section, nf(g.wall, 1))}`;
+
+function select(letter, scroll = false) {
+  state.sel = letter;
+  apply();
+  const info = $('#info');
+  $$('tr.part').forEach((tr) => tr.classList.toggle('sel', tr.dataset.letter === letter));
+  if (!letter) { info.style.display = 'none'; return; }
+  const g = groupBy[letter];
+  $('#infoC').innerHTML = `<div class="t"><span class="letter">${g.letter}</span>${esc(g.name)}</div>
+    <div class="m">${sizeTxt(g)}</div>
+    <div class="muted" style="margin-top:4px"><span class="sw" style="background:${g.color}"></span>${esc(g.materialLabel)} · ${g.qty} ${L.units}</div>
+    ${g.type === 'sheet' ? `<div class="muted">${L.edgeBand}: ${edgeTxt(g)}${g.grain ? ' · ' + L.grainLen : ''}</div>` : `<div class="muted">${L.cuts}: ${cutsTxt(g)}</div>`}
+    ${g.note ? `<div style="margin-top:6px;color:var(--pencil)">${esc(g.note)}</div>` : ''}`;
+  info.style.display = 'block';
+  if (scroll) $(`tr.part[data-letter="${letter}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
+$('#infoX').onclick = () => select(null);
+
+// ---------- panel ----------
+function tabAssembly(print = false) {
+  let html = print ? '' : `<p class="muted" style="margin-top:0">${L.assemblyHelp}</p>${window.MediaRecorder ? `<p><button class="btn" id="btnRecord">${L.record}</button></p>` : ''}`;
+  let prev = -1;
+  for (const s of allSteps) {
+    if (s.item !== prev) { html += `<div class="itemTitle">${esc(s.itemName)}</div>`; prev = s.item; }
+    const count = {};
+    s.parts.forEach((id) => { const l = meshes.get(id).part.letter; count[l] = (count[l] || 0) + 1; });
+    const letters = Object.keys(count).sort();
+    html += `<div class="step ${print || state.step === s.number ? 'current' : ''}" data-step="${s.number}" ${print ? 'style="box-shadow:none;break-inside:avoid"' : ''}>
+      <div><span class="n">${s.number}</span><span class="tt">${esc(s.title)}</span></div>
+      ${letters.length ? `<div class="chips">${letters.map((l) => `<span class="chip">${l} ×${count[l]}</span>`).join('')}</div>` : ''}
+      <div class="body">
+        <div>${esc(s.text)}</div>
+        ${s.hardware?.length ? `<ul class="list"><li class="muted"><b>${L.hardware}</b></li>${s.hardware.map((h) => `<li>• ${esc(h.item)} — <b class="mono">${nf(h.qty)} ${esc(h.unitLabel || h.unit)}</b></li>`).join('')}</ul>` : ''}
+        ${s.tools?.length ? `<ul class="list"><li class="muted"><b>${L.tools}</b></li><li>${s.tools.map(esc).join(' · ')}</li></ul>` : ''}
+        ${s.tip ? `<div class="tip">💡 ${esc(s.tip)}</div>` : ''}
+        ${s.detail && !print ? `<button class="btn" style="margin-top:8px" data-detail="${s.number}">${L.detail}</button>` : ''}
+      </div></div>`;
+  }
+  return html;
+}
+function tabParts() {
+  let html = '';
+  const multi = D.items.length > 1;
+  const sheets = D.cut.groups.filter((g) => g.type === 'sheet');
+  const tubes = D.cut.groups.filter((g) => g.type === 'tube');
+  if (sheets.length) {
+    const showCut = sheets.some((g) => g.cutLength !== g.length || g.cutWidth !== g.width);
+    html += `<h2>${L.sheets}</h2><table><thead><tr><th></th><th>${L.part}</th><th class="num">${L.qty}</th><th class="num">${L.lwt}</th>${showCut ? `<th class="num">${L.cutSize}</th>` : ''}<th>${L.edge}</th></tr></thead><tbody>`;
+    let mat = '';
+    for (const g of sheets) {
+      if (g.material !== mat) { mat = g.material; html += `<tr><td colspan="${showCut ? 6 : 5}" style="padding-top:12px"><span class="sw" style="background:${g.color}"></span><b>${esc(g.materialLabel)}</b></td></tr>`; }
+      html += `<tr class="part" data-letter="${g.letter}"><td><span class="letter">${g.letter}</span></td><td>${esc(g.name)}${multi ? `<div class="muted" style="font-size:11.5px">${esc(g.items.join(', '))}</div>` : ''}${g.note ? `<div style="font-size:11.5px;color:var(--pencil)">${esc(g.note)}</div>` : ''}</td><td class="num">${g.qty}</td><td class="num">${mm(g.length)} × ${mm(g.width)} × ${mm(g.thickness)}</td>${showCut ? `<td class="num" style="color:var(--pencil)">${mm(g.cutLength)} × ${mm(g.cutWidth)}</td>` : ''}<td class="mono">${edgeTxt(g)}</td></tr>`;
+    }
+    html += `</tbody></table><p class="muted" style="font-size:12px">${L.edgeHelp}${sheets.some((g) => g.grain) ? L.grainHelp : ''}${showCut ? L.cutHelp(nf(D.edgeThickness, 2)) : ''}</p>`;
+  }
+  if (tubes.length) {
+    html += `<h2>${L.tubes}</h2><table><thead><tr><th></th><th>${L.part}</th><th class="num">${L.qty}</th><th class="num">${L.length}</th><th>${L.profile}</th></tr></thead><tbody>`;
+    for (const g of tubes) html += `<tr class="part" data-letter="${g.letter}"><td><span class="letter">${g.letter}</span></td><td>${esc(g.name)}<div class="muted" style="font-size:11.5px">${multi ? esc(g.items.join(', ')) + ' · ' : ''}${L.cuts} ${cutsTxt(g)}</div></td><td class="num">${g.qty}</td><td class="num">${mm(g.length)}${U}</td><td class="mono" style="font-size:11.5px">${L.tubesInfo(g.section, nf(g.wall, 1))}</td></tr>`;
+    html += `</tbody></table>`;
+  }
+  return html;
+}
+const HATCH = `<defs><pattern id="hatch" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9cfbf" stroke-width="10"/></pattern></defs>`;
+function svgSheet(s) {
+  let out = `<svg viewBox="-10 -10 ${s.length + 20} ${s.width + 20}" style="width:100%;display:block">${HATCH}
+    <rect x="0" y="0" width="${s.length}" height="${s.width}" fill="url(#hatch)" stroke="#8c8274" stroke-width="6"/>`;
+  for (const p of s.parts) {
+    const fs = Math.max(40, Math.min(110, Math.min(p.w, p.h) * 0.28));
+    out += `<g class="pc" data-letter="${p.letter}" style="cursor:pointer"><rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" fill="${s.color}" fill-opacity=".55" stroke="#3a352e" stroke-width="5"/>
+      <text x="${p.x + p.w / 2}" y="${p.y + p.h / 2}" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace,monospace" font-weight="700" font-size="${fs}" fill="#1f1d1a">${p.letter}</text>
+      ${p.w > 380 && p.h > 200 ? `<text x="${p.x + p.w / 2}" y="${p.y + p.h / 2 + fs * 0.95}" text-anchor="middle" font-family="ui-monospace,monospace" font-size="${fs * 0.55}" fill="#5b554c">${nf(p.rot ? p.h : p.w)}×${nf(p.rot ? p.w : p.h)}</text>` : ''}</g>`;
+  }
+  for (const o of s.offcuts || []) {
+    const fs = Math.max(34, Math.min(70, Math.min(o.w, o.h) * 0.22));
+    out += `<rect x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" fill="#e6f3ea" fill-opacity=".85" stroke="#2f7d4f" stroke-width="5" stroke-dasharray="30 20"/>
+      <text x="${o.x + o.w / 2}" y="${o.y + o.h / 2}" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace,monospace" font-size="${fs}" fill="#2f7d4f">${nf(o.w)}×${nf(o.h)}</text>`;
+  }
+  return out + '</svg>';
+}
+function svgBar(b) {
+  const H = 120;
+  let out = `<svg viewBox="-10 -10 ${b.length + 20} ${H + 20}" style="width:100%;display:block">${HATCH}<rect x="0" y="0" width="${b.length}" height="${H}" fill="url(#hatch)" stroke="#8c8274" stroke-width="6"/>`;
+  for (const c of b.cuts) {
+    out += `<g class="pc" data-letter="${c.letter}" style="cursor:pointer"><rect x="${c.x}" y="0" width="${c.length}" height="${H}" fill="#55585e" stroke="#1f1d1a" stroke-width="5"/>
+      <text x="${c.x + c.length / 2}" y="${H / 2}" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace,monospace" font-weight="700" font-size="${Math.min(80, c.length * 0.3)}" fill="#fff">${c.letter}${c.length > 450 ? ' · ' + nf(c.length) : ''}</text></g>`;
+  }
+  return out + '</svg>';
+}
+function tabCutting() {
+  let html = '';
+  if (D.cut.sheets.length) {
+    html += `<h2>${L.sheets}</h2><p class="muted" style="margin-top:0;font-size:12.5px">${L.sheetHelp}</p>`;
+    html += `<p><button class="btn" id="btnLabels">${L.labelsBtn}</button><br><span class="muted" style="font-size:12px">${L.labelsHelp}</span></p>`;
+    D.cut.sheets.forEach((s, i) => (html += `<div class="svgbox"><div class="hd"><b>${esc(s.materialLabel)} · ${L.sheet} ${i + 1}</b><span class="muted mono">${nf(s.length)}×${nf(s.width)} · ${s.usage}% ${L.used}</span></div>${svgSheet(s)}
+      ${s.offcuts?.length ? `<div class="muted" style="font-size:11.5px;margin-top:4px;color:var(--ok)">${L.offcuts}: ${s.offcuts.map((o) => `${nf(o.w)}×${nf(o.h)}`).join(' · ')}</div>` : ''}</div>`));
+  }
+  if (D.cut.bars.length) {
+    html += `<h2>${L.barsTitle}</h2><p class="muted" style="margin-top:0;font-size:12.5px">${L.barHelp}</p>`;
+    D.cut.bars.forEach((b, i) => (html += `<div class="svgbox"><div class="hd"><b>${esc(b.materialLabel)} · ${L.bar} ${i + 1}</b><span class="muted mono">${L.offcut} ${nf(b.offcut)} mm</span></div>${svgBar(b)}
+      <div class="mono muted" style="font-size:11.5px;margin-top:4px">${b.cuts.map((c) => `${c.letter}:${nf(c.length)}`).join(' · ')}</div></div>`));
+  }
+  return html || `<p class="muted">${L.noParts}</p>`;
+}
+// ---------- quote ----------
+// prices typed by the user are kept per item kind+key across projects (localStorage may be unavailable: then in memory)
+const QKEY = 'workshop-prices-v1';
+const defaultShop = BUNDLE.langs[BUNDLE.default].cut.shopping;
+const priceId = (i) => `${defaultShop[i].kind}:${defaultShop[i].key}`;
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem(QKEY) || '{}'); } catch { saved = {}; }
+const projKey = 'p:' + BUNDLE.langs[BUNDLE.default].name;
+const Q = {
+  prices: D.cut.shopping.map((_, i) => saved[priceId(i)] ?? D.quote.prices[i]),
+  hours: saved[projKey + ':hours'] ?? D.quote.hours,
+  rate: saved.rate ?? D.quote.rate,
+  margin: saved.margin ?? D.quote.margin,
+};
+function saveQ() {
+  D.cut.shopping.forEach((_, i) => { if (Q.prices[i] != null && Q.prices[i] !== '') saved[priceId(i)] = Q.prices[i]; });
+  saved.rate = Q.rate; saved.margin = Q.margin; saved[projKey + ':hours'] = Q.hours;
+  try { localStorage.setItem(QKEY, JSON.stringify(saved)); } catch {}
+}
+const money = (v) => { try { return new Intl.NumberFormat(LOC, { style: 'currency', currency: D.quote.currency }).format(v || 0); } catch { return nf(v, 2); } };
+function quoteTotals() {
+  const lines = D.cut.shopping.map((c, i) => ({ ...c, price: Q.prices[i] === '' || Q.prices[i] == null ? null : +Q.prices[i] }));
+  const extras = D.quote.extras;
+  const mat = lines.reduce((s, l) => s + (l.price || 0) * l.qty, 0) + extras.reduce((s, x) => s + (+x.price || 0), 0);
+  const labor = (+Q.hours || 0) * (+Q.rate || 0);
+  const sub = mat + labor;
+  const margin = sub * (+Q.margin || 0);
+  return { lines, extras, mat, labor, sub, margin, total: sub + margin, missing: lines.filter((l) => l.price == null).length };
+}
+function tabQuote(print = false) {
+  const q = quoteTotals();
+  const show = (v, d = 2) => (v == null || v === '' ? '' : Number(v).toLocaleString(LOC, { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: false }));
+  const inp = (attrs, v, w = 90, d = 2) => `<input ${attrs} value="${show(v, d)}" inputmode="decimal" style="width:${w}px;text-align:right;font:inherit;font-family:var(--mono);padding:3px 5px;border:1px solid var(--line);border-radius:5px;${v == null || v === '' ? 'background:#fff6d6' : ''}">`;
+  let html = print ? '' : `<p class="muted" style="margin-top:0;font-size:12.5px">${L.qHelp}</p>`;
+  if (!print && q.missing) html += `<div class="alert warn">${L.qMissing(q.missing)}</div>`;
+  html += `<table><thead><tr><th>${L.qItem}</th><th class="num">${L.qQty}</th><th class="num">${L.qUnit}</th><th class="num">${L.qSub}</th></tr></thead><tbody>`;
+  let grp = '';
+  q.lines.forEach((l, i) => {
+    if (l.group !== grp) { grp = l.group; html += `<tr><td colspan="4" style="padding-top:10px"><b>${esc(grp)}</b></td></tr>`; }
+    html += `<tr><td>${esc(l.item)}</td><td class="num">${nf(l.qty)} ${esc(l.unit)}</td><td class="num">${print ? (l.price == null ? '—' : money(l.price)) : inp(`data-price="${i}"`, Q.prices[i])}</td><td class="num">${l.price == null ? '—' : money(l.price * l.qty)}</td></tr>`;
+  });
+  if (q.extras.length) {
+    html += `<tr><td colspan="4" style="padding-top:10px"><b>${L.qExtras}</b></td></tr>`;
+    q.extras.forEach((x) => (html += `<tr><td>${esc(x.item)}</td><td></td><td></td><td class="num">${money(x.price)}</td></tr>`));
+  }
+  html += `</tbody></table>
+  <div class="sizes" style="margin-top:14px;font-size:13.5px">
+    <span>${L.qMaterials}</span><span class="mono">${money(q.mat)}</span>
+    <span>${L.qLabor}: ${print ? `${nf(Q.hours, 1)} ${L.qHours} × ${money(Q.rate)}` : `${inp('id="qHours"', Q.hours, 60, 1)} ${L.qHours} × ${inp('id="qRate"', Q.rate, 70)} ${L.qRate}${D.quote.hoursEstimated && saved[projKey + ':hours'] == null ? ` <small class="muted">(${L.qEstimated})</small>` : ''}`}</span><span class="mono">${money(q.labor)}</span>
+    <span>${L.qMargin}: ${print ? `${nf((+Q.margin || 0) * 100, 1)}%` : `${inp('id="qMargin"', Q.margin == null ? '' : Math.round(Q.margin * 1000) / 10, 50, 1)} %`}</span><span class="mono">${money(q.margin)}</span>
+    <span style="font-weight:800;font-size:15px;border-top:1px solid var(--line);padding-top:6px">${L.qTotal}</span><span class="mono" style="font-weight:800;font-size:15px;border-top:1px solid var(--line);padding-top:6px">${money(q.total)}</span>
+  </div>`;
+  if (!print) html += `<p style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn prim" id="qPrint">${L.qPrint}</button><button class="btn" id="qReset">${L.qReset}</button></p>`;
+  return html;
+}
+function bindQuote() {
+  const upd = () => {
+    saveQ();
+    const y = $('#content').scrollTop, a = document.activeElement;
+    const sel = a?.dataset?.price != null ? `[data-price="${a.dataset.price}"]` : a?.id ? `#${a.id}` : null;
+    render(); $('#content').scrollTop = y;
+    const el = sel ? $(sel) : null;
+    if (el) { el.focus(); const v = el.value; el.value = ''; el.value = v; }
+  };
+  const num = (v) => (v.trim() === '' ? null : +v.replace(/\./g, (m, o, str) => (str.includes(',') ? '' : m)).replace(',', '.'));
+  $$('[data-price]').forEach((el) => (el.onchange = () => { Q.prices[+el.dataset.price] = num(el.value); upd(); }));
+  $('#qHours') && ($('#qHours').onchange = (e) => { Q.hours = num(e.target.value); upd(); });
+  $('#qRate') && ($('#qRate').onchange = (e) => { Q.rate = num(e.target.value); upd(); });
+  $('#qMargin') && ($('#qMargin').onchange = (e) => { const v = num(e.target.value); Q.margin = v == null ? 0 : v / 100; upd(); });
+  $('#qPrint') && ($('#qPrint').onclick = printQuote);
+  $('#qReset') && ($('#qReset').onclick = () => { saved = {}; try { localStorage.removeItem(QKEY); } catch {} Q.prices = D.quote.prices.slice(); Q.hours = D.quote.hours; Q.rate = D.quote.rate; Q.margin = D.quote.margin; render(); });
+}
+function printQuote() {
+  const today = new Date().toLocaleDateString(LOC);
+  $('#print').innerHTML = `<h1 style="font-size:22px;margin:0 0 2px">${L.qTitle} — ${esc(D.name)}</h1>
+    <div class="muted">${L.qDate}: ${today}${D.client ? ` · ${L.qClient}: ${esc(D.client)}` : ''}</div>
+    <p>${esc(D.description || '')}</p><div class="muted" style="margin-bottom:8px">${esc(sizeLine.join(' · '))}</div>
+    ${tabQuote(true)}<p class="muted" style="font-size:11px;margin-top:18px">${L.qNote}</p>`;
+  setTimeout(() => window.print(), 100);
+}
+
+const bought = new Set();
+function tabShopping() {
+  let html = '', grp = '';
+  D.cut.shopping.forEach((c, i) => {
+    if (c.group !== grp) { grp = c.group; html += `<h2>${esc(grp)}</h2>`; }
+    html += `<label class="buy ${bought.has(i) ? 'done' : ''}"><input type="checkbox" data-buy="${i}" ${bought.has(i) ? 'checked' : ''}><span>${esc(c.item)}${c.tip ? `<br><small class="muted">${esc(c.tip)}</small>` : ''}</span><span class="q">${nf(c.qty)} ${esc(c.unit)}</span></label>`;
+  });
+  return html + `<p class="muted" style="font-size:12px;margin-top:14px">${L.shopHelp}</p>`;
+}
+function tabProject() {
+  const A = D.audit;
+  let html = D.description ? `<p style="margin-top:0">${esc(D.description)}</p>` : '';
+  html += `<h2>${L.overall}</h2><div class="sizes">`;
+  for (const f of D.items) html += `<span>${esc(f.name)}</span><span class="mono">${lens(f.bounds.dims)}</span>`;
+  if (room) html += `<span>${esc(room.name)}</span><span class="mono">${nf(room.width)} × ${nf(room.depth)} · ${L.ceiling} ${nf(room.height)} mm</span>`;
+  html += `</div><p class="muted" style="font-size:12px">${L.whd}</p>`;
+  if (D.assumptions?.length) html += `<h2>${L.assumptions}</h2><ul class="assume">${D.assumptions.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
+  const notes = D.items.flatMap((f) => f.notes.map((n) => `${f.name}: ${n}`));
+  if (notes.length) html += `<h2>${L.notes}</h2><ul class="assume">${notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>`;
+  if (A.masses?.length) {
+    html += `<h2>${L.calcsTitle}</h2><div class="sizes" style="grid-template-columns:1fr auto">`;
+    for (const m of A.masses) {
+      const tip = A.calcs.find((c) => c.kind === 'tip' && c.item === m.item);
+      html += `<span>${esc(m.item)} — ${L.weight}</span><span class="mono">${nf(m.mass, 1)} kg</span>`;
+      if (tip) html += `<span class="muted">${L.tipF}: ${L.tipHelp(nf(tip.load, 1), tip.drawers)}</span><span class="mono" style="color:${tip.factor < 1 ? 'var(--err)' : tip.factor < 1.5 ? 'var(--warn)' : 'var(--ok)'}">${tip.factor >= 99 ? '∞' : nf(tip.factor, 2)}</span>`;
+    }
+    html += `</div>`;
+    const sags = A.calcs.filter((c) => c.kind !== 'tip').sort((a, b) => b.defl / b.limit - a.defl / a.limit).slice(0, 6);
+    if (sags.length) {
+      html += `<table style="margin-top:8px"><thead><tr><th>${L.sag}</th><th class="num">${L.spanL}</th><th class="num">${L.loadL}</th><th class="num">mm</th></tr></thead><tbody>`;
+      for (const c of sags) html += `<tr><td>${esc(c.item)}: ${esc(c.part)}</td><td class="num">${nf(c.span)}</td><td class="num">${nf(c.load, 1)} ${c.kind === 'tube' ? 'kg/m' : 'kg/m²'}</td><td class="num" style="color:${c.defl > c.limit ? 'var(--err)' : 'var(--ok)'}">${nf(c.defl, 1)} / ${nf(c.limit, 1)}</td></tr>`;
+      html += `</tbody></table><p class="muted" style="font-size:12px">${L.sagHelp}</p>`;
+    }
+  }
+  html += `<h2>${L.checks}</h2>`;
+  html += A.errors.map((e) => `<div class="alert err">✖ ${esc(e)}</div>`).join('');
+  html += A.warnings.map((e) => `<div class="alert warn">! ${esc(e)}</div>`).join('');
+  html += A.ok.map((e) => `<div class="alert ok">✓ ${esc(e)}</div>`).join('');
+  return html;
+}
+
+let tab = 'assembly';
+const tabs = { adjust: tabAdjust, assembly: tabAssembly, parts: tabParts, cutting: tabCutting, shopping: tabShopping, quote: tabQuote, project: tabProject };
+if (EMBED.params) { $('[data-tab="adjust"]').style.display = ''; }
+function render() {
+  $('#content').innerHTML = tabs[tab]();
+  $$('#tabs button').forEach((b) => b.classList.toggle('active', b.dataset.tab === tab));
+  $$('[data-step]').forEach((el) => (el.onclick = () => goStep(+el.dataset.step)));
+  $$('[data-detail]').forEach((el) => (el.onclick = (ev) => { ev.stopPropagation(); zoomDetail(+el.dataset.detail); }));
+  $$('tr.part').forEach((tr) => (tr.onclick = () => select(state.sel === tr.dataset.letter ? null : tr.dataset.letter)));
+  $$('.pc').forEach((el) => (el.onclick = () => select(el.dataset.letter)));
+  $('#btnLabels') && ($('#btnLabels').onclick = printLabels);
+  if (tab === 'quote') bindQuote();
+  if (tab === 'adjust') bindAdjust();
+  $('#btnRecord') && ($('#btnRecord').onclick = recordAssembly);
+  $$('[data-buy]').forEach((el) => (el.onchange = () => { const i = +el.dataset.buy; el.checked ? bought.add(i) : bought.delete(i); el.closest('.buy').classList.toggle('done', el.checked); }));
+  if (state.sel) $$('tr.part').forEach((tr) => tr.classList.toggle('sel', tr.dataset.letter === state.sel));
+}
+const nAlerts = D.audit.errors.length + D.audit.warnings.length;
+if (nAlerts) $('[data-tab="project"]').innerHTML += `<span class="badge" style="${D.audit.errors.length ? 'background:var(--err)' : ''}">${nAlerts}</span>`;
+$$('#tabs button').forEach((b) => (b.onclick = () => { tab = b.dataset.tab; render(); }));
+
+function zoomDetail(n) {
+  if (state.step !== n) goStep(n);
+  const s = allSteps.find((q) => q.number === n);
+  if (!s?.detail) return;
+  const grp = furn[s.item].grp;
+  grp.updateMatrixWorld(true);
+  const p = grp.localToWorld(new THREE.Vector3(...s.detail.at));
+  let dir = camera.position.clone().sub(controls.target).normalize();
+  if (s.detail.dir) dir = new THREE.Vector3(...s.detail.dir).applyQuaternion(grp.quaternion).normalize(); // view direction set by the step
+  else if (dir.y > 0.8) dir.set(0.6, 0.45, 0.66).normalize();
+  const dist = (s.detail.r || 200) / Math.sin((camera.fov * Math.PI) / 360);
+  controls.target.copy(p);
+  camera.position.copy(p).addScaledVector(dir, dist);
+  controls.update();
+  setXray(true);
+}
+function goStep(n) {
+  if (n == null || n < 1 || n > allSteps.length) { state.step = null; $('#stepBar').style.display = 'none'; apply(); render(); return; }
+  const before = state.step ? allSteps.find((s) => s.number === state.step) : null;
+  state.step = n;
+  const s = allSteps.find((q) => q.number === n);
+  if (!before || before.item !== s.item) frame('iso', furn[s.item].grp);
+  state.anim = { t0: performance.now() };
+  apply(0);
+  const bar = $('#stepBar');
+  bar.style.display = 'flex';
+  bar.innerHTML = `<span><b>${L.step} ${n}/${allSteps.length}</b> · ${esc(s.title)}</span><button id="sPrev">◀</button><button id="sNext">▶</button><button id="sAll">${L.all}</button>`;
+  $('#sPrev').onclick = () => goStep(Math.max(1, n - 1));
+  $('#sNext').onclick = () => goStep(Math.min(allSteps.length, n + 1));
+  $('#sAll').onclick = () => { goStep(null); frame('iso'); };
+  if (tab === 'assembly') { render(); $('.step.current')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+}
+document.addEventListener('keydown', (e) => {
+  if (!state.step) return;
+  if (e.key === 'ArrowRight') goStep(Math.min(allSteps.length, state.step + 1));
+  if (e.key === 'ArrowLeft') goStep(Math.max(1, state.step - 1));
+  if (e.key === 'Escape') goStep(null);
+});
+
+// ---------- downloads ----------
+function download(name, content, type) {
+  const blob = content instanceof Blob ? content : new Blob([content], { type });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+const slug = D.name.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\w]+/g, '-').replace(/^-|-$/g, '').toLowerCase() || 'project';
+function csv() {
+  const head = D.lang === 'pt'
+    ? ['Letra', 'Peça', 'Qtd', 'Comprimento final (mm)', 'Largura final (mm)', 'Espessura (mm)', 'Corte C (mm)', 'Corte L (mm)', 'Material', 'Fita (C/L)', 'Obs']
+    : ['Letter', 'Part', 'Qty', 'Finished length (mm)', 'Finished width (mm)', 'Thickness (mm)', 'Cut length (mm)', 'Cut width (mm)', 'Material', 'Edge (L/W)', 'Notes'];
+  const rows = [head];
+  for (const g of D.cut.groups) {
+    if (g.type === 'sheet') rows.push([g.letter, g.name, g.qty, g.length, g.width, g.thickness, g.cutLength, g.cutWidth, g.materialLabel, edgeTxt(g), g.note]);
+    else rows.push([g.letter, g.name, g.qty, g.length, `${g.section[0]}x${g.section[1]}`, g.wall, g.length, '', g.materialLabel, '', `${L.cuts}: ${cutsTxt(g)}`]);
+  }
+  return '﻿' + rows.map((r) => r.map((c) => (/[;"\n]/.test(String(c)) ? `"${String(c).replace(/"/g, '""')}"` : c)).join(';')).join('\n');
+}
+function exportGroup() {
+  const saved = { e: state.explode, s: state.step, l: state.sel };
+  state.explode = 0; state.step = null; state.sel = null; apply();
+  const out = new THREE.Group();
+  for (const F of furn) {
+    F.grp.updateMatrixWorld(true);
+    F.grp.traverse((o) => {
+      if (o.isMesh && o.userData.id) {
+        const m = new THREE.Mesh(o.geometry.clone().applyMatrix4(o.matrixWorld), o.material);
+        const p = meshes.get(o.userData.id).part;
+        m.name = `${p.letter} ${p.name}`.replace(/\s+/g, '_');
+        out.add(m);
+      }
+    });
+  }
+  state.explode = saved.e; state.step = saved.s; state.sel = saved.l; apply();
+  return out;
+}
+$('#btnDl').onclick = (e) => { e.stopPropagation(); $('#dlMenu').classList.toggle('open'); };
+document.addEventListener('click', () => $('#dlMenu').classList.remove('open'));
+$$('[data-dl]').forEach((b) => (b.onclick = () => {
+  const t = b.dataset.dl;
+  if (t === 'csv') download(`${slug}-cut-list.csv`, csv(), 'text/csv');
+  if (t === 'json') download(`${slug}.json`, JSON.stringify(D, null, 2), 'application/json');
+  if (t === 'stl') download(`${slug}.stl`, new STLExporter().parse(exportGroup(), { binary: true }), 'model/stl');
+  if (t === 'obj') download(`${slug}.obj`, new OBJExporter().parse(exportGroup()), 'text/plain');
+  if (t === 'step') download(`${slug}.step`, window.__CAD.toSTEP(D, `${slug}.step`), 'application/step');
+  if (t === 'dxf') download(`${slug}-parts.dxf`, window.__CAD.toDXFParts(D, { faceB: D.lang === 'pt' ? 'FACE_B = furar pela outra face' : 'FACE_B = drill from the other face' }), 'application/dxf');
+  if (t === 'dxfcut') download(`${slug}-cutting-plan.dxf`, window.__CAD.toDXFCutPlan(D), 'application/dxf');
+}));
+
+// ---------- part labels (A4, 3 × 8) ----------
+function edgeIcon(g) {
+  if (g.type !== 'sheet') return '';
+  const e = g.edge || { l: 0, w: 0 };
+  const line = (x1, y1, x2, y2, on) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#000" stroke-width="${on ? 3.2 : 0.8}" ${on ? '' : 'stroke-dasharray="2 2"'}/>`;
+  return `<svg viewBox="0 0 60 30" width="60" height="30">${line(2, 28, 58, 28, e.l >= 1)}${line(2, 2, 58, 2, e.l >= 2)}${line(2, 2, 2, 28, e.w >= 1)}${line(58, 2, 58, 28, e.w >= 2)}</svg>`;
+}
+function printLabels() {
+  const labels = [];
+  for (const g of D.cut.groups) {
+    const parts = D.items.flatMap((f) => f.parts.filter((p) => p.letter === g.letter).map((p) => ({ p, item: f.name })));
+    parts.forEach(({ p, item }, i) => labels.push({ g, p, item, n: i + 1, of: parts.length }));
+  }
+  const cut = (g) => g.type === 'sheet' && (g.cutLength !== g.length || g.cutWidth !== g.width);
+  $('#print').innerHTML = `<div class="labels">${labels.map(({ g, p, item, n, of }) => `
+    <div class="label">
+      <div class="lt"><span class="lL">${g.letter}</span><span class="lN">${esc(p.name)}<br><small>${esc(item)} · ${n}/${of}</small></span></div>
+      <div class="lM">${g.type === 'sheet' ? `${mm(g.length)} × ${mm(g.width)} × ${mm(g.thickness)} <small>${L.lblFinal}</small>` : `${mm(g.length)}${U} · ${g.section[0]}×${g.section[1]}`}</div>
+      ${cut(g) ? `<div class="lM">${mm(g.cutLength)} × ${mm(g.cutWidth)} <small>${L.lblCut}</small></div>` : ''}
+      <div class="lb"><span>${esc(g.materialLabel)}<br><small>${esc(D.name)}</small></span>${g.type === 'sheet' ? `<span class="le"><small>${L.lblEdge}</small>${edgeIcon(g)}</span>` : ''}</div>
+    </div>`).join('')}</div>`;
+  document.body.classList.add('printing-labels');
+  const page = document.createElement('style'); page.textContent = '@page{size:A4;margin:0}'; document.head.append(page);
+  const done = () => { document.body.classList.remove('printing-labels'); page.remove(); window.removeEventListener('afterprint', done); };
+  window.addEventListener('afterprint', done);
+  setTimeout(() => window.print(), 100);
+}
+
+// ---------- print ----------
+$('#btnPrint').onclick = () => {
+  const saved = { e: state.explode, s: state.step };
+  state.explode = 0; state.step = null; apply(); frame('iso'); draw(performance.now());
+  const img1 = renderer.domElement.toDataURL('image/png');
+  state.explode = 0.8; apply(); draw(performance.now());
+  const img2 = renderer.domElement.toDataURL('image/png');
+  state.explode = saved.e; state.step = saved.s; apply();
+  $('#print').innerHTML = `<h1 style="font-size:20px;margin:0 0 4px">${esc(D.name)}</h1><div class="muted">${esc($('#subtitle').textContent)}</div>
+    <img src="${img1}"><img src="${img2}">${tabProject()}
+    <div class="pb"></div><h1 style="font-size:18px">${L.partsList}</h1>${tabParts()}
+    <div class="pb"></div><h1 style="font-size:18px">${L.cuttingPlan}</h1>${tabCutting()}
+    <div class="pb"></div><h1 style="font-size:18px">${L.assembly}</h1>${tabAssembly(true)}
+    <div class="pb"></div><h1 style="font-size:18px">${L.shopping}</h1>${tabShopping()}
+    ${Q.prices.some((v) => v != null && v !== '') ? `<div class="pb"></div><h1 style="font-size:18px">${L.tQuote}</h1>${tabQuote(true)}` : ''}`;
+  setTimeout(() => window.print(), 100);
+};
+
+window.__api = { goStep, frame, furn, state, apply, zoomDetail, setXray, printLabels, addMeasurePoint, recordAssembly };
+if (REBUILD_ERR || (EMBED.params && H.get('p'))) { tab = 'adjust'; }
+render();
+apply();
+})();
+</script>
+</body>
+</html>

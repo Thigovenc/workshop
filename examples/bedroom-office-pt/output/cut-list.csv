@@ -1,0 +1,18 @@
+﻿Letra;Peça;Qtd;Comprimento final (mm);Largura final (mm);Espessura (mm);Corte C (mm);Corte L (mm);Material;Fita (C/L);Obs
+A;Cômoda – fundo;1;800;770;3;800;770;HDF 3 branco;—;
+B;Cômoda – gaveta fundo;3;739;400;3;739;400;HDF 3 branco;—;
+C;Cômoda – gaveta frente interna/traseira;6;709;200;15;709;200;MDF 15 branco;1C;
+D;Cômoda – gaveta lateral;6;400;200;15;400;200;MDF 15 branco;1C;
+E;Cômoda – lateral esq. / dir.;2;850;447;18;850;447;MDF 18 branco;1C;
+F;Cômoda – frente de gaveta;3;796;253.3;18;796;253.3;MDF 18 branco;2C 2L;
+G;Cômoda – base / tampo;2;764;447;18;764;447;MDF 18 branco;1C;
+H;Cômoda – rodapé;1;764;80;18;764;80;MDF 18 branco;—;
+I;Prateleira;4;1200;350;18;1200;350;MDF 18 amadeirado;2C 2L;Recortar 30×30 mm nos 4 cantos
+J;Tampo;1;1200;350;18;1200;350;MDF 18 amadeirado;2C 2L;
+K;Tampo da mesa;1;1240;640;25;1240;640;MDF 25 amadeirado;2C 2L;
+L;Pé;4;1800;30x30;1.2;1800;;Metalon 30×30;;Cortes: 90°/90°
+M;Travessa fundo / frente;10;1140;30x30;1.2;1140;;Metalon 30×30;;Cortes: 90°/90°
+N;Travessa lateral esq. / lateral dir. / central;15;290;30x30;1.2;290;;Metalon 30×30;;Cortes: 90°/90°
+O;Travessa fundo / frente;2;1120;40x40;1.5;1120;;Metalon 40×40;;Cortes: 90°/90°
+P;Pé;4;725;40x40;1.5;725;;Metalon 40×40;;Cortes: 90°/90°
+Q;Travessa lateral esq. / dir.;4;520;40x40;1.5;520;;Metalon 40×40;;Cortes: 90°/90°

@@ -1,0 +1,3397 @@
+{
+  "default": "pt",
+  "langs": {
+    "pt": {
+      "name": "Mesa — estrutura recuada",
+      "description": "",
+      "client": "",
+      "lang": "pt",
+      "langs": [
+        "pt",
+        "en"
+      ],
+      "edgeThickness": 0,
+      "loads": {
+        "shelf": 75
+      },
+      "prices": null,
+      "room": null,
+      "assumptions": [],
+      "items": [
+        {
+          "index": 0,
+          "name": "Mesa",
+          "description": "",
+          "placement": {
+            "x": 0,
+            "z": 0,
+            "rotation": 0
+          },
+          "transform": {
+            "x": 0,
+            "z": 0,
+            "rot": 0
+          },
+          "bounds": {
+            "min": [
+              0,
+              0,
+              0
+            ],
+            "max": [
+              1700,
+              750,
+              600
+            ],
+            "dims": [
+              1700,
+              750,
+              600
+            ]
+          },
+          "notes": [],
+          "parts": [
+            {
+              "type": "tube",
+              "name": "Pé (esq. fundo)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "y",
+              "length": 725,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                100,
+                0,
+                100
+              ],
+              "dims": [
+                40,
+                725,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-0",
+              "item": 0,
+              "step": 1,
+              "letter": "C"
+            },
+            {
+              "type": "tube",
+              "name": "Pé (esq. frente)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "y",
+              "length": 725,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                100,
+                0,
+                460
+              ],
+              "dims": [
+                40,
+                725,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-1",
+              "item": 0,
+              "step": 1,
+              "letter": "C"
+            },
+            {
+              "type": "tube",
+              "name": "Pé (dir. fundo)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "y",
+              "length": 725,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                1560,
+                0,
+                100
+              ],
+              "dims": [
+                40,
+                725,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-2",
+              "item": 0,
+              "step": 1,
+              "letter": "C"
+            },
+            {
+              "type": "tube",
+              "name": "Pé (dir. frente)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "y",
+              "length": 725,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                1560,
+                0,
+                460
+              ],
+              "dims": [
+                40,
+                725,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-3",
+              "item": 0,
+              "step": 1,
+              "letter": "C"
+            },
+            {
+              "type": "tube",
+              "name": "Travessa lateral esq. (150)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "z",
+              "length": 320,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                100,
+                110,
+                140
+              ],
+              "dims": [
+                40,
+                40,
+                320
+              ],
+              "note": "",
+              "brace": true,
+              "id": "0-4",
+              "item": 0,
+              "step": 1,
+              "letter": "D"
+            },
+            {
+              "type": "tube",
+              "name": "Travessa lateral dir. (150)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "z",
+              "length": 320,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                1560,
+                110,
+                140
+              ],
+              "dims": [
+                40,
+                40,
+                320
+              ],
+              "note": "",
+              "brace": true,
+              "id": "0-5",
+              "item": 0,
+              "step": 1,
+              "letter": "D"
+            },
+            {
+              "type": "tube",
+              "name": "Travessa lateral esq. (725)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "z",
+              "length": 320,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                100,
+                685,
+                140
+              ],
+              "dims": [
+                40,
+                40,
+                320
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-6",
+              "item": 0,
+              "step": 1,
+              "letter": "D"
+            },
+            {
+              "type": "tube",
+              "name": "Travessa lateral dir. (725)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "z",
+              "length": 320,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                1560,
+                685,
+                140
+              ],
+              "dims": [
+                40,
+                40,
+                320
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-7",
+              "item": 0,
+              "step": 1,
+              "letter": "D"
+            },
+            {
+              "type": "tube",
+              "name": "Travessa fundo (725)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "x",
+              "length": 1420,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                140,
+                685,
+                100
+              ],
+              "dims": [
+                1420,
+                40,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-8",
+              "item": 0,
+              "step": 2,
+              "letter": "B"
+            },
+            {
+              "type": "tube",
+              "name": "Travessa frente (725)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "x",
+              "length": 1420,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                140,
+                685,
+                460
+              ],
+              "dims": [
+                1420,
+                40,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-9",
+              "item": 0,
+              "step": 2,
+              "letter": "B"
+            },
+            {
+              "type": "tube",
+              "name": "Travessa central (725)",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "z",
+              "length": 320,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                830,
+                685,
+                140
+              ],
+              "dims": [
+                40,
+                40,
+                320
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-10",
+              "item": 0,
+              "step": 2,
+              "letter": "D"
+            },
+            {
+              "type": "tube",
+              "name": "Travessa baixa do fundo",
+              "material": "Tube 40x40",
+              "materialLabel": "Metalon 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "x",
+              "length": 1420,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                140,
+                110,
+                100
+              ],
+              "dims": [
+                1420,
+                40,
+                40
+              ],
+              "note": "",
+              "brace": true,
+              "id": "0-11",
+              "item": 0,
+              "step": 3,
+              "letter": "B"
+            },
+            {
+              "type": "sheet",
+              "name": "Tampo",
+              "material": "MDF 25 wood",
+              "materialLabel": "MDF 25 amadeirado",
+              "color": "#a97f52",
+              "grain": true,
+              "pos": [
+                0,
+                725,
+                0
+              ],
+              "dims": [
+                1700,
+                25,
+                600
+              ],
+              "thicknessAxis": "y",
+              "thickness": 25,
+              "length": 1700,
+              "width": 600,
+              "edge": {
+                "l": 2,
+                "w": 2
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-12",
+              "item": 0,
+              "step": 5,
+              "letter": "A"
+            }
+          ],
+          "steps": [
+            {
+              "index": 0,
+              "title": "Estrutura: cortar os tubos",
+              "text": "Corte todos os tubos de Metalon 40×40 pela lista de corte (aba Plano de corte). Pés com 725 mm; travessas da frente/fundo com 1.420 mm (largura 1.500 − 2 × 40); travessas laterais com 320 mm (profundidade 400 − 2 × 40). As travessas ficam ENTRE os pés, por isso descontam a espessura dos dois pés. Rebarbe as pontas com lima ou disco flap.",
+              "hardware": [],
+              "tools": [
+                "Serra policorte ou esmerilhadeira com disco de corte",
+                "Esquadro",
+                "Trena",
+                "Lima ou disco flap"
+              ],
+              "tip": "Corte primeiro as peças mais longas: as sobras viram as travessas curtas.",
+              "detail": null,
+              "parts": [],
+              "number": 1
+            },
+            {
+              "index": 1,
+              "title": "Estrutura: montar as duas laterais",
+              "text": "Em uma superfície plana, deite dois pés paralelos e encaixe as travessas laterais entre eles nas alturas 150 mm, 725 mm (do chão até o topo da travessa). Esquadreje, ponteie os quatro cantos, confira as diagonais (devem ser iguais) e só então solde por completo. Repita para a outra lateral.",
+              "hardware": [],
+              "tools": [
+                "Máquina de solda",
+                "Grampos/sargentos",
+                "Esquadro magnético",
+                "EPI de solda"
+              ],
+              "tip": "Ponteie primeiro e confira o esquadro: depois de soldado, corrigir é muito mais difícil.",
+              "detail": {
+                "at": [
+                  140,
+                  130,
+                  140
+                ],
+                "r": 240
+              },
+              "parts": [
+                "0-0",
+                "0-1",
+                "0-2",
+                "0-3",
+                "0-4",
+                "0-5",
+                "0-6",
+                "0-7"
+              ],
+              "number": 2
+            },
+            {
+              "index": 2,
+              "title": "Estrutura: unir as laterais",
+              "text": "Coloque as duas laterais em pé e una-as com as travessas de frente e de fundo (1.420 mm) em cada nível. Como o vão livre passa de 900 mm, cada nível ganha uma travessa central de apoio (320 mm) no meio da largura, para a prateleira não envergar. Confira prumo, nível e as diagonais vistas de cima.",
+              "hardware": [
+                {
+                  "item": "Eletrodo 6013 2,5 mm (ou arame MIG 0,8)",
+                  "qty": 1,
+                  "unit": "kg",
+                  "unitLabel": "kg"
+                }
+              ],
+              "tools": [
+                "Máquina de solda",
+                "Nível",
+                "Esquadro"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  140,
+                  705,
+                  480
+                ],
+                "r": 240
+              },
+              "parts": [
+                "0-8",
+                "0-9",
+                "0-10"
+              ],
+              "number": 3
+            },
+            {
+              "index": 3,
+              "title": "Estrutura: travessa baixa do fundo",
+              "text": "Corte mais 1 tubo de 1.420 mm e solde entre os dois pés de trás, com o topo a 150 mm do chão. Ela trava a mesa contra o balanço lateral e fica longe dos pés de quem senta.",
+              "hardware": [],
+              "tools": [
+                "Máquina de solda",
+                "Nível",
+                "Esquadro"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  140,
+                  130,
+                  100
+                ],
+                "r": 200
+              },
+              "parts": [
+                "0-11"
+              ],
+              "number": 4
+            },
+            {
+              "index": 4,
+              "title": "Estrutura: acabamento do metal",
+              "text": "Esmerilhe e lixe as soldas aparentes. Desengraxe com thinner, aplique fundo anticorrosivo (primer/zarcão) e depois tinta esmalte sintético ou epóxi na cor desejada. Encaixe as 4 sapatas/ponteiras nos pés.",
+              "hardware": [
+                {
+                  "item": "Fundo anticorrosivo (spray ou 900 ml)",
+                  "qty": 1,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                },
+                {
+                  "item": "Tinta esmalte/epóxi preto fosco (spray ou 900 ml)",
+                  "qty": 1,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                },
+                {
+                  "item": "Ponteira/sapata para tubo 40×40",
+                  "qty": 4,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                }
+              ],
+              "tools": [
+                "Lixa 120",
+                "Pincel/rolo ou pistola"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  120,
+                  0,
+                  480
+                ],
+                "r": 200
+              },
+              "parts": [],
+              "number": 5
+            },
+            {
+              "index": 5,
+              "title": "Fixar o tampo",
+              "text": "Deite o tampo (1.700 × 600 mm) de face para baixo sobre uma manta e coloque a estrutura (1.500 × 400 mm) de cabeça para baixo em cima. Sobra: 100 mm na frente, 100 mm atrás, 100 mm à esquerda e 100 mm à direita — meça nos cantos. Fure as travessas de cima com broca de 4 mm e parafuse: 5 na da frente, 5 na do fundo e 2 na central.",
+              "hardware": [
+                {
+                  "item": "Parafuso chipboard 4,0×30 mm",
+                  "qty": 12,
+                  "unit": "pc",
+                  "unitLabel": "un"
+                }
+              ],
+              "tools": [
+                "Furadeira",
+                "Broca para metal 4 mm",
+                "Parafusadeira"
+              ],
+              "tip": "Montar de cabeça para baixo é o jeito mais fácil de acertar a sobra igual em volta.",
+              "detail": {
+                "at": [
+                  100,
+                  725,
+                  500
+                ],
+                "r": 220
+              },
+              "parts": [
+                "0-12"
+              ],
+              "number": 6
+            }
+          ],
+          "features": [
+            {
+              "id": "0-f0",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "cap",
+              "part": "0-0",
+              "pos": [
+                99,
+                -4,
+                99
+              ],
+              "size": [
+                42,
+                6,
+                42
+              ]
+            },
+            {
+              "id": "0-f1",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "cap",
+              "part": "0-1",
+              "pos": [
+                99,
+                -4,
+                459
+              ],
+              "size": [
+                42,
+                6,
+                42
+              ]
+            },
+            {
+              "id": "0-f2",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "cap",
+              "part": "0-2",
+              "pos": [
+                1559,
+                -4,
+                99
+              ],
+              "size": [
+                42,
+                6,
+                42
+              ]
+            },
+            {
+              "id": "0-f3",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "cap",
+              "part": "0-3",
+              "pos": [
+                1559,
+                -4,
+                459
+              ],
+              "size": [
+                42,
+                6,
+                42
+              ]
+            },
+            {
+              "id": "0-f4",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                250,
+                685,
+                120
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f5",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                250,
+                685,
+                480
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f6",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                550,
+                685,
+                120
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f7",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                550,
+                685,
+                480
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f8",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                850,
+                685,
+                120
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f9",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                850,
+                685,
+                480
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f10",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                1150,
+                685,
+                120
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f11",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                1150,
+                685,
+                480
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f12",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                1450,
+                685,
+                120
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f13",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                1450,
+                685,
+                480
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f14",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                850,
+                685,
+                240
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f15",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                850,
+                685,
+                360
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f16",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-0",
+              "pos": [
+                100,
+                110,
+                138
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f17",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-0",
+              "pos": [
+                100,
+                685,
+                138
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f18",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-8",
+              "pos": [
+                138,
+                685,
+                100
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f19",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-11",
+              "pos": [
+                138,
+                110,
+                100
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f20",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-1",
+              "pos": [
+                100,
+                110,
+                458
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f21",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-1",
+              "pos": [
+                100,
+                685,
+                458
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f22",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-9",
+              "pos": [
+                138,
+                685,
+                460
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f23",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-2",
+              "pos": [
+                1560,
+                110,
+                138
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f24",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-2",
+              "pos": [
+                1560,
+                685,
+                138
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f25",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-8",
+              "pos": [
+                1558,
+                685,
+                100
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f26",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-11",
+              "pos": [
+                1558,
+                110,
+                100
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f27",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-3",
+              "pos": [
+                1560,
+                110,
+                458
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f28",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-3",
+              "pos": [
+                1560,
+                685,
+                458
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f29",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-9",
+              "pos": [
+                1558,
+                685,
+                460
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f30",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-8",
+              "pos": [
+                830,
+                685,
+                138
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f31",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-9",
+              "pos": [
+                830,
+                685,
+                458
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "cut": {
+        "groups": [
+          {
+            "letter": "A",
+            "type": "sheet",
+            "name": "Tampo",
+            "qty": 1,
+            "material": "MDF 25 wood",
+            "materialLabel": "MDF 25 amadeirado",
+            "color": "#a97f52",
+            "length": 1700,
+            "width": 600,
+            "thickness": 25,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 2,
+              "w": 2
+            },
+            "grain": true,
+            "note": "",
+            "items": [
+              "Mesa"
+            ],
+            "ids": [
+              "0-12"
+            ],
+            "cutLength": 1700,
+            "cutWidth": 600
+          },
+          {
+            "letter": "B",
+            "type": "tube",
+            "name": "Travessa fundo / frente / baixa do fundo",
+            "qty": 3,
+            "material": "Tube 40x40",
+            "materialLabel": "Metalon 40×40",
+            "color": "#2a2b2e",
+            "length": 1420,
+            "width": null,
+            "thickness": null,
+            "section": [
+              40,
+              40
+            ],
+            "wall": 1.5,
+            "cuts": [
+              "90",
+              "90"
+            ],
+            "edge": null,
+            "grain": false,
+            "note": "",
+            "items": [
+              "Mesa"
+            ],
+            "ids": [
+              "0-8",
+              "0-9",
+              "0-11"
+            ],
+            "cutLength": 1420,
+            "cutWidth": null
+          },
+          {
+            "letter": "C",
+            "type": "tube",
+            "name": "Pé",
+            "qty": 4,
+            "material": "Tube 40x40",
+            "materialLabel": "Metalon 40×40",
+            "color": "#2a2b2e",
+            "length": 725,
+            "width": null,
+            "thickness": null,
+            "section": [
+              40,
+              40
+            ],
+            "wall": 1.5,
+            "cuts": [
+              "90",
+              "90"
+            ],
+            "edge": null,
+            "grain": false,
+            "note": "",
+            "items": [
+              "Mesa"
+            ],
+            "ids": [
+              "0-0",
+              "0-1",
+              "0-2",
+              "0-3"
+            ],
+            "cutLength": 725,
+            "cutWidth": null
+          },
+          {
+            "letter": "D",
+            "type": "tube",
+            "name": "Travessa lateral esq. / lateral dir. / central",
+            "qty": 5,
+            "material": "Tube 40x40",
+            "materialLabel": "Metalon 40×40",
+            "color": "#2a2b2e",
+            "length": 320,
+            "width": null,
+            "thickness": null,
+            "section": [
+              40,
+              40
+            ],
+            "wall": 1.5,
+            "cuts": [
+              "90",
+              "90"
+            ],
+            "edge": null,
+            "grain": false,
+            "note": "",
+            "items": [
+              "Mesa"
+            ],
+            "ids": [
+              "0-4",
+              "0-5",
+              "0-6",
+              "0-7",
+              "0-10"
+            ],
+            "cutLength": 320,
+            "cutWidth": null
+          }
+        ],
+        "sheets": [
+          {
+            "material": "MDF 25 wood",
+            "materialLabel": "MDF 25 amadeirado",
+            "length": 2750,
+            "width": 1840,
+            "color": "#a97f52",
+            "parts": [
+              {
+                "letter": "A",
+                "x": 10,
+                "y": 10,
+                "w": 1700,
+                "h": 600,
+                "rot": false
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 10,
+                "y": 614,
+                "w": 2730,
+                "h": 1216
+              },
+              {
+                "x": 1714,
+                "y": 10,
+                "w": 1026,
+                "h": 600
+              }
+            ],
+            "usage": 20
+          }
+        ],
+        "bars": [
+          {
+            "profile": "Tube 40x40",
+            "materialLabel": "Metalon 40×40",
+            "length": 6000,
+            "cuts": [
+              {
+                "letter": "B",
+                "x": 0,
+                "length": 1420
+              },
+              {
+                "letter": "B",
+                "x": 1423,
+                "length": 1420
+              },
+              {
+                "letter": "B",
+                "x": 2846,
+                "length": 1420
+              },
+              {
+                "letter": "C",
+                "x": 4269,
+                "length": 725
+              },
+              {
+                "letter": "C",
+                "x": 4997,
+                "length": 725
+              }
+            ],
+            "used": 5725,
+            "offcut": 278
+          },
+          {
+            "profile": "Tube 40x40",
+            "materialLabel": "Metalon 40×40",
+            "length": 6000,
+            "cuts": [
+              {
+                "letter": "C",
+                "x": 0,
+                "length": 725
+              },
+              {
+                "letter": "C",
+                "x": 728,
+                "length": 725
+              },
+              {
+                "letter": "D",
+                "x": 1456,
+                "length": 320
+              },
+              {
+                "letter": "D",
+                "x": 1779,
+                "length": 320
+              },
+              {
+                "letter": "D",
+                "x": 2102,
+                "length": 320
+              },
+              {
+                "letter": "D",
+                "x": 2425,
+                "length": 320
+              },
+              {
+                "letter": "D",
+                "x": 2748,
+                "length": 320
+              }
+            ],
+            "used": 3071,
+            "offcut": 2932
+          }
+        ],
+        "edges": [
+          {
+            "material": "MDF 25 wood",
+            "materialLabel": "MDF 25 amadeirado",
+            "width": 35,
+            "meters": 4.6,
+            "buy": 6
+          }
+        ],
+        "hardware": [
+          {
+            "item": "Eletrodo 6013 2,5 mm (ou arame MIG 0,8)",
+            "qty": 1,
+            "unit": "kg"
+          },
+          {
+            "item": "Fundo anticorrosivo (spray ou 900 ml)",
+            "qty": 1,
+            "unit": "pc"
+          },
+          {
+            "item": "Tinta esmalte/epóxi preto fosco (spray ou 900 ml)",
+            "qty": 1,
+            "unit": "pc"
+          },
+          {
+            "item": "Ponteira/sapata para tubo 40×40",
+            "qty": 4,
+            "unit": "pc"
+          },
+          {
+            "item": "Parafuso chipboard 4,0×30 mm",
+            "qty": 12,
+            "unit": "pc"
+          }
+        ],
+        "shopping": [
+          {
+            "kind": "sheet",
+            "key": "MDF 25 wood",
+            "group": "Chapas",
+            "item": "MDF 25 amadeirado (2750×1840 mm)",
+            "tip": "a chapa sai com só 20% de uso: pergunte por meia chapa ou retalho",
+            "qty": 1,
+            "unit": "chapa"
+          },
+          {
+            "kind": "tube",
+            "key": "Tube 40x40",
+            "group": "Metalon",
+            "item": "Metalon 40×40 parede 1,5 mm, barra de 6 m",
+            "tip": "",
+            "qty": 2,
+            "unit": "barras"
+          },
+          {
+            "kind": "edge",
+            "key": "MDF 25 wood",
+            "group": "Fita de borda",
+            "item": "Fita 35 mm para MDF 25 amadeirado (4,6 m + 10%)",
+            "qty": 6,
+            "unit": "m"
+          },
+          {
+            "kind": "hardware",
+            "key": "Eletrodo 6013 2,5 mm (ou arame MIG 0,8)",
+            "group": "Ferragens e insumos",
+            "item": "Eletrodo 6013 2,5 mm (ou arame MIG 0,8)",
+            "qty": 1,
+            "unit": "kg"
+          },
+          {
+            "kind": "hardware",
+            "key": "Fundo anticorrosivo (spray ou 900 ml)",
+            "group": "Ferragens e insumos",
+            "item": "Fundo anticorrosivo (spray ou 900 ml)",
+            "qty": 1,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Tinta esmalte/epóxi preto fosco (spray ou 900 ml)",
+            "group": "Ferragens e insumos",
+            "item": "Tinta esmalte/epóxi preto fosco (spray ou 900 ml)",
+            "qty": 1,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Ponteira/sapata para tubo 40×40",
+            "group": "Ferragens e insumos",
+            "item": "Ponteira/sapata para tubo 40×40",
+            "qty": 4,
+            "unit": "un"
+          },
+          {
+            "kind": "hardware",
+            "key": "Parafuso chipboard 4,0×30 mm",
+            "group": "Ferragens e insumos",
+            "item": "Parafuso chipboard 4,0×30 mm",
+            "qty": 12,
+            "unit": "un"
+          }
+        ],
+        "errors": []
+      },
+      "audit": {
+        "errors": [],
+        "warnings": [],
+        "ok": [
+          "Mesa: nenhuma peça atravessa outra."
+        ],
+        "calcs": [
+          {
+            "item": "Mesa",
+            "part": "Travessa lateral esq. (725)",
+            "kind": "tube",
+            "span": 320,
+            "load": 63.8,
+            "defl": 0,
+            "limit": 1.3
+          },
+          {
+            "item": "Mesa",
+            "part": "Travessa lateral dir. (725)",
+            "kind": "tube",
+            "span": 320,
+            "load": 63.8,
+            "defl": 0,
+            "limit": 1.3
+          },
+          {
+            "item": "Mesa",
+            "part": "Travessa fundo (725)",
+            "kind": "tube",
+            "span": 690,
+            "load": 22.5,
+            "defl": 0.1,
+            "limit": 2.8
+          },
+          {
+            "item": "Mesa",
+            "part": "Travessa frente (725)",
+            "kind": "tube",
+            "span": 690,
+            "load": 22.5,
+            "defl": 0.1,
+            "limit": 2.8
+          },
+          {
+            "item": "Mesa",
+            "part": "Travessa central (725)",
+            "kind": "tube",
+            "span": 320,
+            "load": 63.8,
+            "defl": 0,
+            "limit": 1.3
+          },
+          {
+            "item": "Mesa",
+            "part": "",
+            "kind": "tip",
+            "factor": 3.29,
+            "load": 22.7,
+            "drawers": false,
+            "mass": 35
+          }
+        ],
+        "masses": [
+          {
+            "item": "Mesa",
+            "mass": 35
+          }
+        ]
+      },
+      "generated": "2026-12-14T02:20:38.401Z",
+      "quote": {
+        "currency": "BRL",
+        "prices": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "extras": [],
+        "hours": 5,
+        "hoursEstimated": true,
+        "rate": null,
+        "margin": 0
+      }
+    },
+    "en": {
+      "name": "Desk — set-back frame",
+      "description": "",
+      "client": "",
+      "lang": "en",
+      "langs": [
+        "pt",
+        "en"
+      ],
+      "edgeThickness": 0,
+      "loads": {
+        "shelf": 75
+      },
+      "prices": null,
+      "room": null,
+      "assumptions": [],
+      "items": [
+        {
+          "index": 0,
+          "name": "Desk",
+          "description": "",
+          "placement": {
+            "x": 0,
+            "z": 0,
+            "rotation": 0
+          },
+          "transform": {
+            "x": 0,
+            "z": 0,
+            "rot": 0
+          },
+          "bounds": {
+            "min": [
+              0,
+              0,
+              0
+            ],
+            "max": [
+              1700,
+              750,
+              600
+            ],
+            "dims": [
+              1700,
+              750,
+              600
+            ]
+          },
+          "notes": [],
+          "parts": [
+            {
+              "type": "tube",
+              "name": "Leg (left back)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "y",
+              "length": 725,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                100,
+                0,
+                100
+              ],
+              "dims": [
+                40,
+                725,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-0",
+              "item": 0,
+              "step": 1,
+              "letter": "C"
+            },
+            {
+              "type": "tube",
+              "name": "Leg (left front)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "y",
+              "length": 725,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                100,
+                0,
+                460
+              ],
+              "dims": [
+                40,
+                725,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-1",
+              "item": 0,
+              "step": 1,
+              "letter": "C"
+            },
+            {
+              "type": "tube",
+              "name": "Leg (right back)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "y",
+              "length": 725,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                1560,
+                0,
+                100
+              ],
+              "dims": [
+                40,
+                725,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-2",
+              "item": 0,
+              "step": 1,
+              "letter": "C"
+            },
+            {
+              "type": "tube",
+              "name": "Leg (right front)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "y",
+              "length": 725,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                1560,
+                0,
+                460
+              ],
+              "dims": [
+                40,
+                725,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-3",
+              "item": 0,
+              "step": 1,
+              "letter": "C"
+            },
+            {
+              "type": "tube",
+              "name": "Left side rail (150)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "z",
+              "length": 320,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                100,
+                110,
+                140
+              ],
+              "dims": [
+                40,
+                40,
+                320
+              ],
+              "note": "",
+              "brace": true,
+              "id": "0-4",
+              "item": 0,
+              "step": 1,
+              "letter": "D"
+            },
+            {
+              "type": "tube",
+              "name": "Right side rail (150)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "z",
+              "length": 320,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                1560,
+                110,
+                140
+              ],
+              "dims": [
+                40,
+                40,
+                320
+              ],
+              "note": "",
+              "brace": true,
+              "id": "0-5",
+              "item": 0,
+              "step": 1,
+              "letter": "D"
+            },
+            {
+              "type": "tube",
+              "name": "Left side rail (725)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "z",
+              "length": 320,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                100,
+                685,
+                140
+              ],
+              "dims": [
+                40,
+                40,
+                320
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-6",
+              "item": 0,
+              "step": 1,
+              "letter": "D"
+            },
+            {
+              "type": "tube",
+              "name": "Right side rail (725)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "z",
+              "length": 320,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                1560,
+                685,
+                140
+              ],
+              "dims": [
+                40,
+                40,
+                320
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-7",
+              "item": 0,
+              "step": 1,
+              "letter": "D"
+            },
+            {
+              "type": "tube",
+              "name": "Back rail (725)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "x",
+              "length": 1420,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                140,
+                685,
+                100
+              ],
+              "dims": [
+                1420,
+                40,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-8",
+              "item": 0,
+              "step": 2,
+              "letter": "B"
+            },
+            {
+              "type": "tube",
+              "name": "Front rail (725)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "x",
+              "length": 1420,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                140,
+                685,
+                460
+              ],
+              "dims": [
+                1420,
+                40,
+                40
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-9",
+              "item": 0,
+              "step": 2,
+              "letter": "B"
+            },
+            {
+              "type": "tube",
+              "name": "Centre rail (725)",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "z",
+              "length": 320,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                830,
+                685,
+                140
+              ],
+              "dims": [
+                40,
+                40,
+                320
+              ],
+              "note": "",
+              "brace": false,
+              "id": "0-10",
+              "item": 0,
+              "step": 2,
+              "letter": "D"
+            },
+            {
+              "type": "tube",
+              "name": "Low back rail",
+              "material": "Tube 40x40",
+              "materialLabel": "Steel tube 40×40",
+              "color": "#2a2b2e",
+              "profile": "Tube 40x40",
+              "section": [
+                40,
+                40
+              ],
+              "wall": 1.5,
+              "axis": "x",
+              "length": 1420,
+              "cuts": [
+                "90",
+                "90"
+              ],
+              "pos": [
+                140,
+                110,
+                100
+              ],
+              "dims": [
+                1420,
+                40,
+                40
+              ],
+              "note": "",
+              "brace": true,
+              "id": "0-11",
+              "item": 0,
+              "step": 3,
+              "letter": "B"
+            },
+            {
+              "type": "sheet",
+              "name": "Top",
+              "material": "MDF 25 wood",
+              "materialLabel": "MDF 25 woodgrain",
+              "color": "#a97f52",
+              "grain": true,
+              "pos": [
+                0,
+                725,
+                0
+              ],
+              "dims": [
+                1700,
+                25,
+                600
+              ],
+              "thicknessAxis": "y",
+              "thickness": 25,
+              "length": 1700,
+              "width": 600,
+              "edge": {
+                "l": 2,
+                "w": 2
+              },
+              "notch": null,
+              "note": "",
+              "braced": false,
+              "id": "0-12",
+              "item": 0,
+              "step": 5,
+              "letter": "A"
+            }
+          ],
+          "steps": [
+            {
+              "index": 0,
+              "title": "Frame: cut the tubes",
+              "text": "Cut all Steel tube 40×40 pieces from the cut list (Cutting plan tab). Legs 725 mm; front/back rails 1,420 mm (width 1,500 − 2 × 40); side rails 320 mm (depth 400 − 2 × 40). Rails sit BETWEEN the legs, which is why both leg thicknesses are deducted. Deburr the ends with a file or flap disc.",
+              "hardware": [],
+              "tools": [
+                "Chop saw or angle grinder with cut-off disc",
+                "Square",
+                "Tape measure",
+                "File or flap disc"
+              ],
+              "tip": "Cut the longest pieces first: the offcuts become the short rails.",
+              "detail": null,
+              "parts": [],
+              "number": 1
+            },
+            {
+              "index": 1,
+              "title": "Frame: build the two side frames",
+              "text": "On a flat surface, lay two legs parallel and fit the side rails between them at 150 mm, 725 mm (floor to top of rail). Square it up, tack all four corners, check the diagonals (they must match) and only then weld fully. Repeat for the other side.",
+              "hardware": [],
+              "tools": [
+                "Welder",
+                "Clamps",
+                "Magnetic square",
+                "Welding PPE"
+              ],
+              "tip": "Tack first and check square: fixing it after full welds is much harder.",
+              "detail": {
+                "at": [
+                  140,
+                  130,
+                  140
+                ],
+                "r": 240
+              },
+              "parts": [
+                "0-0",
+                "0-1",
+                "0-2",
+                "0-3",
+                "0-4",
+                "0-5",
+                "0-6",
+                "0-7"
+              ],
+              "number": 2
+            },
+            {
+              "index": 2,
+              "title": "Frame: join the side frames",
+              "text": "Stand both side frames up and join them with the front and back rails (1,420 mm) at each level. Because the clear span is over 900 mm, each level gets a centre support rail (320 mm) in the middle of the width so the shelf does not sag. Check plumb, level and the diagonals seen from above.",
+              "hardware": [
+                {
+                  "item": "Welding rod 6013 2.5 mm (or 0.8 mm MIG wire)",
+                  "qty": 1,
+                  "unit": "kg",
+                  "unitLabel": "kg"
+                }
+              ],
+              "tools": [
+                "Welder",
+                "Level",
+                "Square"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  140,
+                  705,
+                  480
+                ],
+                "r": 240
+              },
+              "parts": [
+                "0-8",
+                "0-9",
+                "0-10"
+              ],
+              "number": 3
+            },
+            {
+              "index": 3,
+              "title": "Frame: low back rail",
+              "text": "Cut 1 more tube at 1,420 mm and weld it between the two back legs, its top 150 mm above the floor. It stops side-to-side sway and stays clear of your feet.",
+              "hardware": [],
+              "tools": [
+                "Welder",
+                "Level",
+                "Square"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  140,
+                  130,
+                  100
+                ],
+                "r": 200
+              },
+              "parts": [
+                "0-11"
+              ],
+              "number": 4
+            },
+            {
+              "index": 4,
+              "title": "Frame: finish the metal",
+              "text": "Grind and sand visible welds. Degrease with thinner, apply anti-corrosion primer, then enamel or epoxy paint in the colour you want. Fit the 4 tube caps/feet into the legs.",
+              "hardware": [
+                {
+                  "item": "Anti-corrosion primer (spray can or 1 L)",
+                  "qty": 1,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                },
+                {
+                  "item": "Matte black enamel/epoxy paint (spray can or 1 L)",
+                  "qty": 1,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                },
+                {
+                  "item": "Tube cap/foot for 40×40 tube",
+                  "qty": 4,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                }
+              ],
+              "tools": [
+                "120-grit sandpaper",
+                "Brush/roller or spray gun"
+              ],
+              "tip": "",
+              "detail": {
+                "at": [
+                  120,
+                  0,
+                  480
+                ],
+                "r": 200
+              },
+              "parts": [],
+              "number": 5
+            },
+            {
+              "index": 5,
+              "title": "Fix the top",
+              "text": "Lay the top (1,700 × 600 mm) face down on a blanket and put the frame (1,500 × 400 mm) upside down on it. Overhang: 100 mm front, 100 mm back, 100 mm left, 100 mm right — measure at the corners. Drill the top rails with a 4 mm bit and screw: 5 in the front rail, 5 in the back rail and 2 in the centre rail.",
+              "hardware": [
+                {
+                  "item": "Chipboard screw 4.0×30 mm",
+                  "qty": 12,
+                  "unit": "pc",
+                  "unitLabel": "pcs"
+                }
+              ],
+              "tools": [
+                "Drill",
+                "4 mm metal drill bit",
+                "Driver"
+              ],
+              "tip": "Assembling upside down is the easiest way to get an even overhang all round.",
+              "detail": {
+                "at": [
+                  100,
+                  725,
+                  500
+                ],
+                "r": 220
+              },
+              "parts": [
+                "0-12"
+              ],
+              "number": 6
+            }
+          ],
+          "features": [
+            {
+              "id": "0-f0",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "cap",
+              "part": "0-0",
+              "pos": [
+                99,
+                -4,
+                99
+              ],
+              "size": [
+                42,
+                6,
+                42
+              ]
+            },
+            {
+              "id": "0-f1",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "cap",
+              "part": "0-1",
+              "pos": [
+                99,
+                -4,
+                459
+              ],
+              "size": [
+                42,
+                6,
+                42
+              ]
+            },
+            {
+              "id": "0-f2",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "cap",
+              "part": "0-2",
+              "pos": [
+                1559,
+                -4,
+                99
+              ],
+              "size": [
+                42,
+                6,
+                42
+              ]
+            },
+            {
+              "id": "0-f3",
+              "item": 0,
+              "step": 4,
+              "dir": 1,
+              "kind": "cap",
+              "part": "0-3",
+              "pos": [
+                1559,
+                -4,
+                459
+              ],
+              "size": [
+                42,
+                6,
+                42
+              ]
+            },
+            {
+              "id": "0-f4",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                250,
+                685,
+                120
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f5",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                250,
+                685,
+                480
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f6",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                550,
+                685,
+                120
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f7",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                550,
+                685,
+                480
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f8",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                850,
+                685,
+                120
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f9",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                850,
+                685,
+                480
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f10",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                1150,
+                685,
+                120
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f11",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                1150,
+                685,
+                480
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f12",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                1450,
+                685,
+                120
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f13",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                1450,
+                685,
+                480
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f14",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                850,
+                685,
+                240
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f15",
+              "item": 0,
+              "step": 5,
+              "dir": 1,
+              "kind": "screw",
+              "part": "0-12",
+              "pos": [
+                850,
+                685,
+                360
+              ],
+              "axis": "y",
+              "dia": 4,
+              "len": 60,
+              "hole": 3
+            },
+            {
+              "id": "0-f16",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-0",
+              "pos": [
+                100,
+                110,
+                138
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f17",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-0",
+              "pos": [
+                100,
+                685,
+                138
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f18",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-8",
+              "pos": [
+                138,
+                685,
+                100
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f19",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-11",
+              "pos": [
+                138,
+                110,
+                100
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f20",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-1",
+              "pos": [
+                100,
+                110,
+                458
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f21",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-1",
+              "pos": [
+                100,
+                685,
+                458
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f22",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-9",
+              "pos": [
+                138,
+                685,
+                460
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f23",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-2",
+              "pos": [
+                1560,
+                110,
+                138
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f24",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-2",
+              "pos": [
+                1560,
+                685,
+                138
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f25",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-8",
+              "pos": [
+                1558,
+                685,
+                100
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f26",
+              "item": 0,
+              "step": 3,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-11",
+              "pos": [
+                1558,
+                110,
+                100
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f27",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-3",
+              "pos": [
+                1560,
+                110,
+                458
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f28",
+              "item": 0,
+              "step": 1,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-3",
+              "pos": [
+                1560,
+                685,
+                458
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f29",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-9",
+              "pos": [
+                1558,
+                685,
+                460
+              ],
+              "size": [
+                4,
+                40,
+                40
+              ]
+            },
+            {
+              "id": "0-f30",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-8",
+              "pos": [
+                830,
+                685,
+                138
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            },
+            {
+              "id": "0-f31",
+              "item": 0,
+              "step": 2,
+              "dir": 1,
+              "kind": "weld",
+              "part": "0-9",
+              "pos": [
+                830,
+                685,
+                458
+              ],
+              "size": [
+                40,
+                40,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "cut": {
+        "groups": [
+          {
+            "letter": "A",
+            "type": "sheet",
+            "name": "Top",
+            "qty": 1,
+            "material": "MDF 25 wood",
+            "materialLabel": "MDF 25 woodgrain",
+            "color": "#a97f52",
+            "length": 1700,
+            "width": 600,
+            "thickness": 25,
+            "section": null,
+            "wall": null,
+            "cuts": null,
+            "edge": {
+              "l": 2,
+              "w": 2
+            },
+            "grain": true,
+            "note": "",
+            "items": [
+              "Desk"
+            ],
+            "ids": [
+              "0-12"
+            ],
+            "cutLength": 1700,
+            "cutWidth": 600
+          },
+          {
+            "letter": "B",
+            "type": "tube",
+            "name": "Back rail / Front rail / Low back rail",
+            "qty": 3,
+            "material": "Tube 40x40",
+            "materialLabel": "Steel tube 40×40",
+            "color": "#2a2b2e",
+            "length": 1420,
+            "width": null,
+            "thickness": null,
+            "section": [
+              40,
+              40
+            ],
+            "wall": 1.5,
+            "cuts": [
+              "90",
+              "90"
+            ],
+            "edge": null,
+            "grain": false,
+            "note": "",
+            "items": [
+              "Desk"
+            ],
+            "ids": [
+              "0-8",
+              "0-9",
+              "0-11"
+            ],
+            "cutLength": 1420,
+            "cutWidth": null
+          },
+          {
+            "letter": "C",
+            "type": "tube",
+            "name": "Leg",
+            "qty": 4,
+            "material": "Tube 40x40",
+            "materialLabel": "Steel tube 40×40",
+            "color": "#2a2b2e",
+            "length": 725,
+            "width": null,
+            "thickness": null,
+            "section": [
+              40,
+              40
+            ],
+            "wall": 1.5,
+            "cuts": [
+              "90",
+              "90"
+            ],
+            "edge": null,
+            "grain": false,
+            "note": "",
+            "items": [
+              "Desk"
+            ],
+            "ids": [
+              "0-0",
+              "0-1",
+              "0-2",
+              "0-3"
+            ],
+            "cutLength": 725,
+            "cutWidth": null
+          },
+          {
+            "letter": "D",
+            "type": "tube",
+            "name": "Left side rail / Right side rail / Centre rail",
+            "qty": 5,
+            "material": "Tube 40x40",
+            "materialLabel": "Steel tube 40×40",
+            "color": "#2a2b2e",
+            "length": 320,
+            "width": null,
+            "thickness": null,
+            "section": [
+              40,
+              40
+            ],
+            "wall": 1.5,
+            "cuts": [
+              "90",
+              "90"
+            ],
+            "edge": null,
+            "grain": false,
+            "note": "",
+            "items": [
+              "Desk"
+            ],
+            "ids": [
+              "0-4",
+              "0-5",
+              "0-6",
+              "0-7",
+              "0-10"
+            ],
+            "cutLength": 320,
+            "cutWidth": null
+          }
+        ],
+        "sheets": [
+          {
+            "material": "MDF 25 wood",
+            "materialLabel": "MDF 25 woodgrain",
+            "length": 2750,
+            "width": 1840,
+            "color": "#a97f52",
+            "parts": [
+              {
+                "letter": "A",
+                "x": 10,
+                "y": 10,
+                "w": 1700,
+                "h": 600,
+                "rot": false
+              }
+            ],
+            "offcuts": [
+              {
+                "x": 10,
+                "y": 614,
+                "w": 2730,
+                "h": 1216
+              },
+              {
+                "x": 1714,
+                "y": 10,
+                "w": 1026,
+                "h": 600
+              }
+            ],
+            "usage": 20
+          }
+        ],
+        "bars": [
+          {
+            "profile": "Tube 40x40",
+            "materialLabel": "Steel tube 40×40",
+            "length": 6000,
+            "cuts": [
+              {
+                "letter": "B",
+                "x": 0,
+                "length": 1420
+              },
+              {
+                "letter": "B",
+                "x": 1423,
+                "length": 1420
+              },
+              {
+                "letter": "B",
+                "x": 2846,
+                "length": 1420
+              },
+              {
+                "letter": "C",
+                "x": 4269,
+                "length": 725
+              },
+              {
+                "letter": "C",
+                "x": 4997,
+                "length": 725
+              }
+            ],
+            "used": 5725,
+            "offcut": 278
+          },
+          {
+            "profile": "Tube 40x40",
+            "materialLabel": "Steel tube 40×40",
+            "length": 6000,
+            "cuts": [
+              {
+                "letter": "C",
+                "x": 0,
+                "length": 725
+              },
+              {
+                "letter": "C",
+                "x": 728,
+                "length": 725
+              },
+              {
+                "letter": "D",
+                "x": 1456,
+                "length": 320
+              },
+              {
+                "letter": "D",
+                "x": 1779,
+                "length": 320
+              },
+              {
+                "letter": "D",
+                "x": 2102,
+                "length": 320
+              },
+              {
+                "letter": "D",
+                "x": 2425,
+                "length": 320
+              },
+              {
+                "letter": "D",
+                "x": 2748,
+                "length": 320
+              }
+            ],
+            "used": 3071,
+            "offcut": 2932
+          }
+        ],
+        "edges": [
+          {
+            "material": "MDF 25 wood",
+            "materialLabel": "MDF 25 woodgrain",
+            "width": 35,
+            "meters": 4.6,
+            "buy": 6
+          }
+        ],
+        "hardware": [
+          {
+            "item": "Welding rod 6013 2.5 mm (or 0.8 mm MIG wire)",
+            "qty": 1,
+            "unit": "kg"
+          },
+          {
+            "item": "Anti-corrosion primer (spray can or 1 L)",
+            "qty": 1,
+            "unit": "pc"
+          },
+          {
+            "item": "Matte black enamel/epoxy paint (spray can or 1 L)",
+            "qty": 1,
+            "unit": "pc"
+          },
+          {
+            "item": "Tube cap/foot for 40×40 tube",
+            "qty": 4,
+            "unit": "pc"
+          },
+          {
+            "item": "Chipboard screw 4.0×30 mm",
+            "qty": 12,
+            "unit": "pc"
+          }
+        ],
+        "shopping": [
+          {
+            "kind": "sheet",
+            "key": "MDF 25 wood",
+            "group": "Sheets",
+            "item": "MDF 25 woodgrain (2750×1840 mm)",
+            "tip": "the sheet is only 20% used: ask for a half sheet or offcut",
+            "qty": 1,
+            "unit": "sheet"
+          },
+          {
+            "kind": "tube",
+            "key": "Tube 40x40",
+            "group": "Steel tube",
+            "item": "Steel tube 40×40, 1.5 mm wall, 6 m bar",
+            "tip": "",
+            "qty": 2,
+            "unit": "bars"
+          },
+          {
+            "kind": "edge",
+            "key": "MDF 25 wood",
+            "group": "Edge banding",
+            "item": "35 mm edge banding for MDF 25 woodgrain (4.6 m + 10%)",
+            "qty": 6,
+            "unit": "m"
+          },
+          {
+            "kind": "hardware",
+            "key": "Welding rod 6013 2.5 mm (or 0.8 mm MIG wire)",
+            "group": "Hardware & supplies",
+            "item": "Welding rod 6013 2.5 mm (or 0.8 mm MIG wire)",
+            "qty": 1,
+            "unit": "kg"
+          },
+          {
+            "kind": "hardware",
+            "key": "Anti-corrosion primer (spray can or 1 L)",
+            "group": "Hardware & supplies",
+            "item": "Anti-corrosion primer (spray can or 1 L)",
+            "qty": 1,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Matte black enamel/epoxy paint (spray can or 1 L)",
+            "group": "Hardware & supplies",
+            "item": "Matte black enamel/epoxy paint (spray can or 1 L)",
+            "qty": 1,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Tube cap/foot for 40×40 tube",
+            "group": "Hardware & supplies",
+            "item": "Tube cap/foot for 40×40 tube",
+            "qty": 4,
+            "unit": "pcs"
+          },
+          {
+            "kind": "hardware",
+            "key": "Chipboard screw 4.0×30 mm",
+            "group": "Hardware & supplies",
+            "item": "Chipboard screw 4.0×30 mm",
+            "qty": 12,
+            "unit": "pcs"
+          }
+        ],
+        "errors": []
+      },
+      "audit": {
+        "errors": [],
+        "warnings": [],
+        "ok": [
+          "Desk: no parts intersect."
+        ],
+        "calcs": [
+          {
+            "item": "Desk",
+            "part": "Left side rail (725)",
+            "kind": "tube",
+            "span": 320,
+            "load": 63.8,
+            "defl": 0,
+            "limit": 1.3
+          },
+          {
+            "item": "Desk",
+            "part": "Right side rail (725)",
+            "kind": "tube",
+            "span": 320,
+            "load": 63.8,
+            "defl": 0,
+            "limit": 1.3
+          },
+          {
+            "item": "Desk",
+            "part": "Back rail (725)",
+            "kind": "tube",
+            "span": 690,
+            "load": 22.5,
+            "defl": 0.1,
+            "limit": 2.8
+          },
+          {
+            "item": "Desk",
+            "part": "Front rail (725)",
+            "kind": "tube",
+            "span": 690,
+            "load": 22.5,
+            "defl": 0.1,
+            "limit": 2.8
+          },
+          {
+            "item": "Desk",
+            "part": "Centre rail (725)",
+            "kind": "tube",
+            "span": 320,
+            "load": 63.8,
+            "defl": 0,
+            "limit": 1.3
+          },
+          {
+            "item": "Desk",
+            "part": "",
+            "kind": "tip",
+            "factor": 3.29,
+            "load": 22.7,
+            "drawers": false,
+            "mass": 35
+          }
+        ],
+        "masses": [
+          {
+            "item": "Desk",
+            "mass": 35
+          }
+        ]
+      },
+      "generated": "2026-12-14T02:20:38.403Z",
+      "quote": {
+        "currency": "USD",
+        "prices": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "extras": [],
+        "hours": 5,
+        "hoursEstimated": true,
+        "rate": null,
+        "margin": 0
+      }
+    }
+  }
+}

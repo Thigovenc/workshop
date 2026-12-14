@@ -1,0 +1,5 @@
+﻿Letra;Peça;Qtd;Comprimento final (mm);Largura final (mm);Espessura (mm);Corte C (mm);Corte L (mm);Material;Fita (C/L);Obs
+A;Tampo;1;1700;600;25;1700;600;MDF 25 amadeirado;2C 2L;
+B;Travessa fundo / frente / baixa do fundo;3;1420;40x40;1.5;1420;;Metalon 40×40;;Cortes: 90°/90°
+C;Pé;4;725;40x40;1.5;725;;Metalon 40×40;;Cortes: 90°/90°
+D;Travessa lateral esq. / lateral dir. / central;5;320;40x40;1.5;320;;Metalon 40×40;;Cortes: 90°/90°
