@@ -8,7 +8,7 @@ De *"quero uma mesa de 1,70 m com espaço pro braço do monitor"* a um projeto p
 cômodo, vista explodida, montagem passo a passo com cada parafuso e dobradiça, lista de corte, plano de corte,
 lista de compras, orçamento e arquivos CAD — numa única página HTML que funciona offline.
 
-[**🇺🇸 Read in English**](README.md) · [**▶ Demonstrações**](https://thigovenc.github.io/workshop/) · [**⬇ Baixar a skill**](https://github.com/Thigovenc/workshop/releases/latest)
+[**🇺🇸 Read in English**](README.md)
 
 ![Quarto com estante industrial, escrivaninha e cômoda](examples/bedroom-office-pt/preview.png)
 
@@ -41,26 +41,18 @@ Inspirado no [anatomy](https://github.com/wheresryan22/anatomy), que explica com
 | 🌍 **PT ⇄ EN, mm ⇄ pol** | Um botão traduz tudo; régua de medição; **vídeo** da montagem; impressão/PDF |
 | ✈️ **Offline** | Um único HTML de ~1 MB com o three.js embutido — abre no celular, na oficina |
 
+As páginas geradas dos exemplos ficam em `examples/*/output/index.html` — baixe uma e abra em qualquer navegador.
+
 ### Módulos prontos
 
 `table` (tampo sobre estrutura de metalon recuada) · `cabinet` (portas, gavetas, portas de correr, divisórias,
 cabideiro; união por parafuso, cavilha ou minifix) · `metalFrame` + `shelvesOnFrame` · `bed` (estrutura, pés
 centrais, estrado, cabeceira) · `mitreFrame` (moldura 45°) — e qualquer outra coisa com `panel()` e `tube()`.
 
-## Demonstrações
-
-| Demo | |
-|---|---|
-| [Mesa de escritório com medidas editáveis](https://thigovenc.github.io/workshop/examples/office-desk-pt/output/index.html) | Abra a aba **Medidas** |
-| [Guarda-roupa — cabideiro, prateleiras, portas de correr, minifix](https://thigovenc.github.io/workshop/examples/wardrobe-en/output/index.html) | Veja o plano de corte e as etiquetas |
-| [Três conceitos de mesa](https://thigovenc.github.io/workshop/examples/desk-concepts-pt/output/index.html) | Troque entre as opções A · B · C |
-| [Quarto com três móveis](https://thigovenc.github.io/workshop/examples/bedroom-office-pt/output/index.html) | Cômodo, porta, janela |
-| [Bancada de garagem + armário de ferramentas](https://thigovenc.github.io/workshop/examples/garage-workshop-en/output/index.html) | Estrutura soldada, orçamento em dólar |
-
 ## Instalação
 
-**Claude (app)** — baixe o `workshop.skill` na [última versão](https://github.com/Thigovenc/workshop/releases/latest)
-e adicione como skill no Claude (onde o seu plano permitir skills personalizadas).
+**Claude (app)** — compacte a pasta deste repositório (ou use *Code → Download ZIP*) e adicione como skill no Claude
+(onde o seu plano permitir skills personalizadas).
 
 **Claude Code** — copie a pasta para o diretório de skills:
 

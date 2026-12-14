@@ -8,7 +8,7 @@ From *"I want a 1.70 m desk with room for a monitor arm"* to a buildable project
 exploded view, step-by-step assembly with every screw and hinge, cut list, cutting plan, shopping list, quote and
 CAD files — in one offline HTML page.
 
-[**🇧🇷 Leia em português**](README.pt-BR.md) · [**▶ Live demos**](https://thigovenc.github.io/workshop/) · [**⬇ Download the skill**](https://github.com/Thigovenc/workshop/releases/latest)
+[**🇧🇷 Leia em português**](README.pt-BR.md)
 
 ![Bedroom with an industrial shelf, a desk and a chest of drawers](examples/bedroom-office-pt/preview.png)
 
@@ -41,26 +41,18 @@ explains how to *make* them.
 | 🌍 **PT ⇄ EN, mm ⇄ in** | One switch translates everything; measuring tape; assembly **video** recording; print/PDF |
 | ✈️ **Offline** | A single ~1 MB HTML file, three.js embedded — open it on a phone in the workshop |
 
+The generated pages of the examples are in `examples/*/output/index.html` — download one and open it in any browser.
+
 ### Ready-made assemblies
 
 `table` (top on a set-back steel frame) · `cabinet` (doors, drawers, sliding doors, dividers, wardrobe rails;
 screw / dowel / cam-lock joints) · `metalFrame` + `shelvesOnFrame` · `bed` (frame, middle legs, slats, headboard)
 · `mitreFrame` — and anything else from `panel()` and `tube()`.
 
-## Live demos
-
-| Demo | |
-|---|---|
-| [Office desk with editable dimensions](https://thigovenc.github.io/workshop/examples/office-desk-pt/output/index.html) | Open the **Medidas / Dimensions** tab |
-| [Wardrobe — hanging rail, shelves, sliding doors, cam locks](https://thigovenc.github.io/workshop/examples/wardrobe-en/output/index.html) | Look at the cutting plan and labels |
-| [Three desk concepts](https://thigovenc.github.io/workshop/examples/desk-concepts-pt/output/index.html) | Switch between options A · B · C |
-| [Bedroom with three pieces](https://thigovenc.github.io/workshop/examples/bedroom-office-pt/output/index.html) | Room, door swing, window |
-| [Garage workbench + tool cabinet](https://thigovenc.github.io/workshop/examples/garage-workshop-en/output/index.html) | Welded frame, quote in USD |
-
 ## Install
 
-**Claude (app)** — download `workshop.skill` from the [latest release](https://github.com/Thigovenc/workshop/releases/latest)
-and add it as a skill in Claude (where your plan allows custom skills).
+**Claude (app)** — zip this repository's folder (or use *Code → Download ZIP*) and add it as a skill in Claude
+(where your plan allows custom skills).
 
 **Claude Code** — copy the folder into your skills directory:
 
