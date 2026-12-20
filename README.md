@@ -45,7 +45,18 @@ explains how to *make* them.
 | 🌍 **PT ⇄ EN ⇄ ES, mm ⇄ in** | One switch translates everything (inch mode converts the sizes inside the steps too); measuring tape; assembly **video**; print/PDF |
 | ✈️ **Offline** | A single ~1 MB HTML file, three.js embedded — open it on a phone in the workshop |
 
-The generated pages of the examples are in `examples/*/output/index.html` — download one and open it in any browser.
+### Examples
+
+Each folder has the `project.mjs` Claude wrote and the generated `output/` (open `index.html` in any browser).
+
+| Example | What it shows |
+|---|---|
+| [`kitchen-pt`](examples/kitchen-pt) | 3.90 m straight kitchen: granite worktop with cut-outs, undermount slides, oven housing, wall units — PT/EN/ES, editable |
+| [`office-desk-pt`](examples/office-desk-pt) | 1.70 m desk on a set-back steel frame (room for a monitor-arm clamp on any edge) — editable |
+| [`desk-concepts-pt`](examples/desk-concepts-pt) | Three concepts for the same desk brief, side by side |
+| [`wardrobe-en`](examples/wardrobe-en) | Sliding-door wardrobe with two bays, rail and hat shelf — editable |
+| [`bedroom-office-pt`](examples/bedroom-office-pt) | A room: industrial shelf, desk and chest of drawers, with door and window checks |
+| [`garage-workshop-en`](examples/garage-workshop-en) | Workbench and storage for a garage |
 
 ### Ready-made assemblies
 
@@ -67,8 +78,12 @@ joints; hinge-plate drilling) · `metalFrame` + `shelvesOnFrame` · `bed` (frame
 git clone https://github.com/Thigovenc/workshop ~/.claude/skills/workshop
 ```
 
-Then just ask: *"Design a 1.70 × 0.60 m desk in steel tube with room for a monitor arm"* or
-*"quero um guarda-roupa de 1,60 m com portas de correr"*.
+Then just ask, in any of the three languages:
+
+- *"Design a 1.70 × 0.60 m desk in steel tube with room for a monitor arm"*
+- *"Quero um guarda-roupa de 1,60 m com portas de correr"*
+- *"Cocina lineal de 3,20 m con fregadero, lavavajillas y horno, encimera de cuarzo"*
+- a photo of a piece you like + *"something like this, 1.20 m wide"*
 
 ## Use the kit directly (Node 18+, no dependencies)
 
@@ -93,6 +108,28 @@ node scripts/test.mjs   # builds every example, checks the audit and (optionally
 node scripts/gif.mjs examples/office-desk-pt/output   # records the assembly as a GIF (Playwright + ffmpeg)
 ```
 
+A kitchen is one call on the project:
+
+```js
+p.kitchen({
+  wall: 'back', worktop: 'Granite 20 black', frontMaterial: 'MDF 18 wood', slides: 'undermount',
+  base: [
+    { type: 'fridge', width: 700 }, { type: 'drawers', width: 450 }, { type: 'sink', width: 800 },
+    { type: 'dishwasher', width: 600 }, { type: 'cooktop', width: 800 }, { type: 'oven', width: 600 },
+  ],
+});
+```
+
+| Output file | For |
+|---|---|
+| `index.html` | The page: 3D, steps, parts, cutting plan, shopping, quote, client proposal — offline |
+| `cut-list.csv` | Cut list in your language (Excel, the panel shop) |
+| `cut-panel-saw.csv` | Generic `;` list with grain and edge columns — Cut Pro, Corte Certo, MaxCut, OptiCut… |
+| `cut-optimizer.csv` · `cut-evo.txt` | [CutList Optimizer](https://cutlistoptimizer.com) · [CutList Evo](https://cutlistevo.com) import |
+| `model.step` | CAD assembly, one solid per part |
+| `parts.dxf` · `cutting-plan.dxf` | Parts with drilling and cut-outs by layer (CNC) · sheets with the parts laid out |
+| `project.json` | Every number, per language |
+
 Full API: [`references/kit-api.md`](references/kit-api.md).
 
 ## How it works
@@ -102,14 +139,16 @@ your request ─► Claude (SKILL.md + references) ─► project.mjs
                                                       │
                      kit/  furniture → cutlist → audit/mechanics → bundle → cad
                                                       │
-                     output/  index.html (viewer + data + kit)  ·  STEP  ·  DXF  ·  CSV
+                     output/  index.html (viewer + data + kit)  ·  STEP  ·  DXF  ·  CSV for cutting software
 ```
 
-- **`SKILL.md`** — the workflow Claude follows (understand → concepts → materials → script → check → deliver).
+- **`SKILL.md`** — the workflow Claude follows (understand, or read a photo/sketch → concepts → materials → script →
+  check → deliver).
 - **`references/`** — standard dimensions, accessory clearances, materials, joinery & hardware, assembly writing, API.
 - **`kit/`** — pure ES modules; the same code runs in Node and, bundled, inside the page.
+- **`scripts/`** — `test.mjs` (builds every example and `fixtures/`), `check_cad.py`, `screenshot.mjs`, `gif.mjs`.
 - **Validation** — the STEP files are checked in OpenCascade (valid solids, exact volumes and positions) and the
-  DXFs with `ezdxf` (`scripts/check_cad.py`).
+  DXFs with `ezdxf` (`scripts/check_cad.py`). GitHub Actions runs it all on every push.
 
 ## Limits
 

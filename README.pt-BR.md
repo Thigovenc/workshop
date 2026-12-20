@@ -45,7 +45,18 @@ Inspirado no [anatomy](https://github.com/wheresryan22/anatomy), que explica com
 | 🌍 **PT ⇄ EN ⇄ ES, mm ⇄ pol** | Um botão traduz tudo (em polegadas, converte até as medidas dentro dos passos); régua de medição; **vídeo** da montagem; impressão/PDF |
 | ✈️ **Offline** | Um único HTML de ~1 MB com o three.js embutido — abre no celular, na oficina |
 
-As páginas geradas dos exemplos ficam em `examples/*/output/index.html` — baixe uma e abra em qualquer navegador.
+### Exemplos
+
+Cada pasta tem o `project.mjs` que o Claude escreveu e a saída gerada em `output/` (abra o `index.html` em qualquer navegador).
+
+| Exemplo | O que mostra |
+|---|---|
+| [`kitchen-pt`](examples/kitchen-pt) | Cozinha linear de 3,90 m: tampo de granito com recortes, corrediça oculta, nicho de forno, aéreos — PT/EN/ES, editável |
+| [`office-desk-pt`](examples/office-desk-pt) | Mesa de 1,70 m com estrutura de metalon recuada (grampo do braço do monitor em qualquer borda) — editável |
+| [`desk-concepts-pt`](examples/desk-concepts-pt) | Três conceitos para o mesmo pedido de mesa, lado a lado |
+| [`wardrobe-en`](examples/wardrobe-en) | Guarda-roupa de correr com dois vãos, cabideiro e maleiro — editável |
+| [`bedroom-office-pt`](examples/bedroom-office-pt) | Um quarto: estante industrial, escrivaninha e cômoda, com checagem de porta e janela |
+| [`garage-workshop-en`](examples/garage-workshop-en) | Bancada e armário para garagem |
 
 ### Módulos prontos
 
@@ -68,8 +79,12 @@ por parafuso, cavilha ou minifix; furação da base da dobradiça) · `metalFram
 git clone https://github.com/Thigovenc/workshop ~/.claude/skills/workshop
 ```
 
-Depois é só pedir: *"quero um guarda-roupa de 1,60 m com portas de correr"* ou
-*"mesa de 1,70 × 0,60 m de metalon com espaço para braço de monitor"*.
+Depois é só pedir, em qualquer um dos três idiomas:
+
+- *"Mesa de 1,70 × 0,60 m de metalon com espaço para braço de monitor"*
+- *"Quero um guarda-roupa de 1,60 m com portas de correr"*
+- *"Cozinha linear de 3,20 m com pia, lava-louças e forno, tampo de quartzo"*
+- a foto de um móvel que você gostou + *"algo assim, com 1,20 m de largura"*
 
 ## Usando o kit direto (Node 18+, sem dependências)
 
@@ -94,6 +109,28 @@ node scripts/test.mjs   # monta todos os exemplos, confere a auditoria e (opcion
 node scripts/gif.mjs examples/office-desk-pt/output   # grava a montagem em GIF (Playwright + ffmpeg)
 ```
 
+Uma cozinha é uma chamada só no projeto:
+
+```js
+p.kitchen({
+  wall: 'back', worktop: 'Granite 20 black', frontMaterial: 'MDF 18 wood', slides: 'undermount',
+  base: [
+    { type: 'fridge', width: 700 }, { type: 'drawers', width: 450 }, { type: 'sink', width: 800 },
+    { type: 'dishwasher', width: 600 }, { type: 'cooktop', width: 800 }, { type: 'oven', width: 600 },
+  ],
+});
+```
+
+| Arquivo gerado | Para quê |
+|---|---|
+| `index.html` | A página: 3D, passos, peças, plano de corte, compras, orçamento, proposta — offline |
+| `cut-list.csv` | Lista de corte no seu idioma (Excel, loja de corte) |
+| `cut-panel-saw.csv` | Lista genérica com `;`, veio e fita por borda — Cut Pro, Corte Certo, MaxCut, OptiCut… |
+| `cut-optimizer.csv` · `cut-evo.txt` | Importação no [CutList Optimizer](https://cutlistoptimizer.com) · [CutList Evo](https://cutlistevo.com) |
+| `model.step` | Montagem CAD, um sólido por peça |
+| `parts.dxf` · `cutting-plan.dxf` | Peças com furação e recortes por camada (CNC) · chapas com as peças posicionadas |
+| `project.json` | Todos os números, por idioma |
+
 API completa: [`references/kit-api.md`](references/kit-api.md).
 
 ## Como funciona
@@ -103,14 +140,16 @@ seu pedido ─► Claude (SKILL.md + referências) ─► project.mjs
                                                      │
                     kit/  furniture → cutlist → audit/mechanics → bundle → cad
                                                      │
-                    output/  index.html (visualizador + dados + kit)  ·  STEP  ·  DXF  ·  CSV
+                    output/  index.html (visualizador + dados + kit)  ·  STEP  ·  DXF  ·  CSV para software de corte
 ```
 
-- **`SKILL.md`** — o fluxo que o Claude segue (entender → conceitos → materiais → script → conferir → entregar).
+- **`SKILL.md`** — o fluxo que o Claude segue (entender, ou ler foto/rabisco → conceitos → materiais → script →
+  conferir → entregar).
 - **`references/`** — medidas padrão, folgas de acessórios, materiais, encaixes e ferragens, como escrever passos, API.
 - **`kit/`** — módulos ES puros; o mesmo código roda no Node e, empacotado, dentro da página.
+- **`scripts/`** — `test.mjs` (monta todos os exemplos e `fixtures/`), `check_cad.py`, `screenshot.mjs`, `gif.mjs`.
 - **Validação** — os STEP são conferidos no OpenCascade (sólidos válidos, volumes e posições exatos) e os DXF
-  com `ezdxf` (`scripts/check_cad.py`).
+  com `ezdxf` (`scripts/check_cad.py`). O GitHub Actions roda tudo a cada push.
 
 ## Limites
 
