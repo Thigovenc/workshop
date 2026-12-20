@@ -1,0 +1,42 @@
+Length	Width	Thickness	Quantity	Rotation	Name	Material	Banding
+800	730	3	1	R	C Módulo 4 (cooktop) – fundo	HDF 3 branco	N
+730	600	3	1	R	D Módulo 5 (forno) – fundo	HDF 3 branco	N
+730	450	3	1	R	E Módulo 1 (gavetas) – fundo	HDF 3 branco	N
+724	460	3	2	R	F Módulo 4 (cooktop) – gaveta fundo	HDF 3 branco	N
+700	600	3	2	R	G Aéreo 4 (portas) – fundo / 5 (portas) – fundo	HDF 3 branco	N
+700	450	3	1	R	H Aéreo 1 (portas) – fundo	HDF 3 branco	N
+700	400	3	2	R	I Aéreo 2 (portas) – fundo / 3 (portas) – fundo	HDF 3 branco	N
+460	374	3	3	R	J Módulo 1 (gavetas) – gaveta fundo	HDF 3 branco	N
+724	200	15	4	R	K Módulo 4 (cooktop) – gaveta frente interna/traseira	MDF 15 branco	Y
+490	200	15	4	R	L Módulo 4 (cooktop) – gaveta lateral	MDF 15 branco	Y
+490	179	15	6	R	M Módulo 1 (gavetas) – gaveta lateral	MDF 15 branco	Y
+374	179	15	6	R	N Módulo 1 (gavetas) – gaveta frente interna/traseira	MDF 15 branco	Y
+1400	150	18	1	L	O Rodapé	MDF 18 amadeirado	Y
+1250	150	18	1	L	P Rodapé	MDF 18 amadeirado	Y
+796	361.5	18	2	L	Q Módulo 4 (cooktop) – frente de gaveta	MDF 18 amadeirado	Y
+726	396.5	18	2	L	R Módulo 2 (pia) – porta	MDF 18 amadeirado	Y
+696	446	18	1	L	S Aéreo 1 (portas) – porta	MDF 18 amadeirado	Y
+696	396	18	2	L	T Aéreo 2 (portas) – porta / 3 (portas) – porta	MDF 18 amadeirado	Y
+696	296.5	18	4	L	U Aéreo 4 (portas) – porta / 5 (portas) – porta	MDF 18 amadeirado	Y
+596	90	18	1	L	V Frente fixa	MDF 18 amadeirado	Y
+446	240	18	3	L	W Módulo 1 (gavetas) – frente de gaveta	MDF 18 amadeirado	Y
+764	560	18	1	R	X Módulo 2 (pia) – base	MDP 18 branco	Y
+764	557	18	1	R	Y Módulo 4 (cooktop) – base	MDP 18 branco	Y
+764	100	18	2	R	Z Travessa superior (Módulo 2 (pia)) / 4 (cooktop))	MDP 18 branco	N
+764	100	18	2	R	AA Travessa superior (Módulo 2 (pia)) / 4 (cooktop))	MDP 18 branco	Y
+730	560	18	2	R	AB Módulo 2 (pia) – lateral esq. / dir.	MDP 18 branco	Y
+730	557	18	6	R	AC Módulo 1 (gavetas) – lateral esq. / 1 (gavetas) – lateral dir. / 4 (cooktop) – lateral esq. / 4 (cooktop) – lateral dir. / 5 (forno) – lateral esq. / 5 (forno) – lateral dir.	MDP 18 branco	Y
+700	347	18	10	R	AD Aéreo 1 (portas) – lateral esq. / 1 (portas) – lateral dir. / 2 (portas) – lateral esq. / 2 (portas) – lateral dir. / 3 (portas) – lateral esq. / 3 (portas) – lateral dir. / 4 (portas) – lateral esq. / 4 (portas) – lateral dir. / 5 (portas) – lateral esq. / 5 (portas) – lateral dir.	MDP 18 branco	Y
+564	557	18	1	R	AE Módulo 5 (forno) – base	MDP 18 branco	Y
+564	517	18	1	R	AF Base do forno	MDP 18 branco	Y
+564	347	18	4	R	AG Aéreo 4 (portas) – base / 4 (portas) – tampo / 5 (portas) – base / 5 (portas) – tampo	MDP 18 branco	Y
+564	100	18	1	R	AH Travessa superior (Módulo 5 (forno))	MDP 18 branco	N
+564	100	18	1	R	AI Travessa superior (Módulo 5 (forno))	MDP 18 branco	Y
+562	327	18	4	R	AJ Aéreo 4 (portas) – prateleira / 5 (portas) – prateleira	MDP 18 branco	Y
+557	414	18	1	R	AK Módulo 1 (gavetas) – base	MDP 18 branco	Y
+414	347	18	2	R	AL Aéreo 1 (portas) – base / tampo	MDP 18 branco	Y
+414	100	18	1	R	AM Travessa superior (Módulo 1 (gavetas))	MDP 18 branco	N
+414	100	18	1	R	AN Travessa superior (Módulo 1 (gavetas))	MDP 18 branco	Y
+412	327	18	2	R	AO Aéreo 1 (portas) – prateleira	MDP 18 branco	Y
+364	347	18	4	R	AP Aéreo 2 (portas) – base / 2 (portas) – tampo / 3 (portas) – base / 3 (portas) – tampo	MDP 18 branco	Y
+362	327	18	4	R	AQ Aéreo 2 (portas) – prateleira / 3 (portas) – prateleira	MDP 18 branco	Y

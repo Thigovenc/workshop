@@ -1,0 +1,8 @@
+Letter;Name;Material;Thickness;Qty;Length;Width;Grain;EdgeL1;EdgeL2;EdgeW1;EdgeW2;FinishedLength;FinishedWidth;Note
+A;Wardrobe – back panel;HDF 3 white;3;1;2120;1600;0;0;0;0;0;2120;1600;
+B;Wardrobe – left side / right side;MDF 18 white;18;2;2200;596;0;1;0;0;0;2200;597;
+C;Wardrobe – divider;MDF 18 white;18;1;2084;596;0;1;0;0;0;2084;597;
+D;Wardrobe – bottom / top;MDF 18 white;18;2;1564;596;0;1;0;0;0;1564;597;
+E;Wardrobe – kick plate;MDF 18 white;18;1;1564;80;0;0;0;0;0;1564;80;
+F;Wardrobe – shelf;MDF 18 white;18;6;771;576;0;1;0;0;0;771;577;
+G;Wardrobe – sliding door;MDF 18 woodgrain;18;2;2088;813;1;1;1;1;1;2090;815;

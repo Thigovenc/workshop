@@ -2056,6 +2056,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Guarda-roupa"
             ],
@@ -2085,6 +2087,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Guarda-roupa"
             ],
@@ -2115,6 +2119,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Guarda-roupa"
             ],
@@ -2144,6 +2150,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Guarda-roupa"
             ],
@@ -2174,6 +2182,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Guarda-roupa"
             ],
@@ -2203,6 +2213,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Guarda-roupa"
             ],
@@ -2237,6 +2249,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Guarda-roupa"
             ],
@@ -2768,7 +2782,7 @@
           }
         ]
       },
-      "generated": "2026-12-14T02:20:42.459Z",
+      "generated": "2026-12-20T21:31:22.529Z",
       "quote": {
         "currency": "BRL",
         "prices": [
@@ -4850,6 +4864,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Wardrobe"
             ],
@@ -4879,6 +4895,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Wardrobe"
             ],
@@ -4909,6 +4927,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Wardrobe"
             ],
@@ -4938,6 +4958,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Wardrobe"
             ],
@@ -4968,6 +4990,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Wardrobe"
             ],
@@ -4997,6 +5021,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Wardrobe"
             ],
@@ -5031,6 +5057,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Wardrobe"
             ],
@@ -5562,7 +5590,7 @@
           }
         ]
       },
-      "generated": "2026-12-14T02:20:42.465Z",
+      "generated": "2026-12-20T21:31:22.534Z",
       "quote": {
         "currency": "USD",
         "prices": [

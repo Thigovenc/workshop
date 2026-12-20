@@ -67,6 +67,7 @@ export function audit(data, lang) {
     if (f.parts.length > 1) {
       const nodes = [...boxes];
       for (const ft of f.features || []) {
+        if (ft.kind === 'appliance' || ft.kind === 'sink' || ft.kind === 'hob') continue; // drawn, not structural
         if (ft.size) nodes.push({ min: ft.pos, max: ft.pos.map((v, k) => v + ft.size[k]) });
         else if (ft.axis) {
           const k = { x: 0, y: 1, z: 2 }[ft.axis], r = (ft.dia || 4) / 2;

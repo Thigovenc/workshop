@@ -42,8 +42,11 @@ else:
         if p['type'] == 'tube':
             a, b = p['section']; t = p['wall']
             vol = (a * b - (a - 2 * t) * (b - 2 * t)) * p['length']
+            if p.get('mitre'):  # true 45-degree ends
+                vol -= (a * b - (a - 2 * t) * (b - 2 * t)) * d['xyz'.index(p['mitre']['across'])] / 2 * p['cuts'].count('45')
         else:
             vol = d[0] * d[1] * d[2] - (4 * p['notch'][0] * p['notch'][1] * d[1] if p.get('notch') else 0)
+            vol -= sum(c['w'] * c['d'] * d[1] for c in p.get('cutouts') or [])
         tr = f['transform']; th = math.radians(tr['rot']); c, s = math.cos(th), math.sin(th)
         xs, zs = [], []
         for x in (p['pos'][0], p['pos'][0] + d[0]):

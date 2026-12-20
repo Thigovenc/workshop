@@ -1,0 +1,42 @@
+Length,Width,Qty,Material,Label,Enabled
+800,730,1,HDF 3 branco,C Módulo 4 (cooktop) – fundo,true
+730,600,1,HDF 3 branco,D Módulo 5 (forno) – fundo,true
+730,450,1,HDF 3 branco,E Módulo 1 (gavetas) – fundo,true
+724,460,2,HDF 3 branco,F Módulo 4 (cooktop) – gaveta fundo,true
+700,600,2,HDF 3 branco,G Aéreo 4 (portas) – fundo / 5 (portas) – fundo,true
+700,450,1,HDF 3 branco,H Aéreo 1 (portas) – fundo,true
+700,400,2,HDF 3 branco,I Aéreo 2 (portas) – fundo / 3 (portas) – fundo,true
+460,374,3,HDF 3 branco,J Módulo 1 (gavetas) – gaveta fundo,true
+724,200,4,MDF 15 branco,K Módulo 4 (cooktop) – gaveta frente interna/traseira,true
+490,200,4,MDF 15 branco,L Módulo 4 (cooktop) – gaveta lateral,true
+490,179,6,MDF 15 branco,M Módulo 1 (gavetas) – gaveta lateral,true
+374,179,6,MDF 15 branco,N Módulo 1 (gavetas) – gaveta frente interna/traseira,true
+1400,150,1,MDF 18 amadeirado,O Rodapé,true
+1250,150,1,MDF 18 amadeirado,P Rodapé,true
+796,361.5,2,MDF 18 amadeirado,Q Módulo 4 (cooktop) – frente de gaveta,true
+726,396.5,2,MDF 18 amadeirado,R Módulo 2 (pia) – porta,true
+696,446,1,MDF 18 amadeirado,S Aéreo 1 (portas) – porta,true
+696,396,2,MDF 18 amadeirado,T Aéreo 2 (portas) – porta / 3 (portas) – porta,true
+696,296.5,4,MDF 18 amadeirado,U Aéreo 4 (portas) – porta / 5 (portas) – porta,true
+596,90,1,MDF 18 amadeirado,V Frente fixa,true
+446,240,3,MDF 18 amadeirado,W Módulo 1 (gavetas) – frente de gaveta,true
+764,560,1,MDP 18 branco,X Módulo 2 (pia) – base,true
+764,557,1,MDP 18 branco,Y Módulo 4 (cooktop) – base,true
+764,100,2,MDP 18 branco,Z Travessa superior (Módulo 2 (pia)) / 4 (cooktop)),true
+764,100,2,MDP 18 branco,AA Travessa superior (Módulo 2 (pia)) / 4 (cooktop)),true
+730,560,2,MDP 18 branco,AB Módulo 2 (pia) – lateral esq. / dir.,true
+730,557,6,MDP 18 branco,AC Módulo 1 (gavetas) – lateral esq. / 1 (gavetas) – lateral dir. / 4 (cooktop) – lateral esq. / 4 (cooktop) – lateral dir. / 5 (forno) – lateral esq. / 5 (forno) – lateral dir.,true
+700,347,10,MDP 18 branco,AD Aéreo 1 (portas) – lateral esq. / 1 (portas) – lateral dir. / 2 (portas) – lateral esq. / 2 (portas) – lateral dir. / 3 (portas) – lateral esq. / 3 (portas) – lateral dir. / 4 (portas) – lateral esq. / 4 (portas) – lateral dir. / 5 (portas) – lateral esq. / 5 (portas) – lateral dir.,true
+564,557,1,MDP 18 branco,AE Módulo 5 (forno) – base,true
+564,517,1,MDP 18 branco,AF Base do forno,true
+564,347,4,MDP 18 branco,AG Aéreo 4 (portas) – base / 4 (portas) – tampo / 5 (portas) – base / 5 (portas) – tampo,true
+564,100,1,MDP 18 branco,AH Travessa superior (Módulo 5 (forno)),true
+564,100,1,MDP 18 branco,AI Travessa superior (Módulo 5 (forno)),true
+562,327,4,MDP 18 branco,AJ Aéreo 4 (portas) – prateleira / 5 (portas) – prateleira,true
+557,414,1,MDP 18 branco,AK Módulo 1 (gavetas) – base,true
+414,347,2,MDP 18 branco,AL Aéreo 1 (portas) – base / tampo,true
+414,100,1,MDP 18 branco,AM Travessa superior (Módulo 1 (gavetas)),true
+414,100,1,MDP 18 branco,AN Travessa superior (Módulo 1 (gavetas)),true
+412,327,2,MDP 18 branco,AO Aéreo 1 (portas) – prateleira,true
+364,347,4,MDP 18 branco,AP Aéreo 2 (portas) – base / 2 (portas) – tampo / 3 (portas) – base / 3 (portas) – tampo,true
+362,327,4,MDP 18 branco,AQ Aéreo 2 (portas) – prateleira / 3 (portas) – prateleira,true

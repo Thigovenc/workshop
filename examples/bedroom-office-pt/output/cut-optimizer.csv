@@ -1,0 +1,12 @@
+Length,Width,Qty,Material,Label,Enabled
+800,770,1,HDF 3 branco,A Cômoda – fundo,true
+739,400,3,HDF 3 branco,B Cômoda – gaveta fundo,true
+709,200,6,MDF 15 branco,C Cômoda – gaveta frente interna/traseira,true
+400,200,6,MDF 15 branco,D Cômoda – gaveta lateral,true
+850,447,2,MDF 18 branco,E Cômoda – lateral esq. / dir.,true
+796,253.3,3,MDF 18 branco,F Cômoda – frente de gaveta,true
+764,447,2,MDF 18 branco,G Cômoda – base / tampo,true
+764,80,1,MDF 18 branco,H Cômoda – rodapé,true
+1200,350,4,MDF 18 amadeirado,I Prateleira,true
+1200,350,1,MDF 18 amadeirado,J Tampo,true
+1240,640,1,MDF 25 amadeirado,K Tampo da mesa,true

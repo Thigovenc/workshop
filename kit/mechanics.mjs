@@ -10,6 +10,10 @@ const PROPS = [
   [/plywood/i,        { density: 550, E: 6000, kdef: 0.8 }],
   [/pine/i,           { density: 500, E: 8000, kdef: 0.6 }],
   [/^tube/i,          { density: 7850, E: 200000, kdef: 0 }],
+  [/^granite/i,       { density: 2700, E: 50000, kdef: 0 }],
+  [/^quartz/i,        { density: 2400, E: 40000, kdef: 0 }],
+  [/^worktop.*laminate/i, { density: 650, E: 3000, kdef: 2 }],   // chipboard core
+  [/^worktop/i,       { density: 700, E: 4000, kdef: 1.5 }],
 ];
 export function props(materialKey, custom = {}) {
   const hit = PROPS.find(([re]) => re.test(materialKey));
@@ -24,9 +28,11 @@ export function partMass(p) {
   if (p.type === 'tube') {
     const [a, b] = p.section, t = p.wall;
     vol = (a * b - (a - 2 * t) * (b - 2 * t)) * p.length;
+    if (p.mitre) vol -= (a * b - (a - 2 * t) * (b - 2 * t)) * (p.dims['xyz'.indexOf(p.mitre.across)] / 2) * (p.cuts || []).filter((c) => c === '45').length;
   } else {
     vol = p.dims[0] * p.dims[1] * p.dims[2];
     if (p.notch) vol -= 4 * p.notch[0] * p.notch[1] * p.thickness;
+    for (const c of p.cutouts || []) vol -= c.w * c.d * p.thickness;
   }
   return (vol * 1e-9) * pr.density;
 }

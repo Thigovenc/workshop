@@ -2630,6 +2630,38 @@
               "id": "1-f34",
               "item": 1,
               "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                166,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f35",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                198,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f36",
+              "item": 1,
+              "step": 3,
               "dir": 1,
               "kind": "cup",
               "part": "1-10",
@@ -2643,7 +2675,7 @@
               "len": 12
             },
             {
-              "id": "1-f35",
+              "id": "1-f37",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2661,7 +2693,39 @@
               ]
             },
             {
-              "id": "1-f36",
+              "id": "1-f38",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                738,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f39",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                770,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f40",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2677,7 +2741,7 @@
               "len": 12
             },
             {
-              "id": "1-f37",
+              "id": "1-f41",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2695,7 +2759,39 @@
               ]
             },
             {
-              "id": "1-f38",
+              "id": "1-f42",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                1310,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f43",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                1342,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f44",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2711,7 +2807,7 @@
               "len": 12
             },
             {
-              "id": "1-f39",
+              "id": "1-f45",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2729,7 +2825,39 @@
               ]
             },
             {
-              "id": "1-f40",
+              "id": "1-f46",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                1882,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f47",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                1914,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f48",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2747,7 +2875,7 @@
               ]
             },
             {
-              "id": "1-f41",
+              "id": "1-f49",
               "item": 1,
               "step": 3,
               "dir": -1,
@@ -2763,7 +2891,7 @@
               "len": 18
             },
             {
-              "id": "1-f42",
+              "id": "1-f50",
               "item": 1,
               "step": 3,
               "dir": -1,
@@ -2779,7 +2907,7 @@
               "len": 18
             },
             {
-              "id": "1-f43",
+              "id": "1-f51",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2795,7 +2923,7 @@
               "len": 12
             },
             {
-              "id": "1-f44",
+              "id": "1-f52",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2813,7 +2941,39 @@
               ]
             },
             {
-              "id": "1-f45",
+              "id": "1-f53",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                166,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f54",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                198,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f55",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2829,7 +2989,7 @@
               "len": 12
             },
             {
-              "id": "1-f46",
+              "id": "1-f56",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2847,7 +3007,39 @@
               ]
             },
             {
-              "id": "1-f47",
+              "id": "1-f57",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                738,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f58",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                770,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f59",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2863,7 +3055,7 @@
               "len": 12
             },
             {
-              "id": "1-f48",
+              "id": "1-f60",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2881,7 +3073,39 @@
               ]
             },
             {
-              "id": "1-f49",
+              "id": "1-f61",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                1310,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f62",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                1342,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f63",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2897,7 +3121,7 @@
               "len": 12
             },
             {
-              "id": "1-f50",
+              "id": "1-f64",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2915,7 +3139,39 @@
               ]
             },
             {
-              "id": "1-f51",
+              "id": "1-f65",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                1882,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f66",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                1914,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f67",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -2933,7 +3189,7 @@
               ]
             },
             {
-              "id": "1-f52",
+              "id": "1-f68",
               "item": 1,
               "step": 3,
               "dir": -1,
@@ -2949,7 +3205,7 @@
               "len": 18
             },
             {
-              "id": "1-f53",
+              "id": "1-f69",
               "item": 1,
               "step": 3,
               "dir": -1,
@@ -2989,6 +3245,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Armário de ferramentas"
             ],
@@ -3018,6 +3276,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Armário de ferramentas"
             ],
@@ -3048,6 +3308,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Armário de ferramentas"
             ],
@@ -3078,6 +3340,8 @@
             },
             "grain": true,
             "note": "Recortar 40×40 mm nos 4 cantos",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Bancada"
             ],
@@ -3107,6 +3371,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Bancada"
             ],
@@ -3136,6 +3402,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Armário de ferramentas"
             ],
@@ -3166,6 +3434,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Armário de ferramentas"
             ],
@@ -3195,6 +3465,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Armário de ferramentas"
             ],
@@ -3230,6 +3502,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Bancada"
             ],
@@ -3265,6 +3539,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Bancada"
             ],
@@ -3300,6 +3576,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Bancada"
             ],
@@ -4023,7 +4301,7 @@
           }
         ]
       },
-      "generated": "2026-12-14T02:20:39.647Z",
+      "generated": "2026-12-20T21:31:16.056Z",
       "quote": {
         "currency": "USD",
         "prices": [
@@ -6680,6 +6958,38 @@
               "id": "1-f34",
               "item": 1,
               "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                166,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f35",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                198,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f36",
+              "item": 1,
+              "step": 3,
               "dir": 1,
               "kind": "cup",
               "part": "1-10",
@@ -6693,7 +7003,7 @@
               "len": 12
             },
             {
-              "id": "1-f35",
+              "id": "1-f37",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6711,7 +7021,39 @@
               ]
             },
             {
-              "id": "1-f36",
+              "id": "1-f38",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                738,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f39",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                770,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f40",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6727,7 +7069,7 @@
               "len": 12
             },
             {
-              "id": "1-f37",
+              "id": "1-f41",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6745,7 +7087,39 @@
               ]
             },
             {
-              "id": "1-f38",
+              "id": "1-f42",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                1310,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f43",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                1342,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f44",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6761,7 +7135,7 @@
               "len": 12
             },
             {
-              "id": "1-f39",
+              "id": "1-f45",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6779,7 +7153,39 @@
               ]
             },
             {
-              "id": "1-f40",
+              "id": "1-f46",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                1882,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f47",
+              "item": 1,
+              "step": 3,
+              "dir": -1,
+              "kind": "hole",
+              "part": "1-0",
+              "pos": [
+                18,
+                1914,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f48",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6797,7 +7203,7 @@
               ]
             },
             {
-              "id": "1-f41",
+              "id": "1-f49",
               "item": 1,
               "step": 3,
               "dir": -1,
@@ -6813,7 +7219,7 @@
               "len": 18
             },
             {
-              "id": "1-f42",
+              "id": "1-f50",
               "item": 1,
               "step": 3,
               "dir": -1,
@@ -6829,7 +7235,7 @@
               "len": 18
             },
             {
-              "id": "1-f43",
+              "id": "1-f51",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6845,7 +7251,7 @@
               "len": 12
             },
             {
-              "id": "1-f44",
+              "id": "1-f52",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6863,7 +7269,39 @@
               ]
             },
             {
-              "id": "1-f45",
+              "id": "1-f53",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                166,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f54",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                198,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f55",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6879,7 +7317,7 @@
               "len": 12
             },
             {
-              "id": "1-f46",
+              "id": "1-f56",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6897,7 +7335,39 @@
               ]
             },
             {
-              "id": "1-f47",
+              "id": "1-f57",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                738,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f58",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                770,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f59",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6913,7 +7383,7 @@
               "len": 12
             },
             {
-              "id": "1-f48",
+              "id": "1-f60",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6931,7 +7401,39 @@
               ]
             },
             {
-              "id": "1-f49",
+              "id": "1-f61",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                1310,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f62",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                1342,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f63",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6947,7 +7449,7 @@
               "len": 12
             },
             {
-              "id": "1-f50",
+              "id": "1-f64",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6965,7 +7467,39 @@
               ]
             },
             {
-              "id": "1-f51",
+              "id": "1-f65",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                1882,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f66",
+              "item": 1,
+              "step": 3,
+              "dir": 1,
+              "kind": "hole",
+              "part": "1-1",
+              "pos": [
+                882,
+                1914,
+                413
+              ],
+              "axis": "x",
+              "dia": 5,
+              "len": 10
+            },
+            {
+              "id": "1-f67",
               "item": 1,
               "step": 3,
               "dir": 1,
@@ -6983,7 +7517,7 @@
               ]
             },
             {
-              "id": "1-f52",
+              "id": "1-f68",
               "item": 1,
               "step": 3,
               "dir": -1,
@@ -6999,7 +7533,7 @@
               "len": 18
             },
             {
-              "id": "1-f53",
+              "id": "1-f69",
               "item": 1,
               "step": 3,
               "dir": -1,
@@ -7039,6 +7573,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Tool cabinet"
             ],
@@ -7068,6 +7604,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Tool cabinet"
             ],
@@ -7098,6 +7636,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Tool cabinet"
             ],
@@ -7128,6 +7668,8 @@
             },
             "grain": true,
             "note": "Notch 40×40 mm at all 4 corners",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Workbench"
             ],
@@ -7157,6 +7699,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Workbench"
             ],
@@ -7186,6 +7730,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Tool cabinet"
             ],
@@ -7216,6 +7762,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Tool cabinet"
             ],
@@ -7245,6 +7793,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Tool cabinet"
             ],
@@ -7280,6 +7830,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Workbench"
             ],
@@ -7315,6 +7867,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Workbench"
             ],
@@ -7350,6 +7904,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Workbench"
             ],
@@ -8073,7 +8629,7 @@
           }
         ]
       },
-      "generated": "2026-12-14T02:20:39.654Z",
+      "generated": "2026-12-20T21:31:16.061Z",
       "quote": {
         "currency": "USD",
         "prices": [

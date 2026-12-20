@@ -1,0 +1,2 @@
+Length	Width	Thickness	Quantity	Rotation	Name	Material	Banding
+1700	600	25	1	L	A Tampo	MDF 25 amadeirado	Y

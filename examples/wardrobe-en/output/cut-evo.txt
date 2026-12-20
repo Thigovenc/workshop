@@ -1,0 +1,8 @@
+Length	Width	Thickness	Quantity	Rotation	Name	Material	Banding
+2120	1600	3	1	R	A Wardrobe – back panel	HDF 3 white	N
+2200	596	18	2	R	B Wardrobe – left side / right side	MDF 18 white	Y
+2084	596	18	1	R	C Wardrobe – divider	MDF 18 white	Y
+1564	596	18	2	R	D Wardrobe – bottom / top	MDF 18 white	Y
+1564	80	18	1	R	E Wardrobe – kick plate	MDF 18 white	N
+771	576	18	6	R	F Wardrobe – shelf	MDF 18 white	Y
+2088	813	18	2	L	G Wardrobe – sliding door	MDF 18 woodgrain	Y

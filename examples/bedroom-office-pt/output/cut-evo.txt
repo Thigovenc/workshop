@@ -1,0 +1,12 @@
+Length	Width	Thickness	Quantity	Rotation	Name	Material	Banding
+800	770	3	1	R	A Cômoda – fundo	HDF 3 branco	N
+739	400	3	3	R	B Cômoda – gaveta fundo	HDF 3 branco	N
+709	200	15	6	R	C Cômoda – gaveta frente interna/traseira	MDF 15 branco	Y
+400	200	15	6	R	D Cômoda – gaveta lateral	MDF 15 branco	Y
+850	447	18	2	R	E Cômoda – lateral esq. / dir.	MDF 18 branco	Y
+796	253.3	18	3	R	F Cômoda – frente de gaveta	MDF 18 branco	Y
+764	447	18	2	R	G Cômoda – base / tampo	MDF 18 branco	Y
+764	80	18	1	R	H Cômoda – rodapé	MDF 18 branco	N
+1200	350	18	4	L	I Prateleira	MDF 18 amadeirado	Y
+1200	350	18	1	L	J Tampo	MDF 18 amadeirado	Y
+1240	640	25	1	L	K Tampo da mesa	MDF 25 amadeirado	Y

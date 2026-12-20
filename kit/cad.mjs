@@ -38,7 +38,30 @@ export function partPrism(p) {
     if (area2(h) > 0) h.reverse();
     holes.push(h);
   }
-  return { axis, w0: p.pos[i], w1: p.pos[i] + p.dims[i], outer, holes };
+  for (const c of (axis === 'y' && p.cutouts) || []) {
+    const h = [[c.z, c.x], [c.z + c.d, c.x], [c.z + c.d, c.x + c.w], [c.z, c.x + c.w]];
+    if (area2(h) > 0) h.reverse();
+    holes.push(h);
+  }
+  const w0 = p.pos[i], w1 = p.pos[i] + p.dims[i];
+  // true 45° ends: the extrusion start/end depend on the position across the tube (planar, inclined end faces)
+  let at0 = () => w0, at1 = () => w1;
+  if (p.type === 'tube' && p.mitre) {
+    const k = p.mitre.across, cmin = p.pos[AX[k]], cmax = cmin + p.dims[AX[k]];
+    const c = (u, v) => (k === ua ? u : v);
+    const off = (u, v) => (p.mitre.inner > 0 ? c(u, v) - cmin : cmax - c(u, v));
+    if (p.cuts?.[0] === '45') at0 = (u, v) => w0 + off(u, v);
+    if (p.cuts?.[1] === '45') at1 = (u, v) => w1 - off(u, v);
+  }
+  return { axis, w0, w1, at0, at1, outer, holes };
+}
+
+// Volume removed by the 45° ends of a mitred tube (section area × half its width across the cut, per end).
+export function mitreLoss(p) {
+  if (p.type !== 'tube' || !p.mitre) return 0;
+  const [a, b] = p.section, t = p.wall;
+  const ends = (p.cuts || []).filter((c) => c === '45').length;
+  return (a * b - (a - 2 * t) * (b - 2 * t)) * (p.dims[AX[p.mitre.across]] / 2) * ends;
 }
 
 function toWorld(tf) {
@@ -133,9 +156,13 @@ export function toSTEP(data, fileName = 'model.step') {
       const pr = partPrism(p);
       const n0 = W.dir(lift(pr.axis, 0, 0, 1)); // extrusion direction in world
       const rings = [pr.outer, ...pr.holes];
-      const bottom = rings.map((r) => r.map(([u, v]) => W.pt(lift(pr.axis, u, v, pr.w0))));
-      const d = [n0[0] * (pr.w1 - pr.w0), n0[1] * (pr.w1 - pr.w0), n0[2] * (pr.w1 - pr.w0)];
-      const top = bottom.map((r) => r.map((q) => add(q, d)));
+      const bottom = rings.map((r) => r.map(([u, v]) => W.pt(lift(pr.axis, u, v, pr.at0(u, v)))));
+      const top = rings.map((r) => r.map(([u, v]) => W.pt(lift(pr.axis, u, v, pr.at1(u, v)))));
+      // Newell normal of a loop (end faces may be inclined on mitred tubes)
+      const newell = (lp) => unit(lp.reduce((nn, a2, j) => {
+        const b2 = lp[(j + 1) % lp.length].p, a3 = a2.p;
+        return [nn[0] + (a3[1] - b2[1]) * (a3[2] + b2[2]), nn[1] + (a3[2] - b2[2]) * (a3[0] + b2[0]), nn[2] + (a3[0] - b2[0]) * (a3[1] + b2[1])];
+      }, [0, 0, 0]));
 
       const vmap = new Map();
       const V = (q) => {
@@ -166,8 +193,9 @@ export function toSTEP(data, fileName = 'model.step') {
       };
       const bV = bottom.map((r) => r.map(V)), tV = top.map((r) => r.map(V));
       const faces = [];
-      faces.push(face(bV.map((r) => r.slice().reverse()), [-n0[0], -n0[1], -n0[2]]));
-      faces.push(face(tV, n0));
+      const bLoops = bV.map((r) => r.slice().reverse());
+      faces.push(face(bLoops, newell(bLoops[0])));
+      faces.push(face(tV, newell(tV[0])));
       bV.forEach((r, ri) => r.forEach((b, i) => {
         const j = (i + 1) % r.length;
         const nrm = unit(cross(sub(r[j].p, b.p), n0));
@@ -295,6 +323,13 @@ export function toDXFParts(data, labels = {}) {
         const [na, nb] = la === 'x' ? p.notch : [p.notch[1], p.notch[0]];
         doc.poly('OUTLINE', [[na, 0], [Lp - na, 0], [Lp - na, nb], [Lp, nb], [Lp, Wp - nb], [Lp - na, Wp - nb], [Lp - na, Wp], [na, Wp], [na, Wp - nb], [0, Wp - nb], [0, nb], [na, nb]].map(([px, py]) => [x + px, y + py]));
       } else doc.rect('OUTLINE', x, y, Lp, Wp);
+      // openings through the panel (sink, cooktop): inner contour on its own layer
+      for (const c of p.cutouts || []) {
+        const ly = doc.layer('CUTOUT', 30);
+        const [cx, cy, cw, ch] = la === 'x' ? [c.x - p.pos[0], c.z - p.pos[2], c.w, c.d] : [c.z - p.pos[2], c.x - p.pos[0], c.d, c.w];
+        doc.rect(ly, x + cx, y + cy, cw, ch);
+        if (c.label) doc.text('NOTE', x + cx + cw / 2, y + cy + ch / 2, Math.min(40, ch * 0.15), c.label, true);
+      }
       for (const h of holes) { const ly = doc.layer(holeLayer(h), h.through ? 1 : 5); doc.circle(ly, x + h.x, y + h.y, h.dia); }
       // edge drilling: a slot drawn from the edge inwards (depth × diameter), centred at its position along the edge
       for (const h of ph.edges) {
@@ -338,4 +373,41 @@ export function toDXFCutPlan(data) {
     y -= s.width + 400;
   });
   return doc.toString();
+}
+
+// ---------- cut lists for panel-saw / optimiser software ----------
+// Only sheet parts cut from stock (made-to-order worktops are left out). Sizes are CUT sizes (edge banding discounted).
+const sheetGroups = (data) => data.cut.groups.filter((g) => g.type === 'sheet' && !g.sold);
+const clean = (s, bad) => String(s ?? '').replace(bad, ' ').replace(/\s+/g, ' ').trim();
+const num1 = (v) => String(Math.round(v * 10) / 10);
+
+// cutlistoptimizer.com — "Import" accepts Length,Width,Qty,Material,Label,Enabled (comma-separated, no commas in values).
+export function toCutlistOptimizer(data) {
+  const rows = ['Length,Width,Qty,Material,Label,Enabled'];
+  for (const g of sheetGroups(data)) rows.push([num1(g.cutLength), num1(g.cutWidth), g.qty, clean(g.materialLabel, /[,;"]/g), clean(`${g.letter} ${g.name}`, /[,;"]/g), 'true'].join(','));
+  return rows.join('\n') + '\n';
+}
+
+// cutlistevo.com — tab-separated: Length, Width, Thickness, Quantity, Rotation (L = locked to the grain, R = may rotate), Name, Material, Banding.
+export function toCutlistEvo(data) {
+  const rows = [['Length', 'Width', 'Thickness', 'Quantity', 'Rotation', 'Name', 'Material', 'Banding'].join('\t')];
+  for (const g of sheetGroups(data)) {
+    const band = g.edge && (g.edge.l || g.edge.w) ? 'Y' : 'N';
+    rows.push([num1(g.cutLength), num1(g.cutWidth), num1(g.thickness), g.qty, g.grain ? 'L' : 'R', clean(`${g.letter} ${g.name}`, /[\t\n]/g), clean(g.materialLabel, /[\t\n]/g), band].join('\t'));
+  }
+  return rows.join('\n') + '\n';
+}
+
+// Generic panel-saw list: semicolon-separated, decimal point, one header row — maps column by column into
+// Promob Cut Pro, Corte Certo, MaxCut, OptiCut, SmartCut and most shop software ("import CSV" + column layout).
+// Edge columns: 1 = banded, 0 = not (L1/L2 = the two long edges, W1/W2 = the two short edges).
+export function toPanelSawCSV(data) {
+  const head = ['Letter', 'Name', 'Material', 'Thickness', 'Qty', 'Length', 'Width', 'Grain', 'EdgeL1', 'EdgeL2', 'EdgeW1', 'EdgeW2', 'FinishedLength', 'FinishedWidth', 'Note'];
+  const rows = [head.join(';')];
+  for (const g of sheetGroups(data)) {
+    const e = g.edge || { l: 0, w: 0 };
+    rows.push([g.letter, clean(g.name, /[;"\n]/g), clean(g.materialLabel, /[;"\n]/g), num1(g.thickness), g.qty, num1(g.cutLength), num1(g.cutWidth), g.grain ? 1 : 0,
+      e.l >= 1 ? 1 : 0, e.l >= 2 ? 1 : 0, e.w >= 1 ? 1 : 0, e.w >= 2 ? 1 : 0, num1(g.length), num1(g.width), clean(g.note, /[;"\n]/g)].join(';'));
+  }
+  return rows.join('\n') + '\n';
 }

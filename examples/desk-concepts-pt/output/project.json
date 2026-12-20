@@ -1273,6 +1273,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Mesa"
             ],
@@ -1305,6 +1307,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Mesa"
             ],
@@ -1339,6 +1343,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Mesa"
             ],
@@ -1374,6 +1380,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Mesa"
             ],
@@ -1677,7 +1685,7 @@
           }
         ]
       },
-      "generated": "2026-12-14T02:20:38.401Z",
+      "generated": "2026-12-20T21:31:14.192Z",
       "quote": {
         "currency": "BRL",
         "prices": [
@@ -2969,6 +2977,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Desk"
             ],
@@ -3001,6 +3011,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Desk"
             ],
@@ -3035,6 +3047,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Desk"
             ],
@@ -3070,6 +3084,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Desk"
             ],
@@ -3373,7 +3389,7 @@
           }
         ]
       },
-      "generated": "2026-12-14T02:20:38.403Z",
+      "generated": "2026-12-20T21:31:14.196Z",
       "quote": {
         "currency": "USD",
         "prices": [

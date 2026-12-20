@@ -6,11 +6,11 @@
 
 De *"quero uma mesa de 1,70 m com espaço pro braço do monitor"* a um projeto pronto pra construir: modelo 3D no seu
 cômodo, vista explodida, montagem passo a passo com cada parafuso e dobradiça, lista de corte, plano de corte,
-lista de compras, orçamento e arquivos CAD — numa única página HTML que funciona offline.
+lista de compras, orçamento e arquivos CAD — numa única página HTML que funciona offline. Em português, inglês e espanhol.
 
-[**🇺🇸 Read in English**](README.md)
+[**🇺🇸 Read in English**](README.md) · [![test](https://github.com/Thigovenc/workshop/actions/workflows/test.yml/badge.svg)](https://github.com/Thigovenc/workshop/actions/workflows/test.yml)
 
-![Quarto com estante industrial, escrivaninha e cômoda](examples/bedroom-office-pt/preview.png)
+![A mesa sendo montada passo a passo, cada peça entrando no lugar](docs/assembly.gif)
 
 </div>
 
@@ -36,18 +36,26 @@ Inspirado no [anatomy](https://github.com/wheresryan22/anatomy), que explica com
 | 🅰🅱 **Opções de conceito** | Para pedidos abertos, 2–3 alternativas completas lado a lado antes de detalhar uma |
 | 🪵 **Lista e plano de corte** | Letra por peça, medida de corte descontando fita de borda grossa, plano de corte em guilhotina (várias heurísticas) com sobras aproveitáveis, barras de metalon de 6 m e **etiquetas** para imprimir |
 | 🛒 **Compras e orçamento** | Chapas, barras, fita, ferragens; preços editáveis que ficam salvos no seu navegador, mão de obra e margem |
+| 🤝 **Proposta para o cliente** | Uma página para imprimir e mandar ao cliente — imagens, medidas, materiais, preço, prazo e pagamento, sem detalhes de oficina |
+| 🍳 **Cozinhas** | Uma cozinha inteira a partir de uma lista de módulos: gaveteiro, pia, lava-louças, cooktop, nicho de forno, geladeira; pés reguláveis e rodapé recuado, tampo com recortes (granito, quartzo ou postformado, pedido cortado), aéreos com vão da coifa |
 | 🔬 **Verificações de engenharia** | Colisões, peças soltas, **flecha** de prateleira com carga e fluência, flexão de tubo, **peso**, **tombamento** com 22,7 kg na gaveta aberta |
-| 📦 **Exportação CAD** | **STEP** (um sólido por peça, com cores — Fusion, SolidWorks, FreeCAD), **DXF** com furação de face *e de topo* por camada (CNC), DXF do plano de corte, STL/OBJ, CSV |
-| 🌍 **PT ⇄ EN, mm ⇄ pol** | Um botão traduz tudo; régua de medição; **vídeo** da montagem; impressão/PDF |
+| 📦 **Exportação CAD** | **STEP** (um sólido por peça, com cores, cantos reais de 45° e recortes — Fusion, SolidWorks, FreeCAD), **DXF** com furação de face *e de topo* por camada (CNC) e recortes, DXF do plano de corte, STL/OBJ |
+| ✂️ **Para a loja de corte** | Lista de corte em CSV, mais arquivos que os softwares de corte importam: lista genérica com `;`, veio e fita por borda (Cut Pro, Corte Certo, MaxCut, OptiCut…), [CutList Optimizer](https://cutlistoptimizer.com) e [CutList Evo](https://cutlistevo.com) |
+| 📷 **A partir de foto ou rabisco** | Mande a foto de um móvel que gostou ou um desenho à mão com medidas — o Claude lê, lista o que leu e o que assumiu |
+| 🌍 **PT ⇄ EN ⇄ ES, mm ⇄ pol** | Um botão traduz tudo (em polegadas, converte até as medidas dentro dos passos); régua de medição; **vídeo** da montagem; impressão/PDF |
 | ✈️ **Offline** | Um único HTML de ~1 MB com o three.js embutido — abre no celular, na oficina |
 
 As páginas geradas dos exemplos ficam em `examples/*/output/index.html` — baixe uma e abra em qualquer navegador.
 
 ### Módulos prontos
 
-`table` (tampo sobre estrutura de metalon recuada) · `cabinet` (portas, gavetas, portas de correr, divisórias,
-cabideiro; união por parafuso, cavilha ou minifix) · `metalFrame` + `shelvesOnFrame` · `bed` (estrutura, pés
-centrais, estrado, cabeceira) · `mitreFrame` (moldura 45°) — e qualquer outra coisa com `panel()` e `tube()`.
+`kitchen` (cozinha inteira a partir de uma lista de módulos) · `table` (tampo sobre estrutura de metalon recuada)
+· `cabinet` (portas, gavetas com corrediça telescópica ou oculta, portas de correr, divisórias, cabideiro; união
+por parafuso, cavilha ou minifix; furação da base da dobradiça) · `metalFrame` + `shelvesOnFrame` · `bed`
+(estrutura, pés centrais, estrado, cabeceira) · `mitreFrame` (cantos reais de 45°) — e qualquer outra coisa com
+`panel()` e `tube()`.
+
+![Cozinha linear: geladeira, gaveteiro, pia, lava-louças, cooktop sobre gavetas e nicho de forno, com aéreos](examples/kitchen-pt/preview.png)
 
 ## Instalação
 
@@ -81,8 +89,9 @@ export default defineProject({
 ```
 
 ```bash
-node project.mjs        # → output/index.html, cut-list.csv, model.step, parts.dxf, cutting-plan.dxf
+node project.mjs        # → output/index.html, cut-list.csv, model.step, parts.dxf, cutting-plan.dxf, cut-*.csv
 node scripts/test.mjs   # monta todos os exemplos, confere a auditoria e (opcional) valida os arquivos CAD
+node scripts/gif.mjs examples/office-desk-pt/output   # grava a montagem em GIF (Playwright + ffmpeg)
 ```
 
 API completa: [`references/kit-api.md`](references/kit-api.md).
@@ -106,13 +115,20 @@ seu pedido ─► Claude (SKILL.md + referências) ─► project.mjs
 ## Limites
 
 Orientação geral para móveis, não cálculo estrutural: seja conservador com o que leva gente em cima (cama, banco,
-mezanino). Medidas de chapa e ferragens variam por país e fornecedor — confirme antes de comprar. Tubos em 45°
-aparecem como barras sobrepostas (o corte ainda não é modelado).
+mezanino). Medidas de chapa e ferragens variam por país e fornecedor — confirme antes de comprar. As folgas da corrediça oculta
+mudam de marca para marca — confira a ficha do fabricante. Ainda não foi validado em montagens reais suficientes:
+esse é o próximo passo (abaixo).
+
+## Ajude a melhorar — monte alguma coisa
+
+As medidas são conferidas por código; o **passo a passo, as ferragens e a lista de compras** precisam de oficina de
+verdade. Se você montar (ou orçar) algo com ele, siga o [teste de campo](docs/teste-de-campo.md) e abra uma issue
+*Relato de oficina* — cada relato vira uma correção ou um padrão melhor. Para código: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Próximos passos
 
-Armários de cozinha com nichos de eletrodomésticos · geometria real de 45° · corrediça oculta · furação de calço
-de dobradiça no DXF · mais idiomas (basta um bloco em `kit/i18n.mjs`).
+Cozinha em L e em U e torres de forno/despensa · portas embutidas e sem puxador · mais formatos de software de
+corte confirmados com lojas · um app próprio com biblioteca de móveis, conectado a uma IA.
 
 ## Licença
 

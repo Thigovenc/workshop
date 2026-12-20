@@ -1,0 +1,12 @@
+Letter;Name;Material;Thickness;Qty;Length;Width;Grain;EdgeL1;EdgeL2;EdgeW1;EdgeW2;FinishedLength;FinishedWidth;Note
+A;Cômoda – fundo;HDF 3 branco;3;1;800;770;0;0;0;0;0;800;770;
+B;Cômoda – gaveta fundo;HDF 3 branco;3;3;739;400;0;0;0;0;0;739;400;
+C;Cômoda – gaveta frente interna/traseira;MDF 15 branco;15;6;709;200;0;1;0;0;0;709;200;
+D;Cômoda – gaveta lateral;MDF 15 branco;15;6;400;200;0;1;0;0;0;400;200;
+E;Cômoda – lateral esq. / dir.;MDF 18 branco;18;2;850;447;0;1;0;0;0;850;447;
+F;Cômoda – frente de gaveta;MDF 18 branco;18;3;796;253.3;0;1;1;1;1;796;253.3;
+G;Cômoda – base / tampo;MDF 18 branco;18;2;764;447;0;1;0;0;0;764;447;
+H;Cômoda – rodapé;MDF 18 branco;18;1;764;80;0;0;0;0;0;764;80;
+I;Prateleira;MDF 18 amadeirado;18;4;1200;350;1;1;1;1;1;1200;350;Recortar 30×30 mm nos 4 cantos
+J;Tampo;MDF 18 amadeirado;18;1;1200;350;1;1;1;1;1;1200;350;
+K;Tampo da mesa;MDF 25 amadeirado;25;1;1240;640;1;1;1;1;1;1240;640;

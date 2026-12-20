@@ -1,0 +1,9 @@
+Letter;Name;Material;Thickness;Qty;Length;Width;Grain;EdgeL1;EdgeL2;EdgeW1;EdgeW2;FinishedLength;FinishedWidth;Note
+A;Cabinet – back panel;Hardboard 3 4x8;3;1;1920;900;0;0;0;0;0;1920;900;
+B;Cabinet – left side / right side;Plywood 18 4x8;18;2;2000;447;1;1;0;0;0;2000;447;
+C;Cabinet – door;Plywood 18 4x8;18;2;1916;446.5;1;1;1;1;1;1916;446.5;
+D;Shelf;Plywood 18 4x8;18;1;1500;700;1;1;1;1;1;1500;700;Notch 40×40 mm at all 4 corners
+E;Top;Plywood 18 4x8;18;1;1500;700;1;1;1;1;1;1500;700;
+F;Cabinet – bottom / top;Plywood 18 4x8;18;2;864;447;1;1;0;0;0;864;447;
+G;Cabinet – kick plate;Plywood 18 4x8;18;1;864;80;1;0;0;0;0;864;80;
+H;Cabinet – shelf;Plywood 18 4x8;18;4;862;427;1;1;0;0;0;862;427;

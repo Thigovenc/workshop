@@ -34,6 +34,12 @@ export const SHEETS = {
   // Europe
   'MDF 18 EU':          { thickness: 18, sheet: EU, color: '#c9b79c' },
   'Chipboard 18 white EU': { thickness: 18, sheet: EU, color: '#f2f0ea' },
+  // Worktops ordered cut to size (worktop supplier or stone shop): listed as orders, not packed on sheets.
+  'Worktop 38 laminate':  { thickness: 38, sold: 'cut', color: '#d9d4cb' },
+  'Worktop 38 wood':      { thickness: 38, sold: 'cut', color: '#a77b4f', grain: true },
+  'Granite 20 black':     { thickness: 20, sold: 'cut', color: '#2c2c2e' },
+  'Granite 20 grey':      { thickness: 20, sold: 'cut', color: '#8e8c88' },
+  'Quartz 20 white':      { thickness: 20, sold: 'cut', color: '#ecebe7' },
 };
 
 // Rectangular/square steel tube ("metalon" in Brazil). section = [width, height] mm.

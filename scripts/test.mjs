@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const projects = [
   ...readdirSync(join(root, 'examples')).map((d) => join(root, 'examples', d, 'project.mjs')).filter(existsSync),
+  ...readdirSync(join(root, 'scripts', 'fixtures')).filter((f) => f.endsWith('.mjs')).map((f) => join(root, 'scripts', 'fixtures', f)),
   ...process.argv.slice(2).map((p) => resolve(p)),
 ];
 const py = spawnSync('python3', ['-c', 'import OCP, ezdxf'], { encoding: 'utf8' }).status === 0;

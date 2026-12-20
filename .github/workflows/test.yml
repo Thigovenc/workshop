@@ -1,0 +1,22 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: CAD validators (OpenCascade + ezdxf)
+        run: pip install cadquery-ocp ezdxf
+      - name: Build every example and fixture, audit, validate STEP/DXF
+        run: node scripts/test.mjs

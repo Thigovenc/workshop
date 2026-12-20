@@ -1,0 +1,53 @@
+name: 🪚 Field report / Relato de oficina
+description: You built (or quoted) something with workshop — tell us what matched and what didn't. / Você montou (ou orçou) algo com o workshop — conte o que bateu e o que não bateu.
+labels: [field-report]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Real builds are what make the skill better. Write in English, Português or Español.
+        Obrigado! Montagens reais são o que melhora a skill. Pode escrever em português.
+  - type: input
+    id: furniture
+    attributes:
+      label: Furniture / Móvel
+      placeholder: "Desk 1700 × 600 × 750, steel frame / Mesa 1700 × 600 × 750, metalon"
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who built it? / Quem montou?
+      options:
+        - Me, DIY / Eu mesmo
+        - Professional woodworker / Marceneiro profissional
+        - Professional metalworker / Serralheiro profissional
+        - Panel shop / Loja de corte
+        - Only quoted, not built / Só orcei, não montei
+    validations:
+      required: true
+  - type: textarea
+    id: sizes
+    attributes:
+      label: Sizes and cut list / Medidas e lista de corte
+      description: Any part whose size was wrong or had to be adjusted? Which letter, by how much? / Alguma peça com medida errada ou que precisou de ajuste? Qual letra, quanto?
+  - type: textarea
+    id: steps
+    attributes:
+      label: Assembly steps / Passo a passo
+      description: Steps in the wrong order, missing, unclear? / Passos fora de ordem, faltando, confusos?
+  - type: textarea
+    id: shopping
+    attributes:
+      label: Shopping list and hardware / Lista de compras e ferragens
+      description: Screws, hinges, slides, quantities — what was wrong or missing? / Parafusos, dobradiças, corrediças, quantidades — o que faltou ou sobrou?
+  - type: textarea
+    id: shop
+    attributes:
+      label: Panel shop / CAD / CNC
+      description: Did the shop accept the CSV / DXF / STEP? Which software? / A loja aceitou o CSV / DXF / STEP? Qual software?
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos and project file / Fotos e arquivo do projeto
+      description: Drag photos of the build here, and attach project.json if you can. / Arraste fotos da montagem e anexe o project.json se puder.

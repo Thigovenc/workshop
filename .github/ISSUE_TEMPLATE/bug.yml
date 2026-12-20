@@ -1,0 +1,19 @@
+name: 🐞 Bug
+description: Something broke — an error, a wrong file, the page doesn't open. / Algo quebrou — um erro, um arquivo errado, a página não abre.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / O que aconteceu
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: project.mjs (or the request you gave Claude) / project.mjs (ou o pedido feito ao Claude)
+      render: js
+  - type: input
+    id: env
+    attributes:
+      label: Browser / CAD software / Node version

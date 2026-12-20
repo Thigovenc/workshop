@@ -13,6 +13,18 @@ Explain the choice to the user in a sentence or two (cost, tools, location, look
 | **Glued pine panel** (18, 25) | DIY with a circular saw/jigsaw; rustic tops; Scandinavian style | Damp areas without varnish; long thin parts (warps) | Sold in panels (e.g. 2500 × 1220 — confirm). Sand and varnish/stain |
 | **Solid wood** (boards, battens) | Rustic tables, benches, beds | Many identical precise parts | Not in the sheet catalog — model as a custom sheet material and mention drying/warping |
 
+**Worktops** (made to order — the kit lists them as orders, not on sheets):
+
+| Worktop | Thickness | Notes |
+|---|---|---|
+| Laminate / postformed (`Worktop 38 laminate`) | 38 (28–40) | Chipboard core; sold in 3–4 m lengths at 600–650 deep; cut-outs with a jigsaw, seal every cut edge with silicone. Cheapest |
+| Wood (`Worktop 38 wood`) | 38–40 | Oil it before fitting and around the sink; leave expansion room at the wall |
+| Granite (`Granite 20 black/grey`) | 20 (30 in some markets) | Stone shop templates on site after the units are installed and level; cut-outs and polished edges by them; bonded, not screwed. Pieces usually ≤ 3 m |
+| Quartz (`Quartz 20 white`) | 20 | As granite; more uniform colour, avoid hot pans |
+
+In Brazil granite on a kitchen is the norm (marmoraria measures after the base units are in); in the US/UK
+laminate or quartz. Always order the worktop **after** the base units are installed and level.
+
 **Thickness:** 15 mm for drawers, light dividers and small doors; **18 mm** is the standard for carcasses,
 doors and shelves; 25 mm for tops and long shelves.
 

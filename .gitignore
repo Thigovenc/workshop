@@ -3,3 +3,5 @@ node_modules/
 !examples/*/preview.png
 .DS_Store
 __pycache__/
+scripts/fixtures/output/
+!docs/*.gif

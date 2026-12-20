@@ -38,8 +38,14 @@ the ends and use `cuts: ['45', '45']`.
 ## Common hardware (shopping list)
 - **35 mm concealed hinge** (straight arm = full overlay; cranked = half overlay; deep crank = inset).
   Count by door height: up to 900 → 2; up to 1600 → 3; up to 2000 → 4; above → 5. Cup 3–5 mm from the edge, 12 mm deep.
-- **Ball-bearing drawer slide**: 45 mm tall, takes **12.5 mm per side** (drawer box = opening − 25).
-  Lengths 250–550 in 50 mm steps (US: 10–22 in). Undermount slides need a specific drawer — mention only if asked.
+  Mounting plate on the side: 2 pilot holes Ø5 × 10 mm, 37 mm from the front edge, 32 mm apart (system 32) — the
+  kit puts them in `parts.dxf`. Heavy or tall doors: one more hinge than the table says.
+- **Ball-bearing drawer slide** (`slides: 'ball'`): 45 mm tall, takes **12.5 mm per side** (drawer box = opening − 25).
+  Lengths 250–550 in 50 mm steps (US: 10–22 in). Cheap, easy, visible on the drawer side.
+- **Undermount (concealed) slide** (`slides: 'undermount'`): hidden under the drawer, soft-close, full extension —
+  the standard in fitted kitchens. Box ~10 mm narrower than the opening (check the maker's sheet: Blum, Hettich,
+  Hafele and local brands differ), box 10 mm shorter than the slide, bottom recessed 13 mm, two Ø6 hook holes in
+  the back, locking clips under the front. Costs more; worth it for kitchens and wardrobes with heavy drawers.
 - **Handles**: hole spacing 96 / 128 / 160 / 192 mm; or aluminium profile; or a routed finger pull (needs a router).
 - **Feet**: levelling feet for uneven floors; plastic caps on tubes.
 - **Wall anchoring**: bracket + plug (6 or 8 mm for masonry) or toggle anchors (drywall). Always on tall furniture.

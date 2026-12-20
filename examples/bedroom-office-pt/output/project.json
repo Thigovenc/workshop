@@ -5398,6 +5398,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Cômoda"
             ],
@@ -5427,6 +5429,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Cômoda"
             ],
@@ -5458,6 +5462,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Cômoda"
             ],
@@ -5492,6 +5498,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Cômoda"
             ],
@@ -5526,6 +5534,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Cômoda"
             ],
@@ -5556,6 +5566,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Cômoda"
             ],
@@ -5587,6 +5599,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Cômoda"
             ],
@@ -5617,6 +5631,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Cômoda"
             ],
@@ -5646,6 +5662,8 @@
             },
             "grain": true,
             "note": "Recortar 30×30 mm nos 4 cantos",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Estante industrial"
             ],
@@ -5678,6 +5696,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Estante industrial"
             ],
@@ -5707,6 +5727,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Escrivaninha"
             ],
@@ -5739,6 +5761,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Estante industrial"
             ],
@@ -5774,6 +5798,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Estante industrial"
             ],
@@ -5815,6 +5841,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Estante industrial"
             ],
@@ -5861,6 +5889,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Escrivaninha"
             ],
@@ -5894,6 +5924,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Escrivaninha"
             ],
@@ -5929,6 +5961,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Escrivaninha"
             ],
@@ -7067,7 +7101,7 @@
           }
         ]
       },
-      "generated": "2026-12-14T02:20:36.593Z",
+      "generated": "2026-12-20T21:31:11.433Z",
       "quote": {
         "currency": "BRL",
         "prices": [
@@ -12503,6 +12537,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Chest of drawers"
             ],
@@ -12532,6 +12568,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Chest of drawers"
             ],
@@ -12563,6 +12601,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Chest of drawers"
             ],
@@ -12597,6 +12637,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Chest of drawers"
             ],
@@ -12631,6 +12673,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Chest of drawers"
             ],
@@ -12661,6 +12705,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Chest of drawers"
             ],
@@ -12692,6 +12738,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Chest of drawers"
             ],
@@ -12722,6 +12770,8 @@
             },
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Chest of drawers"
             ],
@@ -12751,6 +12801,8 @@
             },
             "grain": true,
             "note": "Notch 30×30 mm at all 4 corners",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Industrial shelf"
             ],
@@ -12783,6 +12835,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Industrial shelf"
             ],
@@ -12812,6 +12866,8 @@
             },
             "grain": true,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Desk"
             ],
@@ -12844,6 +12900,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Industrial shelf"
             ],
@@ -12879,6 +12937,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Industrial shelf"
             ],
@@ -12920,6 +12980,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Industrial shelf"
             ],
@@ -12966,6 +13028,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Desk"
             ],
@@ -12999,6 +13063,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Desk"
             ],
@@ -13034,6 +13100,8 @@
             "edge": null,
             "grain": false,
             "note": "",
+            "cutouts": 0,
+            "sold": null,
             "items": [
               "Desk"
             ],
@@ -14172,7 +14240,7 @@
           }
         ]
       },
-      "generated": "2026-12-14T02:20:36.599Z",
+      "generated": "2026-12-20T21:31:11.446Z",
       "quote": {
         "currency": "BRL",
         "prices": [

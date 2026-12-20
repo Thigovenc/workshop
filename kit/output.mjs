@@ -1,11 +1,12 @@
 // Writes the output files: index.html (viewer, works offline, PT | EN switch, editable dimensions when the
-// project is made with defineProject), project.json, cut-list.csv, model.step, parts.dxf, cutting-plan.dxf.
+// project is made with defineProject), project.json, cut-list.csv, model.step, parts.dxf, cutting-plan.dxf,
+// cut-optimizer.csv (cutlistoptimizer.com), cut-evo.txt (cutlistevo.com), cut-panel-saw.csv (generic, for shop software).
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { cutListCSV } from './cutlist.mjs';
 import { T, localize } from './i18n.mjs';
-import { toSTEP, toDXFParts, toDXFCutPlan } from './cad.mjs';
+import { toSTEP, toDXFParts, toDXFCutPlan, toCutlistOptimizer, toCutlistEvo, toPanelSawCSV } from './cad.mjs';
 import { buildBundle } from './bundle.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -30,7 +31,7 @@ function writeViewer(out, embed, data, mainLang, kitCode) {
   const tpl = readFileSync(join(here, 'viewer.html'), 'utf8');
   const three = script(readFileSync(join(here, 'vendor', 'three-kit.min.js'), 'utf8'));
   // the same CAD exporter runs inside the page (Download menu): inline cad.mjs without its `export` keywords
-  const cad = script(`window.__CAD=(()=>{${readFileSync(join(here, 'cad.mjs'), 'utf8').replace(/^export /gm, '')}\nreturn{toSTEP,toDXFParts,toDXFCutPlan};})();`);
+  const cad = script(`window.__CAD=(()=>{${readFileSync(join(here, 'cad.mjs'), 'utf8').replace(/^export /gm, '')}\nreturn{toSTEP,toDXFParts,toDXFCutPlan,partPrism,toCutlistOptimizer,toCutlistEvo,toPanelSawCSV};})();`);
   const safe = JSON.stringify(embed).replace(/</g, '\\u003c');
   // replacement functions so "$&", "$1" etc. inside the code are not interpreted
   const html = tpl
@@ -50,6 +51,10 @@ function writeFiles(out, bundle, lang) {
   writeFileSync(join(out, 'model.step'), toSTEP(data, 'model.step'));
   writeFileSync(join(out, 'parts.dxf'), toDXFParts(data, { faceB: T(lang).dxfFaceB }));
   writeFileSync(join(out, 'cutting-plan.dxf'), toDXFCutPlan(data));
+  // the same cut list in the formats panel-saw / optimiser software imports
+  writeFileSync(join(out, 'cut-optimizer.csv'), toCutlistOptimizer(data));
+  writeFileSync(join(out, 'cut-evo.txt'), toCutlistEvo(data));
+  writeFileSync(join(out, 'cut-panel-saw.csv'), toPanelSawCSV(data));
 }
 
 function report(project, data, out, extra = '') {

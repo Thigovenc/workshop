@@ -25,7 +25,7 @@ export function groupParts(items, edgeThickness = 0) {
   const groups = new Map();
   for (const f of items) for (const p of f.parts) {
     const key = p.type === 'sheet'
-      ? `S|${p.material}|${p.length}|${p.width}|${p.edge.l}${p.edge.w}|${p.notch ? p.notch.join('x') : ''}`
+      ? `S|${p.material}|${p.length}|${p.width}|${p.edge.l}${p.edge.w}|${p.notch ? p.notch.join('x') : ''}|${(p.cutouts || []).map((c) => `${c.x - p.pos[0]},${c.z - p.pos[2]},${c.w},${c.d}`).join(';')}`
       : `T|${p.profile}|${p.length}|${p.cuts.join(',')}`;
     if (!groups.has(key)) groups.set(key, { parts: [], names: new Set(), items: new Set() });
     const g = groups.get(key);
@@ -46,7 +46,8 @@ export function groupParts(items, edgeThickness = 0) {
       material: p.material, materialLabel: p.materialLabel, color: p.color, length: p.length,
       width: p.type === 'sheet' ? p.width : null, thickness: p.type === 'sheet' ? p.thickness : null,
       section: p.section || null, wall: p.wall || null, cuts: p.cuts || null,
-      edge: p.edge || null, grain: !!p.grain, note: p.note || '', items: [...g.items], ids: g.parts.map((q) => q.id),
+      edge: p.edge || null, grain: !!p.grain, note: p.note || '', cutouts: p.cutouts ? p.cutouts.length : 0,
+      sold: p.type === 'sheet' && resolveMaterial(p.material).sold ? 'cut' : null, items: [...g.items], ids: g.parts.map((q) => q.id),
       // cut size = finished size minus the edge banding on the banded edges (thick ABS edging is discounted)
       cutLength: p.type === 'sheet' ? r1(p.length - (p.edge?.w || 0) * edgeThickness) : p.length,
       cutWidth: p.type === 'sheet' ? r1(p.width - (p.edge?.l || 0) * edgeThickness) : null,
@@ -96,7 +97,7 @@ function packOnce(pieces, W, H, order, fit, split) {
 
 function sheetPlan(groups, t) {
   const byMat = new Map();
-  for (const g of groups) if (g.type === 'sheet') {
+  for (const g of groups) if (g.type === 'sheet' && !resolveMaterial(g.material).sold) {
     if (!byMat.has(g.material)) byMat.set(g.material, []);
     for (let k = 0; k < g.qty; k++) byMat.get(g.material).push(g);
   }
@@ -179,7 +180,7 @@ function sumHardware(items) {
 
 function sumEdge(groups, lang) {
   const map = new Map();
-  for (const g of groups) if (g.type === 'sheet' && g.edge && (g.edge.l || g.edge.w)) {
+  for (const g of groups) if (g.type === 'sheet' && g.edge && (g.edge.l || g.edge.w) && !resolveMaterial(g.material).sold) {
     map.set(g.material, (map.get(g.material) || 0) + g.qty * (g.edge.l * g.length + g.edge.w * g.width));
   }
   return [...map].map(([material, mm]) => ({
@@ -215,6 +216,11 @@ export function computeCutList(items, lang, { edgeThickness = 0 } = {}) {
       const tip = last && usedLast / TUBE_BAR < 0.45 ? t.barTip(Math.ceil(usedLast / 100) / 10, n > 1) : '';
       return { kind: 'tube', key: p, group: t.grpTubes, item: t.tubeItem(materialLabel(lang, p), resolveMaterial(p).wall), tip, qty: n, unit: n > 1 ? U.bars : U.bar };
     }),
+    // made-to-order parts (worktops, stone): one line per letter with its size and cut-outs
+    ...groups.filter((g) => g.type === 'sheet' && resolveMaterial(g.material).sold).map((g) => ({
+      kind: 'order', key: g.letter, material: g.material, area: Math.round(g.qty * g.length * g.width / 1e4) / 100, group: t.grpOrders,
+      item: t.orderItem(g.letter, g.materialLabel, g.length, g.width, g.cutouts || 0), qty: g.qty, unit: U.pc,
+    })),
     ...edges.map((e) => ({ kind: 'edge', key: e.material, group: t.grpEdge, item: t.edgeItem(e.width, e.materialLabel, e.meters), qty: e.buy, unit: U.m })),
     ...hardware.map((h) => ({ kind: 'hardware', key: h.item, group: t.grpHardware, item: h.item, qty: h.qty, unit: U[h.unit] || h.unit })),
   ];

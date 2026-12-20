@@ -28,6 +28,7 @@ export function buildQuote(data, lang) {
   const priceOf = (s) => {
     if (s.kind === 'sheet') return P.sheets?.[s.key] ?? null;
     if (s.kind === 'tube') return P.tubes?.[s.key] ?? null;
+    if (s.kind === 'order') { const m2 = P.orders?.[s.material]; return m2 != null ? Math.round(m2 * s.area * 100) / 100 / s.qty : null; }
     if (s.kind === 'edge') return typeof P.edgePerMeter === 'number' ? P.edgePerMeter : (P.edgePerMeter?.[s.key] ?? null);
     const rule = (P.hardware || []).find((r) => new RegExp(r.match, 'i').test(s.item));
     return rule ? rule.price : null;
